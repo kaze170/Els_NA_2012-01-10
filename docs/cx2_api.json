@@ -1,0 +1,4725 @@
+{
+ "classes": [
+  "g_pMain",
+  "CX2Room",
+  "GetSlotNum",
+  "GetRoomPublic",
+  "GetRoomState",
+  "CX2EventScene",
+  "CX2SlideShot",
+  "GetNowTime",
+  "GetElapsedTimeAfterTextSpread",
+  "IsPresentNow",
+  "CX2TrainingGameUI",
+  "GetNowTime",
+  "GetElapsedTimeAfterTextSpread",
+  "GetElapsedTimeAfterCompletingSimpleUserState",
+  "GetFTNPCID",
+  "GetFTNPCLevel",
+  "GetFTNPCCount",
+  "GetFTEnableNPCAttack",
+  "CX2Room::SlotData",
+  "GetIsHost",
+  "GetIsReady",
+  "GetIsPitIn",
+  "GetSlotState",
+  "GetTeamNum",
+  "CX2User",
+  "GetUnitNum",
+  "CX2Unit",
+  "GetClass",
+  "GetNickName",
+  "CX2PVPRoom",
+  "__parent",
+  "GetPVPGameType",
+  "GetWinKillNum",
+  "GetPlayTime",
+  "GetCanIntrude",
+  "GetWorldID",
+  "CX2DungeonRoom",
+  "__parent",
+  "GetDifficulty",
+  "GetDungeonID",
+  "CX2Data",
+  "GetPVPRoom",
+  "GetDungeonRoom",
+  "GetMyUser",
+  "GetUIMajorParticle",
+  "GetUIMajorXMeshPlayer",
+  "GetUIMinorParticle",
+  "GetUIMinorXMeshPlayer",
+  "GetUIUnitManager",
+  "CX2State",
+  "__parent",
+  "CX2StatePVPRoom",
+  "__parent",
+  "CX2Main",
+  "CX2QuestManager",
+  "CX2ItemManager",
+  "CX2RewardTable",
+  "CX2UnitManager",
+  "CX2UIUnitManager",
+  "CX2WorldManager",
+  "CX2World",
+  "GetRenderLineMap",
+  "CX2WorldObject",
+  "__parent",
+  "CX2WorldLayer",
+  "__parent",
+  "CX2WorldObjectMesh",
+  "__parent",
+  "CX2WorldObjectSkinMesh",
+  "__parent",
+  "CX2WorldObjectLightFlow",
+  "__parent",
+  "CX2WorldObjectParticle",
+  "__parent",
+  "CX2Dungeon",
+  "GetNowStage",
+  "CX2DungeonStage",
+  "GetNowSubStage",
+  "CX2DungeonSubStage",
+  "GetWinWhenTimeOut",
+  "GetStarted",
+  "GetCheckedClearSubStage",
+  "GetDoneClearSubStage",
+  "CX2DungeonManager",
+  "CX2Camera",
+  "GetCamera",
+  "CX2Game",
+  "GetMajorXMeshPlayer",
+  "GetMinorXMeshPlayer",
+  "GetMajorParticle",
+  "GetMinorParticle",
+  "GetEffectSet",
+  "IsKeyPressed",
+  "IsSkipKeyPressed",
+  "GetGameTime",
+  "GetElapsedTimeAfterLastKeyboardInput",
+  "GetDropItemManager",
+  "GetEnableMonsterFly",
+  "CX2DungeonGame",
+  "__parent",
+  "GetIsThereTutorialMessage",
+  "GetDungeon",
+  "GetStartRealTraining",
+  "GetRemainPlayTime",
+  "GetTrainingGameUI",
+  "GetTimerManyPurpose1",
+  "GetTimerManyPurpose2",
+  "CX2SquareGame",
+  "CX2GameUnit",
+  "CX2GUNPC",
+  "__parent",
+  "CX2GUUser",
+  "__parent",
+  "CX2DamageEffect",
+  "IsLiveInstance",
+  "CX2EffectSet",
+  "CX2GameEdit",
+  "CX2Text",
+  "CX2TextManager",
+  "CX2SlotManager",
+  "GetDummyValue",
+  "CX2CouponBox",
+  "__parent",
+  "CX2PostBox",
+  "__parent",
+  "CX2Slot",
+  "CX2SlotItem",
+  "__parent",
+  "CX2SquareUnit",
+  "CX2SkillTree",
+  "CX2EXPTable",
+  "CEffect",
+  "KTrainingCenterTable",
+  "CX2DropItemManager",
+  "CX2PVPEmblem",
+  "CX2SocketItem",
+  "CXSLStringFilter",
+  "CX2LVUpEventMgr",
+  "CX2MapSelectWindow",
+  "CX2EnchantItem",
+  "CX2TitleManager",
+  "CX2GuildManager",
+  "SetCharLevelFactor",
+  "SetGuildMemberGradeFactor",
+  "SetPcBangFactor",
+  "SetPvpMemberFactor",
+  "CX2PET",
+  "CX2PetManager"
+ ],
+ "methods": [
+  {
+   "class": "CX2Room",
+   "name": "GetSlotData",
+   "addr": "sub_6BBC10",
+   "line": 455940,
+   "text": "sub_64A9E0(v2, \"GetSlotData\", (int)sub_6BBC10);"
+  },
+  {
+   "class": "GetRoomState",
+   "name": "GetMySlot",
+   "addr": "sub_6BBE10",
+   "line": 455974,
+   "text": "sub_64AA50(v2, \"GetMySlot\", (int)sub_6BBE10);"
+  },
+  {
+   "class": "CX2EventScene",
+   "name": "AddEventSceneObject_LUA",
+   "addr": "sub_636AE0",
+   "line": 455976,
+   "text": "sub_649F00(v2, \"AddEventSceneObject_LUA\", (int)sub_636AE0);"
+  },
+  {
+   "class": "CX2EventScene",
+   "name": "AddEventScene_LUA",
+   "addr": "sub_63B410",
+   "line": 455977,
+   "text": "sub_649F00(v2, \"AddEventScene_LUA\", (int)sub_63B410);"
+  },
+  {
+   "class": "CX2SlideShot",
+   "name": "ScenStart_LUA",
+   "addr": "sub_906F30",
+   "line": 455979,
+   "text": "sub_64AAC0(v2, \"ScenStart_LUA\", (int)sub_906F30);"
+  },
+  {
+   "class": "CX2SlideShot",
+   "name": "ScenEnd",
+   "addr": "sub_908810",
+   "line": 455981,
+   "text": "sub_64AB30(v2, \"ScenEnd\", (int)sub_908810);"
+  },
+  {
+   "class": "CX2SlideShot",
+   "name": "GoNextScen",
+   "addr": "sub_9070E0",
+   "line": 455982,
+   "text": "sub_64AB30(v2, \"GoNextScen\", (int)sub_9070E0);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "EventTimer",
+   "addr": "sub_906890",
+   "line": 455994,
+   "text": "sub_64ABA0(v2, \"EventTimer\", (int)sub_906890);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "CannotInput",
+   "addr": "sub_9068C0",
+   "line": 455995,
+   "text": "sub_64AC10(v2, \"CannotInput\", (int)sub_9068C0);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "AddText_LUA",
+   "addr": "sub_9083D0",
+   "line": 455996,
+   "text": "sub_64AC80(v2, \"AddText_LUA\", (int)sub_9083D0);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "AddText2_LUA",
+   "addr": "sub_908630",
+   "line": 455997,
+   "text": "sub_64AC80(v2, \"AddText2_LUA\", (int)sub_908630);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "AddSeqMap_LUA",
+   "addr": "sub_6542E0",
+   "line": 455998,
+   "text": "sub_64ACF0(v2, \"AddSeqMap_LUA\", (int)sub_6542E0);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "CrashSeq_LUA",
+   "addr": "sub_907100",
+   "line": 455999,
+   "text": "sub_64AD60(v2, \"CrashSeq_LUA\", (int)sub_907100);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "ChangeColor_LUA",
+   "addr": "sub_907320",
+   "line": 456000,
+   "text": "sub_64ADD0(v2, \"ChangeColor_LUA\", (int)sub_907320);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "ChangeTex_LUA",
+   "addr": "sub_907500",
+   "line": 456001,
+   "text": "sub_64AE40(v2, \"ChangeTex_LUA\", (int)sub_907500);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "ChangeSize_LUA",
+   "addr": "sub_907710",
+   "line": 456002,
+   "text": "sub_64AD60(v2, \"ChangeSize_LUA\", (int)sub_907710);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "DeleteSeq_LUA",
+   "addr": "sub_908120",
+   "line": 456003,
+   "text": "sub_64AEB0(v2, \"DeleteSeq_LUA\", (int)sub_908120);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "SetTextBoxShow",
+   "addr": "sub_901400",
+   "line": 456004,
+   "text": "sub_64AF20(v2, \"SetTextBoxShow\", (int)sub_901400);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "BlackLayOutMove",
+   "addr": "sub_9069A0",
+   "line": 456005,
+   "text": "sub_64AF90(v2, \"BlackLayOutMove\", (int)sub_9069A0);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "SetTextSpread",
+   "addr": "sub_906900",
+   "line": 456006,
+   "text": "sub_64AB30(v2, \"SetTextSpread\", (int)sub_906900);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "IsTextSpreading",
+   "addr": "sub_906950",
+   "line": 456007,
+   "text": "sub_64B000(v2, \"IsTextSpreading\", (int)sub_906950);"
+  },
+  {
+   "class": "IsPresentNow",
+   "name": "SetNameTabShow",
+   "addr": "sub_906B30",
+   "line": 456030,
+   "text": "sub_64AF20(v2, \"SetNameTabShow\", (int)sub_906B30);"
+  },
+  {
+   "class": "IsPresentNow",
+   "name": "SetSpeechBallonShow",
+   "addr": "sub_906BB0",
+   "line": 456031,
+   "text": "sub_64AF20(v2, \"SetSpeechBallonShow\", (int)sub_906BB0);"
+  },
+  {
+   "class": "IsPresentNow",
+   "name": "SetEnterShow",
+   "addr": "sub_906C30",
+   "line": 456032,
+   "text": "sub_64AF20(v2, \"SetEnterShow\", (int)sub_906C30);"
+  },
+  {
+   "class": "CX2TrainingGameUI",
+   "name": "ScenStart_LUA",
+   "addr": "sub_97E0F0",
+   "line": 456034,
+   "text": "sub_64B070(v2, \"ScenStart_LUA\", (int)sub_97E0F0);"
+  },
+  {
+   "class": "CX2TrainingGameUI",
+   "name": "ScenEnd",
+   "addr": "sub_97CB40",
+   "line": 456036,
+   "text": "sub_64B0E0(v2, \"ScenEnd\", (int)sub_97CB40);"
+  },
+  {
+   "class": "CX2TrainingGameUI",
+   "name": "GoNextScen",
+   "addr": "sub_97E2A0",
+   "line": 456037,
+   "text": "sub_64B0E0(v2, \"GoNextScen\", (int)sub_97E2A0);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "EventTimer",
+   "addr": "sub_97CB60",
+   "line": 456049,
+   "text": "sub_64B150(v2, \"EventTimer\", (int)sub_97CB60);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "AddText_LUA",
+   "addr": "sub_97FA40",
+   "line": 456050,
+   "text": "sub_64B1C0(v2, \"AddText_LUA\", (int)sub_97FA40);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "IsKeyPressed",
+   "addr": "sub_97D350",
+   "line": 456051,
+   "text": "sub_64B230(v2, \"IsKeyPressed\", (int)sub_97D350);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "ClearWaitingKeyPress",
+   "addr": "sub_97D970",
+   "line": 456052,
+   "text": "sub_64B0E0(v2, \"ClearWaitingKeyPress\", (int)sub_97D970);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "AddWaitingKeyPress",
+   "addr": "sub_97CEF0",
+   "line": 456053,
+   "text": "sub_64B2A0(v2, \"AddWaitingKeyPress\", (int)sub_97CEF0);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "AddWaitingKeyPressScaled",
+   "addr": "sub_97D0C0",
+   "line": 456054,
+   "text": "sub_64B310(v2, \"AddWaitingKeyPressScaled\", (int)sub_97D0C0);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "SetTextSpread",
+   "addr": "sub_97D300",
+   "line": 456055,
+   "text": "sub_64B0E0(v2, \"SetTextSpread\", (int)sub_97D300);"
+  },
+  {
+   "class": "GetNowTime",
+   "name": "IsTextSpreading",
+   "addr": "sub_97D2B0",
+   "line": 456056,
+   "text": "sub_64B380(v2, \"IsTextSpreading\", (int)sub_97D2B0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterTextSpread",
+   "name": "AddWaitingUserState_LUA",
+   "addr": "sub_981270",
+   "line": 456069,
+   "text": "sub_64B460(v2, \"AddWaitingUserState_LUA\", (int)sub_981270);"
+  },
+  {
+   "class": "GetElapsedTimeAfterTextSpread",
+   "name": "IsWaitingUserState",
+   "addr": "sub_97D380",
+   "line": 456070,
+   "text": "sub_64B380(v2, \"IsWaitingUserState\", (int)sub_97D380);"
+  },
+  {
+   "class": "GetElapsedTimeAfterTextSpread",
+   "name": "ClearWaitingUserState",
+   "addr": "sub_654390",
+   "line": 456071,
+   "text": "sub_64B0E0(v2, \"ClearWaitingUserState\", (int)sub_654390);"
+  },
+  {
+   "class": "GetElapsedTimeAfterTextSpread",
+   "name": "AddSimpleWaitingUserState",
+   "addr": "sub_97F710",
+   "line": 456072,
+   "text": "sub_64B4D0(v2, \"AddSimpleWaitingUserState\", (int)sub_97F710);"
+  },
+  {
+   "class": "GetElapsedTimeAfterTextSpread",
+   "name": "IsWaitingSimpleUserState",
+   "addr": "sub_97D3D0",
+   "line": 456073,
+   "text": "sub_64B380(v2, \"IsWaitingSimpleUserState\", (int)sub_97D3D0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterTextSpread",
+   "name": "ClearSimpleWaitingUserState",
+   "addr": "sub_653C40",
+   "line": 456074,
+   "text": "sub_64B0E0(v2, \"ClearSimpleWaitingUserState\", (int)sub_653C40);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "ClearGatherItem",
+   "addr": "sub_6543D0",
+   "line": 456086,
+   "text": "sub_64B0E0(v2, \"ClearGatherItem\", (int)sub_6543D0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "AddGatherItem_LUA",
+   "addr": "sub_9813A0",
+   "line": 456087,
+   "text": "sub_64B460(v2, \"AddGatherItem_LUA\", (int)sub_9813A0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "IsWaitingGatherItem",
+   "addr": "sub_97D3E0",
+   "line": 456088,
+   "text": "sub_64B380(v2, \"IsWaitingGatherItem\", (int)sub_97D3E0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "ClearWaitingSpecialAttack",
+   "addr": "sub_654410",
+   "line": 456089,
+   "text": "sub_64B0E0(v2, \"ClearWaitingSpecialAttack\", (int)sub_654410);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "AddWaitingSpecialAttack_LUA",
+   "addr": "sub_9814D0",
+   "line": 456090,
+   "text": "sub_64B540(v2, \"AddWaitingSpecialAttack_LUA\", (int)sub_9814D0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "IsWaitingSpecialAttack",
+   "addr": "sub_97D430",
+   "line": 456091,
+   "text": "sub_64B380(v2, \"IsWaitingSpecialAttack\", (int)sub_97D430);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "AddWaitingSeqUserState_LUA",
+   "addr": "sub_981600",
+   "line": 456092,
+   "text": "sub_64B5B0(v2, \"AddWaitingSeqUserState_LUA\", (int)sub_981600);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "SetWaitingSeqUserState",
+   "addr": "sub_97DE00",
+   "line": 456093,
+   "text": "sub_64B620(v2, \"SetWaitingSeqUserState\", (int)sub_97DE00);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "ClearWaitingSeqUserState",
+   "addr": "sub_654460",
+   "line": 456094,
+   "text": "sub_64B0E0(v2, \"ClearWaitingSeqUserState\", (int)sub_654460);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "IsWaitingSeqUserState",
+   "addr": "sub_97D480",
+   "line": 456095,
+   "text": "sub_64B380(v2, \"IsWaitingSeqUserState\", (int)sub_97D480);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "ClearKeySequence",
+   "addr": "sub_97D600",
+   "line": 456096,
+   "text": "sub_64B0E0(v2, \"ClearKeySequence\", (int)sub_97D600);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "ClearTrainingObjective",
+   "addr": "sub_97F2F0",
+   "line": 456097,
+   "text": "sub_64B0E0(v2, \"ClearTrainingObjective\", (int)sub_97F2F0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "AddTrainingObjective",
+   "addr": "sub_97F7C0",
+   "line": 456098,
+   "text": "sub_64B690(v2, \"AddTrainingObjective\", (int)sub_97F7C0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "AddTrainingObjectivePicture",
+   "addr": "sub_97E580",
+   "line": 456099,
+   "text": "sub_64B700(v2, \"AddTrainingObjectivePicture\", (int)sub_97E580);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "AddTrainingObjectivePictureScaled",
+   "addr": "sub_97E2C0",
+   "line": 456100,
+   "text": "sub_64B770(v2, \"AddTrainingObjectivePictureScaled\", (int)sub_97E2C0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "SetShowEnterMark",
+   "addr": "sub_97D4D0",
+   "line": 456101,
+   "text": "sub_64B3F0(v2, \"SetShowEnterMark\", (int)sub_97D4D0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "SetTwinkleEnterMark",
+   "addr": "sub_97D520",
+   "line": 456102,
+   "text": "sub_64B7E0(v2, \"SetTwinkleEnterMark\", (int)sub_97D520);"
+  },
+  {
+   "class": "GetElapsedTimeAfterCompletingSimpleUserState",
+   "name": "SetShowSuccessCountEffect",
+   "addr": "sub_63C020",
+   "line": 456103,
+   "text": "sub_64B3F0(v2, \"SetShowSuccessCountEffect\", (int)sub_63C020);"
+  },
+  {
+   "class": "GetTeamNum",
+   "name": "IsMyUnit",
+   "addr": "sub_6BC290",
+   "line": 456204,
+   "text": "sub_649F70(v2, \"IsMyUnit\", (int)sub_6BC290);"
+  },
+  {
+   "class": "GetUnitNum",
+   "name": "GetUnitByIndex",
+   "addr": "sub_969200",
+   "line": 456217,
+   "text": "sub_64B850(v2, \"GetUnitByIndex\", (int)sub_969200);"
+  },
+  {
+   "class": "GetWorldID",
+   "name": "SetPlayTime",
+   "addr": "sub_60D5C0",
+   "line": 456307,
+   "text": "sub_64B9A0(v2, \"SetPlayTime\", (int)sub_60D5C0);"
+  },
+  {
+   "class": "GetWorldID",
+   "name": "SetCanIntrude",
+   "addr": "sub_63C680",
+   "line": 456308,
+   "text": "sub_64BA10(v2, \"SetCanIntrude\", (int)sub_63C680);"
+  },
+  {
+   "class": "__parent",
+   "name": "Handler_EGS_ADMIN_MODIFY_UNIT_LEVEL_REQ",
+   "addr": "sub_63BE70",
+   "line": 456443,
+   "text": "sub_64A050(v2, \"Handler_EGS_ADMIN_MODIFY_UNIT_LEVEL_REQ\", (int)sub_63BE70);"
+  },
+  {
+   "class": "__parent",
+   "name": "Handler_EGS_ADMIN_CHANGE_ED_REQ",
+   "addr": "sub_63BF00",
+   "line": 456444,
+   "text": "sub_64A0C0(v2, \"Handler_EGS_ADMIN_CHANGE_ED_REQ\", (int)sub_63BF00);"
+  },
+  {
+   "class": "__parent",
+   "name": "Handler_EGS_ADMIN_KICK_USER_REQ",
+   "addr": "sub_42CE90",
+   "line": 456445,
+   "text": "sub_64A130(v2, \"Handler_EGS_ADMIN_KICK_USER_REQ\", (int)sub_42CE90);"
+  },
+  {
+   "class": "__parent",
+   "name": "Handler_EGS_ADMIN_SET_PC_BANG_REQ",
+   "addr": "sub_63BE10",
+   "line": 456446,
+   "text": "sub_64A1A0(v2, \"Handler_EGS_ADMIN_SET_PC_BANG_REQ\", (int)sub_63BE10);"
+  },
+  {
+   "class": "__parent",
+   "name": "Handler_EGS_CHANGE_SLOT_OPEN_REQ",
+   "addr": "sub_60DCF0",
+   "line": 456456,
+   "text": "sub_64A210(v2, \"Handler_EGS_CHANGE_SLOT_OPEN_REQ\", (int)sub_60DCF0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "AddChannelServerIP_LUA",
+   "addr": "sub_6544B0",
+   "line": 456459,
+   "text": "sub_64BE00(v2, \"AddChannelServerIP_LUA\", (int)sub_6544B0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetServerTimeOut",
+   "addr": "sub_63D640",
+   "line": 456464,
+   "text": "sub_64BBD0(v2, \"SetServerTimeOut\", (int)sub_63D640);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetSafetyKey",
+   "addr": "sub_4EC3F0",
+   "line": 456466,
+   "text": "sub_64BE00(v2, \"SetSafetyKey\", (int)sub_4EC3F0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "ResetFullScreenResolution",
+   "addr": "sub_4E35F0",
+   "line": 456467,
+   "text": "sub_64BC40(v2, \"ResetFullScreenResolution\", (int)sub_4E35F0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "KTDGUIOKMsgBox",
+   "addr": "sub_4F79F0",
+   "line": 456468,
+   "text": "sub_64BCB0(v2, \"KTDGUIOKMsgBox\", (int)sub_4F79F0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "KTDGUIOkAndCancelMsgBox",
+   "addr": "sub_4F7B20",
+   "line": 456469,
+   "text": "sub_64BD20(v2, \"KTDGUIOkAndCancelMsgBox\", (int)sub_4F7B20);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "InstallFont",
+   "addr": "sub_4F2B30",
+   "line": 456470,
+   "text": "sub_64BD90(v2, \"InstallFont\", (int)sub_4F2B30);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetClientVersion_LUA",
+   "addr": "sub_4EC4B0",
+   "line": 456471,
+   "text": "sub_64BE00(v2, \"SetClientVersion_LUA\", (int)sub_4EC4B0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "DeleteFile",
+   "addr": "sub_4ECAF0",
+   "line": 456472,
+   "text": "sub_64BE70(v2, \"DeleteFile\", (int)sub_4ECAF0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "BuyItemSuper_LUA",
+   "addr": "sub_4F0E70",
+   "line": 456473,
+   "text": "sub_64BEE0(v2, \"BuyItemSuper_LUA\", (int)sub_4F0E70);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "BuySuperEqipLevel_LUA",
+   "addr": "sub_4F1020",
+   "line": 456474,
+   "text": "sub_64BB60(v2, \"BuySuperEqipLevel_LUA\", (int)sub_4F1020);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetAuthLevel_LUA",
+   "addr": "sub_4ECBF0",
+   "line": 456475,
+   "text": "sub_64BF50(v2, \"SetAuthLevel_LUA\", (int)sub_4ECBF0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "GetAuthUserList_LUA",
+   "addr": "sub_4E4740",
+   "line": 456476,
+   "text": "sub_64BFC0(v2, \"GetAuthUserList_LUA\", (int)sub_4E4740);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetSubClientVersion_LUA",
+   "addr": "sub_4EC570",
+   "line": 456477,
+   "text": "sub_64BE00(v2, \"SetSubClientVersion_LUA\", (int)sub_4EC570);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "InitMyUnitSkillTree",
+   "addr": "sub_4E4850",
+   "line": 456478,
+   "text": "sub_64C030(v2, \"InitMyUnitSkillTree\", (int)sub_4E4850);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetMyUnitSP",
+   "addr": "sub_4E4890",
+   "line": 456479,
+   "text": "sub_64BB60(v2, \"SetMyUnitSP\", (int)sub_4E4890);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SendStatisticsLocLog",
+   "addr": "sub_4E5D80",
+   "line": 456480,
+   "text": "sub_64C030(v2, \"SendStatisticsLocLog\", (int)sub_4E5D80);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SendStatisticsDBLog",
+   "addr": "sub_4E5DC0",
+   "line": 456481,
+   "text": "sub_64C030(v2, \"SendStatisticsDBLog\", (int)sub_4E5DC0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "IntentionalCrash",
+   "addr": "sub_4E48D0",
+   "line": 456482,
+   "text": "sub_64C030(v2, \"IntentionalCrash\", (int)sub_4E48D0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetFreeCamera",
+   "addr": "sub_4E4900",
+   "line": 456483,
+   "text": "sub_64C0A0(v2, \"SetFreeCamera\", (int)sub_4E4900);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetWorldCameraEdit",
+   "addr": "sub_4E4980",
+   "line": 456484,
+   "text": "sub_64C0A0(v2, \"SetWorldCameraEdit\", (int)sub_4E4980);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "PlayWorldCamera",
+   "addr": "sub_4E49E0",
+   "line": 456485,
+   "text": "sub_64BB60(v2, \"PlayWorldCamera\", (int)sub_4E49E0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "EndWorldCamera",
+   "addr": "sub_4E4A40",
+   "line": 456486,
+   "text": "sub_64C030(v2, \"EndWorldCamera\", (int)sub_4E4A40);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetProjectionFov",
+   "addr": "sub_4E4A80",
+   "line": 456487,
+   "text": "sub_64BBD0(v2, \"SetProjectionFov\", (int)sub_4E4A80);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "ChangeSpirit",
+   "addr": "sub_4F0480",
+   "line": 456488,
+   "text": "sub_64BB60(v2, \"ChangeSpirit\", (int)sub_4F0480);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "ChangeVSPoint",
+   "addr": "sub_4F04F0",
+   "line": 456489,
+   "text": "sub_64C110(v2, \"ChangeVSPoint\", (int)sub_4F04F0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetShowUnitViewerUI",
+   "addr": "sub_63D650",
+   "line": 456490,
+   "text": "sub_64C0A0(v2, \"SetShowUnitViewerUI\", (int)sub_63D650);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "ChangeUnitClass",
+   "addr": "sub_4F0580",
+   "line": 456491,
+   "text": "sub_64C180(v2, \"ChangeUnitClass\", (int)sub_4F0580);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetSquareMaxUserNum",
+   "addr": "sub_63D660",
+   "line": 456492,
+   "text": "sub_64BB60(v2, \"SetSquareMaxUserNum\", (int)sub_63D660);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "GetTitleCheat",
+   "addr": "sub_4F05F0",
+   "line": 456493,
+   "text": "sub_64BC40(v2, \"GetTitleCheat\", (int)sub_4F05F0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetEnabledDeveloperCheatCode",
+   "addr": "sub_63D670",
+   "line": 456494,
+   "text": "sub_64C0A0(v2, \"SetEnabledDeveloperCheatCode\", (int)sub_63D670);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "IncreasePartyFeverPoint",
+   "addr": "sub_4E5E00",
+   "line": 456495,
+   "text": "sub_64BB60(v2, \"IncreasePartyFeverPoint\", (int)sub_4E5E00);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "GetItemSetForTest",
+   "addr": "sub_4E5E40",
+   "line": 456496,
+   "text": "sub_64C030(v2, \"GetItemSetForTest\", (int)sub_4E5E40);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "SetGuestUserMode",
+   "addr": "sub_4F06F0",
+   "line": 456497,
+   "text": "sub_64C0A0(v2, \"SetGuestUserMode\", (int)sub_4F06F0);"
+  },
+  {
+   "class": "CX2Main",
+   "name": "WarpByCommand",
+   "addr": "sub_4E4C30",
+   "line": 456498,
+   "text": "sub_64BB60(v2, \"WarpByCommand\", (int)sub_4E4C30);"
+  },
+  {
+   "class": "CX2QuestManager",
+   "name": "AddQuestTemplet_LUA",
+   "addr": "sub_9575F0",
+   "line": 456500,
+   "text": "sub_64A280(v2, \"AddQuestTemplet_LUA\", (int)sub_9575F0);"
+  },
+  {
+   "class": "CX2QuestManager",
+   "name": "AddSubQuestTemplet_LUA",
+   "addr": "sub_956330",
+   "line": 456501,
+   "text": "sub_64A280(v2, \"AddSubQuestTemplet_LUA\", (int)sub_956330);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddItemTemplet",
+   "addr": "sub_664A00",
+   "line": 456503,
+   "text": "sub_64C1F0(v2, \"AddItemTemplet\", (int)sub_664A00);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddShopItemList_LUA",
+   "addr": "sub_660600",
+   "line": 456504,
+   "text": "sub_64C1F0(v2, \"AddShopItemList_LUA\", (int)sub_660600);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddShopItemGroup_LUA",
+   "addr": "sub_65F640",
+   "line": 456505,
+   "text": "sub_64C1F0(v2, \"AddShopItemGroup_LUA\", (int)sub_65F640);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddRandomItemTemplet",
+   "addr": "sub_660F80",
+   "line": 456506,
+   "text": "sub_64C260(v2, \"AddRandomItemTemplet\", (int)sub_660F80);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddManufactureTemplet",
+   "addr": "sub_6616A0",
+   "line": 456507,
+   "text": "sub_64C1F0(v2, \"AddManufactureTemplet\", (int)sub_6616A0);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddManufactureVillageData",
+   "addr": "sub_6632C0",
+   "line": 456508,
+   "text": "sub_64C2D0(v2, \"AddManufactureVillageData\", (int)sub_6632C0);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddManufactureResultGroup",
+   "addr": "sub_662BC0",
+   "line": 456509,
+   "text": "sub_64C2D0(v2, \"AddManufactureResultGroup\", (int)sub_662BC0);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddPackageItemData",
+   "addr": "sub_666B50",
+   "line": 456510,
+   "text": "sub_64C340(v2, \"AddPackageItemData\", (int)sub_666B50);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddSetItemData_LUA",
+   "addr": "sub_6666D0",
+   "line": 456511,
+   "text": "sub_64C1F0(v2, \"AddSetItemData_LUA\", (int)sub_6666D0);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddItemExchangeGroup",
+   "addr": "sub_65F9C0",
+   "line": 456512,
+   "text": "sub_64C3B0(v2, \"AddItemExchangeGroup\", (int)sub_65F9C0);"
+  },
+  {
+   "class": "CX2ItemManager",
+   "name": "AddItemExchangeData",
+   "addr": "sub_664190",
+   "line": 456513,
+   "text": "sub_64C420(v2, \"AddItemExchangeData\", (int)sub_664190);"
+  },
+  {
+   "class": "CX2RewardTable",
+   "name": "AddRewardData",
+   "addr": "sub_97C9A0",
+   "line": 456515,
+   "text": "sub_64C490(v2, \"AddRewardData\", (int)sub_97C9A0);"
+  },
+  {
+   "class": "CX2UnitManager",
+   "name": "AddUnitTemplet",
+   "addr": "sub_8F7080",
+   "line": 456518,
+   "text": "sub_64A2F0(v2, \"AddUnitTemplet\", (int)sub_8F7080);"
+  },
+  {
+   "class": "CX2UnitManager",
+   "name": "AddNPCTemplet",
+   "addr": "sub_8F74C0",
+   "line": 456519,
+   "text": "sub_64A2F0(v2, \"AddNPCTemplet\", (int)sub_8F74C0);"
+  },
+  {
+   "class": "CX2UnitManager",
+   "name": "AddNPCStat",
+   "addr": "sub_8F8DA0",
+   "line": 456520,
+   "text": "sub_64A2F0(v2, \"AddNPCStat\", (int)sub_8F8DA0);"
+  },
+  {
+   "class": "CX2UnitManager",
+   "name": "AddNPCExtraAbility_LUA",
+   "addr": "sub_8F7890",
+   "line": 456521,
+   "text": "sub_64A2F0(v2, \"AddNPCExtraAbility_LUA\", (int)sub_8F7890);"
+  },
+  {
+   "class": "CX2UIUnitManager",
+   "name": "ClearAllUIUnit",
+   "addr": "sub_93E740",
+   "line": 456523,
+   "text": "sub_64C570(v2, \"ClearAllUIUnit\", (int)sub_93E740);"
+  },
+  {
+   "class": "CX2WorldManager",
+   "name": "AddWorldData",
+   "addr": "sub_92D100",
+   "line": 456525,
+   "text": "sub_64A360(v2, \"AddWorldData\", (int)sub_92D100);"
+  },
+  {
+   "class": "CX2WorldManager",
+   "name": "SetPreprocessingData",
+   "addr": "sub_92D820",
+   "line": 456526,
+   "text": "sub_64A360(v2, \"SetPreprocessingData\", (int)sub_92D820);"
+  },
+  {
+   "class": "CX2World",
+   "name": "SetOriginColor_LUA",
+   "addr": "sub_8ECA40",
+   "line": 456528,
+   "text": "sub_64C5E0(v2, \"SetOriginColor_LUA\", (int)sub_8ECA40);"
+  },
+  {
+   "class": "CX2World",
+   "name": "SetLightColor_LUA",
+   "addr": "sub_8ECA20",
+   "line": 456529,
+   "text": "sub_64C5E0(v2, \"SetLightColor_LUA\", (int)sub_8ECA20);"
+  },
+  {
+   "class": "CX2World",
+   "name": "SetLightPos",
+   "addr": "sub_8ECA00",
+   "line": 456530,
+   "text": "sub_64C5E0(v2, \"SetLightPos\", (int)sub_8ECA00);"
+  },
+  {
+   "class": "CX2World",
+   "name": "SetLineMap",
+   "addr": "sub_8EFB80",
+   "line": 456531,
+   "text": "sub_64C650(v2, \"SetLineMap\", (int)sub_8EFB80);"
+  },
+  {
+   "class": "CX2World",
+   "name": "SetBGM",
+   "addr": "sub_8EFD30",
+   "line": 456532,
+   "text": "sub_64C6C0(v2, \"SetBGM\", (int)sub_8EFD30);"
+  },
+  {
+   "class": "CX2World",
+   "name": "PlayBGM",
+   "addr": "sub_8EF880",
+   "line": 456533,
+   "text": "sub_64C730(v2, \"PlayBGM\", (int)sub_8EF880);"
+  },
+  {
+   "class": "CX2World",
+   "name": "StopBGM",
+   "addr": "sub_8ECC00",
+   "line": 456534,
+   "text": "sub_64C730(v2, \"StopBGM\", (int)sub_8ECC00);"
+  },
+  {
+   "class": "CX2World",
+   "name": "AddEffectBGM_LUA",
+   "addr": "sub_8EFE10",
+   "line": 456535,
+   "text": "sub_64C6C0(v2, \"AddEffectBGM_LUA\", (int)sub_8EFE10);"
+  },
+  {
+   "class": "CX2World",
+   "name": "Add3DEffectBGM_LUA",
+   "addr": "sub_8EFF20",
+   "line": 456536,
+   "text": "sub_64C7A0(v2, \"Add3DEffectBGM_LUA\", (int)sub_8EFF20);"
+  },
+  {
+   "class": "CX2World",
+   "name": "CreateSkyDome",
+   "addr": "sub_8EF940",
+   "line": 456537,
+   "text": "sub_64C810(v2, \"CreateSkyDome\", (int)sub_8EF940);"
+  },
+  {
+   "class": "CX2World",
+   "name": "CreateObjectMesh",
+   "addr": "sub_8F1CD0",
+   "line": 456538,
+   "text": "sub_64C880(v2, \"CreateObjectMesh\", (int)sub_8F1CD0);"
+  },
+  {
+   "class": "CX2World",
+   "name": "CreateLensFlare",
+   "addr": "sub_8EF9D0",
+   "line": 456539,
+   "text": "sub_64C8F0(v2, \"CreateLensFlare\", (int)sub_8EF9D0);"
+  },
+  {
+   "class": "CX2World",
+   "name": "CreateObjectSkinMesh",
+   "addr": "sub_8F1BA0",
+   "line": 456540,
+   "text": "sub_64C960(v2, \"CreateObjectSkinMesh\", (int)sub_8F1BA0);"
+  },
+  {
+   "class": "CX2World",
+   "name": "CreateObjectLightFlow",
+   "addr": "sub_8F1A90",
+   "line": 456541,
+   "text": "sub_64C9D0(v2, \"CreateObjectLightFlow\", (int)sub_8F1A90);"
+  },
+  {
+   "class": "CX2World",
+   "name": "CreateObjectParticle",
+   "addr": "sub_8F1980",
+   "line": 456542,
+   "text": "sub_64CA40(v2, \"CreateObjectParticle\", (int)sub_8F1980);"
+  },
+  {
+   "class": "CX2World",
+   "name": "CreateObjectParticleDelay",
+   "addr": "sub_8F1870",
+   "line": 456543,
+   "text": "sub_64CAB0(v2, \"CreateObjectParticleDelay\", (int)sub_8F1870);"
+  },
+  {
+   "class": "CX2World",
+   "name": "AddSyncObject",
+   "addr": "sub_649B20",
+   "line": 456544,
+   "text": "sub_64CB20(v2, \"AddSyncObject\", (int)sub_649B20);"
+  },
+  {
+   "class": "CX2World",
+   "name": "CreateWorldLayer",
+   "addr": "sub_8EFA80",
+   "line": 456545,
+   "text": "sub_64CB90(v2, \"CreateWorldLayer\", (int)sub_8EFA80);"
+  },
+  {
+   "class": "CX2World",
+   "name": "SetWorldColor",
+   "addr": "sub_528130",
+   "line": 456546,
+   "text": "sub_64CC00(v2, \"SetWorldColor\", (int)sub_528130);"
+  },
+  {
+   "class": "GetRenderLineMap",
+   "name": "SetRenderLineMap",
+   "addr": "sub_63C580",
+   "line": 456558,
+   "text": "sub_64CC70(v2, \"SetRenderLineMap\", (int)sub_63C580);"
+  },
+  {
+   "class": "GetRenderLineMap",
+   "name": "SetFogWorld",
+   "addr": "sub_8ECB00",
+   "line": 456559,
+   "text": "sub_64CCE0(v2, \"SetFogWorld\", (int)sub_8ECB00);"
+  },
+  {
+   "class": "GetRenderLineMap",
+   "name": "SetLookAt",
+   "addr": "sub_63C5D0",
+   "line": 456560,
+   "text": "sub_64CD50(v2, \"SetLookAt\", (int)sub_63C5D0);"
+  },
+  {
+   "class": "GetRenderLineMap",
+   "name": "SetEye",
+   "addr": "sub_63C600",
+   "line": 456561,
+   "text": "sub_64CD50(v2, \"SetEye\", (int)sub_63C600);"
+  },
+  {
+   "class": "GetRenderLineMap",
+   "name": "SetSquareCameraSetting",
+   "addr": "sub_63C590",
+   "line": 456562,
+   "text": "sub_64C5E0(v2, \"SetSquareCameraSetting\", (int)sub_63C590);"
+  },
+  {
+   "class": "GetRenderLineMap",
+   "name": "SetGravityAndSpeedRate",
+   "addr": "sub_63C630",
+   "line": 456564,
+   "text": "sub_64CE30(v2, \"SetGravityAndSpeedRate\", (int)sub_63C630);"
+  },
+  {
+   "class": "GetRenderLineMap",
+   "name": "SetUnitAnimSpeedRate",
+   "addr": "sub_63C640",
+   "line": 456565,
+   "text": "sub_64CE30(v2, \"SetUnitAnimSpeedRate\", (int)sub_63C640);"
+  },
+  {
+   "class": "GetRenderLineMap",
+   "name": "SetWorldCamera",
+   "addr": "sub_8F0090",
+   "line": 456567,
+   "text": "sub_64C650(v2, \"SetWorldCamera\", (int)sub_8F0090);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetName",
+   "addr": "sub_969790",
+   "line": 456577,
+   "text": "sub_64CEA0(v2, \"SetName\", (int)sub_969790, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetPos",
+   "addr": "sub_969520",
+   "line": 456578,
+   "text": "sub_64CF10(v2, \"SetPos\", (int)sub_969520, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAngleDegree",
+   "addr": "sub_969560",
+   "line": 456579,
+   "text": "sub_64CF10(v2, \"SetAngleDegree\", (int)sub_969560, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetColorFactor",
+   "addr": "sub_63C060",
+   "line": 456580,
+   "text": "sub_64CF80(v2, \"SetColorFactor\", (int)sub_63C060, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetScale",
+   "addr": "sub_9695C0",
+   "line": 456581,
+   "text": "sub_64CF10(v2, \"SetScale\", (int)sub_9695C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUseWorldColor",
+   "addr": "sub_63BFF0",
+   "line": 456582,
+   "text": "sub_64CFF0(v2, \"SetUseWorldColor\", (int)sub_63BFF0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetHideDistance",
+   "addr": "sub_63C000",
+   "line": 456583,
+   "text": "sub_64D060(v2, \"SetHideDistance\", (int)sub_63C000, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetHideNearDistance",
+   "addr": "sub_63C010",
+   "line": 456584,
+   "text": "sub_64D060(v2, \"SetHideNearDistance\", (int)sub_63C010, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetForceShow",
+   "addr": "sub_63C020",
+   "line": 456585,
+   "text": "sub_64CFF0(v2, \"SetForceShow\", (int)sub_63C020, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetOriginalColorFactor",
+   "addr": "sub_63C030",
+   "line": 456586,
+   "text": "sub_64CF80(v2, \"SetOriginalColorFactor\", (int)sub_63C030, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTex",
+   "addr": "sub_97AF10",
+   "line": 456596,
+   "text": "sub_64D0D0(v2, \"SetTex\", (int)sub_97AF10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetColor",
+   "addr": "sub_63C4D0",
+   "line": 456597,
+   "text": "sub_64D140(v2, \"SetColor\", (int)sub_63C4D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetPos",
+   "addr": "sub_97A9E0",
+   "line": 456598,
+   "text": "sub_64D1B0(v2, \"SetPos\", (int)sub_97A9E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTexUV",
+   "addr": "sub_63C500",
+   "line": 456600,
+   "text": "sub_64D290(v2, \"SetTexUV\", (int)sub_63C500, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFeedBackUV",
+   "addr": "sub_63C530",
+   "line": 456601,
+   "text": "sub_64D290(v2, \"SetFeedBackUV\", (int)sub_63C530, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetInitShow",
+   "addr": "sub_640A30",
+   "line": 456603,
+   "text": "sub_64D300(v2, \"SetInitShow\", (int)sub_640A30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetXMesh",
+   "addr": "sub_979E30",
+   "line": 456613,
+   "text": "sub_64D370(v2, \"SetXMesh\", (int)sub_979E30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetXMeshLOD",
+   "addr": "sub_97A0C0",
+   "line": 456614,
+   "text": "sub_64D370(v2, \"SetXMeshLOD\", (int)sub_97A0C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetMultiTexXET",
+   "addr": "sub_97A360",
+   "line": 456615,
+   "text": "sub_64D370(v2, \"SetMultiTexXET\", (int)sub_97A360, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetChangeTexXET",
+   "addr": "sub_97A480",
+   "line": 456616,
+   "text": "sub_64D370(v2, \"SetChangeTexXET\", (int)sub_97A480, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetCanHide",
+   "addr": "sub_63C0B0",
+   "line": 456617,
+   "text": "sub_64D3E0(v2, \"SetCanHide\", (int)sub_63C0B0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetNotRenderWhenHidden",
+   "addr": "sub_63C0D0",
+   "line": 456618,
+   "text": "sub_64D450(v2, \"SetNotRenderWhenHidden\", (int)sub_63C0D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetBillboardType",
+   "addr": "sub_63C0E0",
+   "line": 456619,
+   "text": "sub_64D4C0(v2, \"SetBillboardType\", (int)sub_63C0E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetRenderParam",
+   "addr": "sub_63BE50",
+   "line": 456620,
+   "text": "sub_64D530(v2, \"GetRenderParam\", (int)sub_63BE50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTex0UVSpeed",
+   "addr": "sub_63C0F0",
+   "line": 456621,
+   "text": "sub_64D5A0(v2, \"SetTex0UVSpeed\", (int)sub_63C0F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTex1UVSpeed",
+   "addr": "sub_63C110",
+   "line": 456622,
+   "text": "sub_64D5A0(v2, \"SetTex1UVSpeed\", (int)sub_63C110, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTex2UVSpeed",
+   "addr": "sub_63C160",
+   "line": 456623,
+   "text": "sub_64D5A0(v2, \"SetTex2UVSpeed\", (int)sub_63C160, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFog",
+   "addr": "sub_9792F0",
+   "line": 456624,
+   "text": "sub_64D610(v2, \"SetFog\", (int)sub_9792F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "PlayAnim",
+   "addr": "sub_977700",
+   "line": 456634,
+   "text": "sub_64D680(v2, \"PlayAnim\", (int)sub_977700, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "AddAnim",
+   "addr": "sub_979060",
+   "line": 456635,
+   "text": "sub_64D6F0(v2, \"AddAnim\", (int)sub_979060, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAnimSpeed",
+   "addr": "sub_63C1E0",
+   "line": 456636,
+   "text": "sub_64D760(v2, \"SetAnimSpeed\", (int)sub_63C1E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAnimAniXET",
+   "addr": "sub_978560",
+   "line": 456637,
+   "text": "sub_64D6F0(v2, \"SetAnimAniXET\", (int)sub_978560, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetXSkinMotion",
+   "addr": "sub_978370",
+   "line": 456638,
+   "text": "sub_64D6F0(v2, \"SetXSkinMotion\", (int)sub_978370, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetMeshAniXET",
+   "addr": "sub_9788C0",
+   "line": 456639,
+   "text": "sub_64D6F0(v2, \"SetMeshAniXET\", (int)sub_9788C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetMultiTexXET",
+   "addr": "sub_978990",
+   "line": 456640,
+   "text": "sub_64D6F0(v2, \"SetMultiTexXET\", (int)sub_978990, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetChangeTexXET",
+   "addr": "sub_978A60",
+   "line": 456641,
+   "text": "sub_64D6F0(v2, \"SetChangeTexXET\", (int)sub_978A60, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "AddXSkinModel",
+   "addr": "sub_978630",
+   "line": 456642,
+   "text": "sub_64D6F0(v2, \"AddXSkinModel\", (int)sub_978630, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetCanHide",
+   "addr": "sub_63C130",
+   "line": 456643,
+   "text": "sub_64D7D0(v2, \"SetCanHide\", (int)sub_63C130, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetRenderParam",
+   "addr": "sub_63BE50",
+   "line": 456645,
+   "text": "sub_64D8B0(v2, \"GetRenderParam\", (int)sub_63BE50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetOccasionalEventTime",
+   "addr": "sub_63C1C0",
+   "line": 456646,
+   "text": "sub_64D760(v2, \"SetOccasionalEventTime\", (int)sub_63C1C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTex0UVSpeed",
+   "addr": "sub_63C160",
+   "line": 456648,
+   "text": "sub_64D920(v2, \"SetTex0UVSpeed\", (int)sub_63C160, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTex1UVSpeed",
+   "addr": "sub_63C180",
+   "line": 456649,
+   "text": "sub_64D920(v2, \"SetTex1UVSpeed\", (int)sub_63C180, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTex2UVSpeed",
+   "addr": "sub_63C1A0",
+   "line": 456650,
+   "text": "sub_64D920(v2, \"SetTex2UVSpeed\", (int)sub_63C1A0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFog",
+   "addr": "sub_977010",
+   "line": 456651,
+   "text": "sub_64D990(v2, \"SetFog\", (int)sub_977010, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetCartoonRender",
+   "addr": "sub_977080",
+   "line": 456652,
+   "text": "sub_64DA00(v2, \"SetCartoonRender\", (int)sub_977080, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "PlayLocalInterval",
+   "addr": "sub_63C260",
+   "line": 456653,
+   "text": "sub_64D760(v2, \"PlayLocalInterval\", (int)sub_63C260, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetXMesh",
+   "addr": "sub_976E30",
+   "line": 456663,
+   "text": "sub_64DA70(v2, \"SetXMesh\", (int)sub_976E30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFlowMin",
+   "addr": "sub_63C270",
+   "line": 456664,
+   "text": "sub_64DAE0(v2, \"SetFlowMin\", (int)sub_63C270, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFlowMax",
+   "addr": "sub_63C280",
+   "line": 456665,
+   "text": "sub_64DAE0(v2, \"SetFlowMax\", (int)sub_63C280, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFlowSpeed",
+   "addr": "sub_63C290",
+   "line": 456666,
+   "text": "sub_64DAE0(v2, \"SetFlowSpeed\", (int)sub_63C290, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetWide",
+   "addr": "sub_63C2A0",
+   "line": 456667,
+   "text": "sub_64DAE0(v2, \"SetWide\", (int)sub_63C2A0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetNowPoint",
+   "addr": "sub_63C2B0",
+   "line": 456668,
+   "text": "sub_64DAE0(v2, \"SetNowPoint\", (int)sub_63C2B0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetRenderParam",
+   "addr": "sub_63BE50",
+   "line": 456670,
+   "text": "sub_64DBC0(v2, \"GetRenderParam\", (int)sub_63BE50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetCanHide",
+   "addr": "sub_63C2D0",
+   "line": 456680,
+   "text": "sub_64DC30(v2, \"SetCanHide\", (int)sub_63C2D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetParticlePos",
+   "addr": "sub_63C2E0",
+   "line": 456681,
+   "text": "sub_64DCA0(v2, \"SetParticlePos\", (int)sub_63C2E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetEmitMinMax",
+   "addr": "sub_6409B0",
+   "line": 456682,
+   "text": "sub_64DD10(v2, \"SetEmitMinMax\", (int)sub_6409B0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTriggerCount",
+   "addr": "sub_63C360",
+   "line": 456683,
+   "text": "sub_64DD80(v2, \"SetTriggerCount\", (int)sub_63C360, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTriggerTime",
+   "addr": "sub_63C3B0",
+   "line": 456684,
+   "text": "sub_64DDF0(v2, \"SetTriggerTime\", (int)sub_63C3B0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetDrawCount",
+   "addr": "sub_63C400",
+   "line": 456685,
+   "text": "sub_64DD80(v2, \"SetDrawCount\", (int)sub_63C400, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetCullCheck",
+   "addr": "sub_63C440",
+   "line": 456686,
+   "text": "sub_64DC30(v2, \"SetCullCheck\", (int)sub_63C440, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetParticleType",
+   "addr": "sub_63C480",
+   "line": 456687,
+   "text": "sub_64DE60(v2, \"SetParticleType\", (int)sub_63C480, 0);"
+  },
+  {
+   "class": "GetNowSubStage",
+   "name": "StartGoEffect",
+   "addr": "sub_9757E0",
+   "line": 456712,
+   "text": "sub_64DED0(v2, \"StartGoEffect\", (int)sub_9757E0);"
+  },
+  {
+   "class": "GetNowSubStage",
+   "name": "StopGoEffect",
+   "addr": "sub_975980",
+   "line": 456713,
+   "text": "sub_64DF40(v2, \"StopGoEffect\", (int)sub_975980);"
+  },
+  {
+   "class": "GetNowSubStage",
+   "name": "IsGoEffectOn",
+   "addr": "sub_9759B0",
+   "line": 456714,
+   "text": "sub_64DFB0(v2, \"IsGoEffectOn\", (int)sub_9759B0);"
+  },
+  {
+   "class": "CX2DungeonSubStage",
+   "name": "ClearSubStage",
+   "addr": "sub_902220",
+   "line": 456716,
+   "text": "sub_64E020(v2, \"ClearSubStage\", (int)sub_902220);"
+  },
+  {
+   "class": "GetWinWhenTimeOut",
+   "name": "SetWinWhenTimeOut",
+   "addr": "sub_63D520",
+   "line": 456728,
+   "text": "sub_64E090(v2, \"SetWinWhenTimeOut\", (int)sub_63D520);"
+  },
+  {
+   "class": "CX2DungeonManager",
+   "name": "AddDungeonData",
+   "addr": "sub_8F4D40",
+   "line": 456763,
+   "text": "sub_64A3D0(v2, \"AddDungeonData\", (int)sub_8F4D40);"
+  },
+  {
+   "class": "CX2DungeonManager",
+   "name": "AddDefaultRoomTitle_LUA",
+   "addr": "sub_8F2EC0",
+   "line": 456764,
+   "text": "sub_64A440(v2, \"AddDefaultRoomTitle_LUA\", (int)sub_8F2EC0);"
+  },
+  {
+   "class": "CX2Camera",
+   "name": "NomalTrackingCamera_LUA",
+   "addr": "sub_63C690",
+   "line": 456766,
+   "text": "sub_64E100(v2, \"NomalTrackingCamera_LUA\", (int)sub_63C690);"
+  },
+  {
+   "class": "CX2Camera",
+   "name": "PartsLookTrackingCamera_LUA",
+   "addr": "sub_63C6E0",
+   "line": 456767,
+   "text": "sub_64E170(v2, \"PartsLookTrackingCamera_LUA\", (int)sub_63C6E0);"
+  },
+  {
+   "class": "CX2Camera",
+   "name": "NomalDirectCamera_LUA",
+   "addr": "sub_63C730",
+   "line": 456768,
+   "text": "sub_64E1E0(v2, \"NomalDirectCamera_LUA\", (int)sub_63C730);"
+  },
+  {
+   "class": "CX2Camera",
+   "name": "PartsLookDirectCamera_LUA",
+   "addr": "sub_63C770",
+   "line": 456769,
+   "text": "sub_64E250(v2, \"PartsLookDirectCamera_LUA\", (int)sub_63C770);"
+  },
+  {
+   "class": "CX2Camera",
+   "name": "PartsLookTrackingCameraByNpc_LUA",
+   "addr": "sub_63C7C0",
+   "line": 456770,
+   "text": "sub_64E2C0(v2, \"PartsLookTrackingCameraByNpc_LUA\", (int)sub_63C7C0);"
+  },
+  {
+   "class": "GetCamera",
+   "name": "AddWorldCameraData_LUA",
+   "addr": "sub_562830",
+   "line": 456782,
+   "text": "sub_64E330(v2, \"AddWorldCameraData_LUA\", (int)sub_562830);"
+  },
+  {
+   "class": "CX2Game",
+   "name": "IsHost",
+   "addr": "sub_42CE80",
+   "line": 456784,
+   "text": "sub_64E3A0(v2, \"IsHost\", (int)sub_42CE80);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "GetX2Camera",
+   "addr": "sub_42CEB0",
+   "line": 456841,
+   "text": "sub_64E480(v2, \"GetX2Camera\", (int)sub_42CEB0);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "GetFocusUnitPos_LUA",
+   "addr": "sub_528C50",
+   "line": 456842,
+   "text": "sub_64E4F0(v2, \"GetFocusUnitPos_LUA\", (int)sub_528C50);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "LiveUserUnitNum",
+   "addr": "sub_529030",
+   "line": 456843,
+   "text": "sub_64E560(v2, \"LiveUserUnitNum\", (int)sub_529030);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "LiveActiveNPCNum",
+   "addr": "sub_52CA80",
+   "line": 456844,
+   "text": "sub_64E560(v2, \"LiveActiveNPCNum\", (int)sub_52CA80);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "LiveNPCNumType_LUA",
+   "addr": "sub_5290E0",
+   "line": 456845,
+   "text": "sub_64E5D0(v2, \"LiveNPCNumType_LUA\", (int)sub_5290E0);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "IsKillNPCKeyCode_LUA",
+   "addr": "sub_5307E0",
+   "line": 456846,
+   "text": "sub_64E640(v2, \"IsKillNPCKeyCode_LUA\", (int)sub_5307E0);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "LiveKeyCodeNPCNum",
+   "addr": "sub_52CAD0",
+   "line": 456847,
+   "text": "sub_64E6B0(v2, \"LiveKeyCodeNPCNum\", (int)sub_52CAD0);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "SetWorldColor_LUA",
+   "addr": "sub_5286A0",
+   "line": 456849,
+   "text": "sub_64E790(v2, \"SetWorldColor_LUA\", (int)sub_5286A0);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "GetLineMap",
+   "addr": "sub_63D2B0",
+   "line": 456850,
+   "text": "sub_64E800(v2, \"GetLineMap\", (int)sub_63D2B0);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "CreateNPCReq_LUA",
+   "addr": "sub_5384D0",
+   "line": 456851,
+   "text": "sub_64E870(v2, \"CreateNPCReq_LUA\", (int)sub_5384D0);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "CreateNPCReq_LUA2",
+   "addr": "sub_538610",
+   "line": 456852,
+   "text": "sub_64E8E0(v2, \"CreateNPCReq_LUA2\", (int)sub_538610);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "CreateNPCReqElite",
+   "addr": "sub_538530",
+   "line": 456853,
+   "text": "sub_64E950(v2, \"CreateNPCReqElite\", (int)sub_538530);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "CreateNPCReqAlly",
+   "addr": "sub_5385A0",
+   "line": 456854,
+   "text": "sub_64E9C0(v2, \"CreateNPCReqAlly\", (int)sub_5385A0);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "PushCreateNPCReq_Lua",
+   "addr": "sub_538740",
+   "line": 456855,
+   "text": "sub_64EA30(v2, \"PushCreateNPCReq_Lua\", (int)sub_538740);"
+  },
+  {
+   "class": "GetEffectSet",
+   "name": "FlushCreateNPCReq",
+   "addr": "sub_5387A0",
+   "line": 456856,
+   "text": "sub_64EAA0(v2, \"FlushCreateNPCReq\", (int)sub_5387A0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "PauseNPCAI",
+   "addr": "sub_5297C0",
+   "line": 456902,
+   "text": "sub_64EBF0(v2, \"PauseNPCAI\", (int)sub_5297C0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "KillNPC",
+   "addr": "sub_529820",
+   "line": 456904,
+   "text": "sub_64ECD0(v2, \"KillNPC\", (int)sub_529820);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "EnableAllNPCAI",
+   "addr": "sub_527D60",
+   "line": 456905,
+   "text": "sub_64EC60(v2, \"EnableAllNPCAI\", (int)sub_527D60);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "SetFreeCamera",
+   "addr": "sub_529990",
+   "line": 456906,
+   "text": "sub_64EC60(v2, \"SetFreeCamera\", (int)sub_529990);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "GetWorld",
+   "addr": "sub_63BF40",
+   "line": 456908,
+   "text": "sub_64EDB0(v2, \"GetWorld\", (int)sub_63BF40);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "SetShowAllUnitGageBar",
+   "addr": "sub_529A60",
+   "line": 456909,
+   "text": "sub_64EC60(v2, \"SetShowAllUnitGageBar\", (int)sub_529A60);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "GetUnitNum",
+   "addr": "sub_63BF30",
+   "line": 456910,
+   "text": "sub_64E560(v2, \"GetUnitNum\", (int)sub_63BF30);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "GetUserUnitByUID",
+   "addr": "sub_63BE40",
+   "line": 456914,
+   "text": "sub_64EF00(v2, \"GetUserUnitByUID\", (int)sub_63BE40);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "GetNPCUnitListSize",
+   "addr": "sub_63BE90",
+   "line": 456915,
+   "text": "sub_64E560(v2, \"GetNPCUnitListSize\", (int)sub_63BE90);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "GetNPCUnitByUID",
+   "addr": "sub_63BF60",
+   "line": 456917,
+   "text": "sub_64E720(v2, \"GetNPCUnitByUID\", (int)sub_63BF60);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "GetNPCUnitByKeyCode",
+   "addr": "sub_63BFD0",
+   "line": 456918,
+   "text": "sub_64E720(v2, \"GetNPCUnitByKeyCode\", (int)sub_63BFD0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "GetSlideShot",
+   "addr": "sub_529A50",
+   "line": 456922,
+   "text": "sub_64EF70(v2, \"GetSlideShot\", (int)sub_529A50);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "SetEnableAllNPCConditionTable",
+   "addr": "sub_529940",
+   "line": 456923,
+   "text": "sub_64EC60(v2, \"SetEnableAllNPCConditionTable\", (int)sub_529940);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "EnableAllNPCEventProcess",
+   "addr": "sub_5298E0",
+   "line": 456924,
+   "text": "sub_64EC60(v2, \"EnableAllNPCEventProcess\", (int)sub_5298E0);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "SetEnableAllKeyProcess",
+   "addr": "sub_528690",
+   "line": 456925,
+   "text": "sub_64EC60(v2, \"SetEnableAllKeyProcess\", (int)sub_528690);"
+  },
+  {
+   "class": "GetElapsedTimeAfterLastKeyboardInput",
+   "name": "SetEnableCommandKeyProcess",
+   "addr": "sub_63D2E0",
+   "line": 456926,
+   "text": "sub_64EC60(v2, \"SetEnableCommandKeyProcess\", (int)sub_63D2E0);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetNPCStartPos",
+   "addr": "sub_641BD0",
+   "line": 456938,
+   "text": "sub_64EFE0(v2, \"GetNPCStartPos\", (int)sub_641BD0);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "AnyUserUnitInRange",
+   "addr": "sub_529B70",
+   "line": 456939,
+   "text": "sub_64F050(v2, \"AnyUserUnitInRange\", (int)sub_529B70);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetNearNPCUnitUIDInStart_LUA",
+   "addr": "sub_52A520",
+   "line": 456940,
+   "text": "sub_64F0C0(v2, \"GetNearNPCUnitUIDInStart_LUA\", (int)sub_52A520);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetNearNPCUnitUID_LUA",
+   "addr": "sub_52A640",
+   "line": 456941,
+   "text": "sub_64F0C0(v2, \"GetNearNPCUnitUID_LUA\", (int)sub_52A640);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "IsNearNPCUnitUID_LUA",
+   "addr": "sub_529D80",
+   "line": 456942,
+   "text": "sub_64F130(v2, \"IsNearNPCUnitUID_LUA\", (int)sub_529D80);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetNearestUserUnitUID_LUA",
+   "addr": "sub_52A020",
+   "line": 456943,
+   "text": "sub_64F1A0(v2, \"GetNearestUserUnitUID_LUA\", (int)sub_52A020);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetFixedDistancePosition_LUA",
+   "addr": "sub_529F90",
+   "line": 456944,
+   "text": "sub_64F210(v2, \"GetFixedDistancePosition_LUA\", (int)sub_529F90);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetDist_LUA",
+   "addr": "sub_529FC0",
+   "line": 456945,
+   "text": "sub_64F280(v2, \"GetDist_LUA\", (int)sub_529FC0);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetNearestUserUnitPos_LUA",
+   "addr": "sub_52A140",
+   "line": 456946,
+   "text": "sub_64F2F0(v2, \"GetNearestUserUnitPos_LUA\", (int)sub_52A140);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetFarthestUserUnitPos_LUA",
+   "addr": "sub_52A3C0",
+   "line": 456947,
+   "text": "sub_64F2F0(v2, \"GetFarthestUserUnitPos_LUA\", (int)sub_52A3C0);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetUserUnitNum_LUA",
+   "addr": "sub_63BFB0",
+   "line": 456948,
+   "text": "sub_64E560(v2, \"GetUserUnitNum_LUA\", (int)sub_63BFB0);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "ChangeRebirthStateNPCUnit_LUA",
+   "addr": "sub_52AA00",
+   "line": 456949,
+   "text": "sub_64E640(v2, \"ChangeRebirthStateNPCUnit_LUA\", (int)sub_52AA00);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "GetEmptyStartPos",
+   "addr": "sub_530330",
+   "line": 456950,
+   "text": "sub_64E4F0(v2, \"GetEmptyStartPos\", (int)sub_530330);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "SetAllNPCMPFull",
+   "addr": "sub_52D880",
+   "line": 456951,
+   "text": "sub_64EAA0(v2, \"SetAllNPCMPFull\", (int)sub_52D880);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "SetLastKillCheck",
+   "addr": "sub_63D2F0",
+   "line": 456952,
+   "text": "sub_64EC60(v2, \"SetLastKillCheck\", (int)sub_63D2F0);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "SetLastkillShotTime",
+   "addr": "sub_63D350",
+   "line": 456953,
+   "text": "sub_64EBF0(v2, \"SetLastkillShotTime\", (int)sub_63D350);"
+  },
+  {
+   "class": "GetDropItemManager",
+   "name": "BuffAllNPC",
+   "addr": "sub_52ABD0",
+   "line": 456954,
+   "text": "sub_64F360(v2, \"BuffAllNPC\", (int)sub_52ABD0);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "Send_EGS_ADMIN_NPC_UNIT_CREATE_REQ_LUA",
+   "addr": "sub_537390",
+   "line": 456966,
+   "text": "sub_64F3D0(v2, \"Send_EGS_ADMIN_NPC_UNIT_CREATE_REQ_LUA\", (int)sub_537390);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "PlayWorldCamera",
+   "addr": "sub_527DF0",
+   "line": 456967,
+   "text": "sub_64F440(v2, \"PlayWorldCamera\", (int)sub_527DF0);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "GetNearestUserUnitUID",
+   "addr": "sub_52A8C0",
+   "line": 456968,
+   "text": "sub_64F4B0(v2, \"GetNearestUserUnitUID\", (int)sub_52A8C0);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "GetNPCUnitNum",
+   "addr": "sub_63BE00",
+   "line": 456969,
+   "text": "sub_64E560(v2, \"GetNPCUnitNum\", (int)sub_63BE00);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "GetNPCUnitNumByNPCID",
+   "addr": "sub_52AF90",
+   "line": 456970,
+   "text": "sub_64E6B0(v2, \"GetNPCUnitNumByNPCID\", (int)sub_52AF90);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "GetDungeonProgress",
+   "addr": "sub_52AF20",
+   "line": 456972,
+   "text": "sub_64EB80(v2, \"GetDungeonProgress\", (int)sub_52AF20);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "GetEliteKeyCodeNPCUnitNum",
+   "addr": "sub_52CBB0",
+   "line": 456973,
+   "text": "sub_64E6B0(v2, \"GetEliteKeyCodeNPCUnitNum\", (int)sub_52CBB0);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "GetFarthestUserUnitUID_LUA",
+   "addr": "sub_52A2A0",
+   "line": 456974,
+   "text": "sub_64F1A0(v2, \"GetFarthestUserUnitUID_LUA\", (int)sub_52A2A0);"
+  },
+  {
+   "class": "GetEnableMonsterFly",
+   "name": "AddReverseGravityRegion",
+   "addr": "sub_539A30",
+   "line": 456975,
+   "text": "sub_64F520(v2, \"AddReverseGravityRegion\", (int)sub_539A30);"
+  },
+  {
+   "class": "__parent",
+   "name": "TextOutTutorial",
+   "addr": "sub_8B37D0",
+   "line": 456985,
+   "text": "sub_64F590(v2, \"TextOutTutorial\", (int)sub_8B37D0);"
+  },
+  {
+   "class": "GetIsThereTutorialMessage",
+   "name": "IsTutorialMessage",
+   "addr": "sub_641620",
+   "line": 456997,
+   "text": "sub_64F600(v2, \"IsTutorialMessage\", (int)sub_641620);"
+  },
+  {
+   "class": "GetDungeon",
+   "name": "ClearSubStage",
+   "addr": "sub_8B23A0",
+   "line": 457011,
+   "text": "sub_64F6E0(v2, \"ClearSubStage\", (int)sub_8B23A0);"
+  },
+  {
+   "class": "GetStartRealTraining",
+   "name": "SetStartRealTraining",
+   "addr": "sub_8B23C0",
+   "line": 457023,
+   "text": "sub_64F750(v2, \"SetStartRealTraining\", (int)sub_8B23C0);"
+  },
+  {
+   "class": "GetTrainingGameUI",
+   "name": "SetRemainPlayTime",
+   "addr": "sub_5CF180",
+   "line": 457046,
+   "text": "sub_64F7C0(v2, \"SetRemainPlayTime\", (int)sub_5CF180);"
+  },
+  {
+   "class": "GetTrainingGameUI",
+   "name": "ShowBossName_LUA",
+   "addr": "sub_8B3F50",
+   "line": 457047,
+   "text": "sub_64F830(v2, \"ShowBossName_LUA\", (int)sub_8B3F50);"
+  },
+  {
+   "class": "GetTrainingGameUI",
+   "name": "ResetUnitPositionAtTrainingGame",
+   "addr": "sub_8B2540",
+   "line": 457048,
+   "text": "sub_64F8A0(v2, \"ResetUnitPositionAtTrainingGame\", (int)sub_8B2540);"
+  },
+  {
+   "class": "GetTimerManyPurpose2",
+   "name": "SetClearEffect",
+   "addr": "sub_63D5D0",
+   "line": 457071,
+   "text": "sub_64F7C0(v2, \"SetClearEffect\", (int)sub_63D5D0);"
+  },
+  {
+   "class": "CX2SquareGame",
+   "name": "SetFreeCamera",
+   "addr": "sub_5423F0",
+   "line": 457073,
+   "text": "sub_64F910(v2, \"SetFreeCamera\", (int)sub_5423F0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "PlaySound_LUA",
+   "addr": "sub_7786E0",
+   "line": 457075,
+   "text": "sub_64FAD0(v2, \"PlaySound_LUA\", (int)sub_7786E0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "ClearHitUnitList_LUA",
+   "addr": "sub_653C30",
+   "line": 457077,
+   "text": "sub_64F9F0(v2, \"ClearHitUnitList_LUA\", (int)sub_653C30, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetSpeedX",
+   "addr": "sub_63CD60",
+   "line": 457078,
+   "text": "sub_64FA60(v2, \"SetSpeedX\", (int)sub_63CD60, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetSpeedY",
+   "addr": "sub_63CD70",
+   "line": 457079,
+   "text": "sub_64FA60(v2, \"SetSpeedY\", (int)sub_63CD70, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetDamageData_LUA",
+   "addr": "sub_7783F0",
+   "line": 457080,
+   "text": "sub_64FAD0(v2, \"SetDamageData_LUA\", (int)sub_7783F0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetNowHP",
+   "addr": "sub_5282F0",
+   "line": 457081,
+   "text": "sub_64FB40(v2, \"GetNowHP\", (int)sub_5282F0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetMaxHP",
+   "addr": "sub_528300",
+   "line": 457082,
+   "text": "sub_64FB40(v2, \"GetMaxHP\", (int)sub_528300, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetNowHP",
+   "addr": "sub_770CA0",
+   "line": 457083,
+   "text": "sub_64FA60(v2, \"SetNowHP\", (int)sub_770CA0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetNowMP",
+   "addr": "sub_528310",
+   "line": 457084,
+   "text": "sub_64FB40(v2, \"GetNowMP\", (int)sub_528310, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetNowMP",
+   "addr": "sub_52B670",
+   "line": 457085,
+   "text": "sub_64FA60(v2, \"SetNowMP\", (int)sub_52B670, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetMaxMP",
+   "addr": "sub_528320",
+   "line": 457086,
+   "text": "sub_64FB40(v2, \"GetMaxMP\", (int)sub_528320, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetColor",
+   "addr": "sub_63C860",
+   "line": 457087,
+   "text": "sub_64FBB0(v2, \"SetColor\", (int)sub_63C860, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetColor",
+   "addr": "sub_63C890",
+   "line": 457088,
+   "text": "sub_64FC20(v2, \"GetColor\", (int)sub_63C890, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetImpactPoint_LUA",
+   "addr": "sub_63C8C0",
+   "line": 457089,
+   "text": "sub_64FC90(v2, \"GetImpactPoint_LUA\", (int)sub_63C8C0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetAttackerUnit_LUA",
+   "addr": "sub_63C8F0",
+   "line": 457090,
+   "text": "sub_64FD00(v2, \"GetAttackerUnit_LUA\", (int)sub_63C8F0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetDistanceFrom",
+   "addr": "sub_63C900",
+   "line": 457091,
+   "text": "sub_64FD70(v2, \"GetDistanceFrom\", (int)sub_63C900, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetXDistanceFrom",
+   "addr": "sub_63C980",
+   "line": 457092,
+   "text": "sub_64FDE0(v2, \"GetXDistanceFrom\", (int)sub_63C980, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetWalkSpeed",
+   "addr": "sub_6415B0",
+   "line": 457093,
+   "text": "sub_64FB40(v2, \"GetWalkSpeed\", (int)sub_6415B0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetShowGage",
+   "addr": "sub_63C830",
+   "line": 457094,
+   "text": "sub_64FE50(v2, \"SetShowGage\", (int)sub_63C830, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetCanNotInputTime_LUA",
+   "addr": "sub_528330",
+   "line": 457095,
+   "text": "sub_64FA60(v2, \"SetCanNotInputTime_LUA\", (int)sub_528330, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetUseWorldColor",
+   "addr": "sub_63C9D0",
+   "line": 457096,
+   "text": "sub_64FE50(v2, \"SetUseWorldColor\", (int)sub_63C9D0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetTeam",
+   "addr": "sub_52B660",
+   "line": 457098,
+   "text": "sub_64FEC0(v2, \"GetTeam\", (int)sub_52B660, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "MultiplyStat",
+   "addr": "sub_76E510",
+   "line": 457099,
+   "text": "sub_64FA60(v2, \"MultiplyStat\", (int)sub_76E510, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetDamageReducePercent",
+   "addr": "sub_63C9E0",
+   "line": 457100,
+   "text": "sub_64FF30(v2, \"SetDamageReducePercent\", (int)sub_63C9E0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "TwinkleMPGageBar",
+   "addr": "sub_63C840",
+   "line": 457101,
+   "text": "sub_64FA60(v2, \"TwinkleMPGageBar\", (int)sub_63C840, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetMajorMeshPlayer_LUA",
+   "addr": "sub_76CCD0",
+   "line": 457102,
+   "text": "sub_64FFA0(v2, \"SetMajorMeshPlayer_LUA\", (int)sub_76CCD0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "ClearMajorMeshPlayer_LUA",
+   "addr": "sub_76BEF0",
+   "line": 457103,
+   "text": "sub_64FF30(v2, \"ClearMajorMeshPlayer_LUA\", (int)sub_76BEF0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetMajorMeshPlayer_LUA",
+   "addr": "sub_76CD10",
+   "line": 457104,
+   "text": "CX2GameLoadingTip::sub_650010(v2, \"GetMajorMeshPlayer_LUA\", (int)sub_76CD10, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetMajorMeshPlayerHandle",
+   "addr": "sub_76BF10",
+   "line": 457105,
+   "text": "sub_650080(v2, \"GetMajorMeshPlayerHandle\", (int)sub_76BF10, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetMinorMeshPlayer_LUA",
+   "addr": "sub_76CD50",
+   "line": 457106,
+   "text": "sub_64FFA0(v2, \"SetMinorMeshPlayer_LUA\", (int)sub_76CD50, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "ClearMinorMeshPlayer_LUA",
+   "addr": "sub_76BF40",
+   "line": 457107,
+   "text": "sub_64FF30(v2, \"ClearMinorMeshPlayer_LUA\", (int)sub_76BF40, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetMinorMeshPlayer_LUA",
+   "addr": "sub_76CD90",
+   "line": 457108,
+   "text": "CX2GameLoadingTip::sub_650010(v2, \"GetMinorMeshPlayer_LUA\", (int)sub_76CD90, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetMinorMeshPlayerHandle",
+   "addr": "sub_76BF60",
+   "line": 457109,
+   "text": "sub_650080(v2, \"GetMinorMeshPlayerHandle\", (int)sub_76BF60, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "AddOnStatReq",
+   "addr": "sub_77C330",
+   "line": 457110,
+   "text": "sub_6500F0(v2, \"AddOnStatReq\", (int)sub_77C330, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetWeaponBonePos_LUA",
+   "addr": "sub_7788D0",
+   "line": 457111,
+   "text": "sub_650160(v2, \"GetWeaponBonePos_LUA\", (int)sub_7788D0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetWeaponEnable",
+   "addr": "sub_640BE0",
+   "line": 457112,
+   "text": "sub_6501D0(v2, \"SetWeaponEnable\", (int)sub_640BE0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "AttachWeaponParticle_LUA",
+   "addr": "sub_778A30",
+   "line": 457113,
+   "text": "sub_650240(v2, \"AttachWeaponParticle_LUA\", (int)sub_778A30, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetExtraDamagePack",
+   "addr": "sub_528340",
+   "line": 457114,
+   "text": "sub_6502B0(v2, \"GetExtraDamagePack\", (int)sub_528340, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetExtraDamagePack",
+   "addr": "sub_641610",
+   "line": 457115,
+   "text": "sub_650320(v2, \"SetExtraDamagePack\", (int)sub_641610, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetGameUnitType",
+   "addr": "sub_5282E0",
+   "line": 457116,
+   "text": "sub_650390(v2, \"GetGameUnitType\", (int)sub_5282E0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetExtraDamageDataTime",
+   "addr": "sub_640C10",
+   "line": 457117,
+   "text": "sub_64FA60(v2, \"SetExtraDamageDataTime\", (int)sub_640C10, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "DeleteEffectSetOnDie",
+   "addr": "sub_776EA0",
+   "line": 457118,
+   "text": "sub_64F9F0(v2, \"DeleteEffectSetOnDie\", (int)sub_776EA0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetLockOnNearTarget_LUA",
+   "addr": "sub_771BE0",
+   "line": 457119,
+   "text": "sub_650400(v2, \"SetLockOnNearTarget_LUA\", (int)sub_771BE0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "GetScaleByUnit",
+   "addr": "sub_404580",
+   "line": 457120,
+   "text": "sub_650470(v2, \"GetScaleByUnit\", (int)sub_404580, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetShieldDamageReduce",
+   "addr": "sub_63C9F0",
+   "line": 457121,
+   "text": "sub_64FA60(v2, \"SetShieldDamageReduce\", (int)sub_63C9F0, 0);"
+  },
+  {
+   "class": "CX2GameUnit",
+   "name": "SetRemainHyperModeTime",
+   "addr": "sub_640B60",
+   "line": 457122,
+   "text": "sub_64FA60(v2, \"SetRemainHyperModeTime\", (int)sub_640B60, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "AnimEventTimer_LUA",
+   "addr": "sub_640F70",
+   "line": 457132,
+   "text": "sub_6504E0(v2, \"AnimEventTimer_LUA\", (int)sub_640F70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "AnimTimer_LUA",
+   "addr": "sub_640FB0",
+   "line": 457133,
+   "text": "sub_6504E0(v2, \"AnimTimer_LUA\", (int)sub_640FB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNowAnimTime_LUA",
+   "addr": "sub_640FD0",
+   "line": 457134,
+   "text": "sub_650550(v2, \"GetNowAnimTime_LUA\", (int)sub_640FD0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "EventTimer",
+   "addr": "sub_7915F0",
+   "line": 457135,
+   "text": "sub_6504E0(v2, \"EventTimer\", (int)sub_7915F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetLandPosition_LUA",
+   "addr": "sub_63CAF0",
+   "line": 457136,
+   "text": "sub_6510B0(v2, \"GetLandPosition_LUA\", (int)sub_63CAF0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetPosition",
+   "addr": "sub_789040",
+   "line": 457137,
+   "text": "sub_6505C0(v2, \"SetPosition\", (int)sub_789040, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetRotateDegree",
+   "addr": "sub_63BF80",
+   "line": 457139,
+   "text": "sub_6510B0(v2, \"GetRotateDegree\", (int)sub_63BF80, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetZRotateDegree",
+   "addr": "sub_63BF20",
+   "line": 457142,
+   "text": "sub_650550(v2, \"GetZRotateDegree\", (int)sub_63BF20, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetIsRight",
+   "addr": "sub_63CAC0",
+   "line": 457143,
+   "text": "sub_6506A0(v2, \"SetIsRight\", (int)sub_63CAC0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetIsRight",
+   "addr": "sub_63BE90",
+   "line": 457144,
+   "text": "sub_6514A0(v2, \"GetIsRight\", (int)sub_63BE90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetDirPos_LUA",
+   "addr": "sub_783BF0",
+   "line": 457145,
+   "text": "sub_650710(v2, \"GetDirPos_LUA\", (int)sub_783BF0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAddRotateDegree_LUA",
+   "addr": "sub_63CB20",
+   "line": 457146,
+   "text": "sub_650780(v2, \"SetAddRotateDegree_LUA\", (int)sub_63CB20, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetXSkinAnim",
+   "addr": "sub_641020",
+   "line": 457147,
+   "text": "sub_6507F0(v2, \"GetXSkinAnim\", (int)sub_641020, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetBonePos_LUA",
+   "addr": "sub_649B40",
+   "line": 457148,
+   "text": "sub_650E10(v2, \"GetBonePos_LUA\", (int)sub_649B40, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetUnitCondition_bHit",
+   "addr": "sub_63BFA0",
+   "line": 457149,
+   "text": "sub_650860(v2, \"GetUnitCondition_bHit\", (int)sub_63BFA0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetKeyCode",
+   "addr": "sub_528380",
+   "line": 457150,
+   "text": "sub_6508D0(v2, \"SetKeyCode\", (int)sub_528380, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetKeyCode",
+   "addr": "sub_528390",
+   "line": 457151,
+   "text": "sub_6512E0(v2, \"GetKeyCode\", (int)sub_528390, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFlag_LUA",
+   "addr": "sub_63CB50",
+   "line": 457152,
+   "text": "sub_650940(v2, \"SetFlag_LUA\", (int)sub_63CB50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetFlag_LUA",
+   "addr": "sub_63CB70",
+   "line": 457153,
+   "text": "sub_6509B0(v2, \"GetFlag_LUA\", (int)sub_63CB70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetInt_LUA",
+   "addr": "sub_63CB90",
+   "line": 457154,
+   "text": "sub_650A20(v2, \"SetInt_LUA\", (int)sub_63CB90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetInt_LUA",
+   "addr": "sub_63CBB0",
+   "line": 457155,
+   "text": "sub_650A90(v2, \"GetInt_LUA\", (int)sub_63CBB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetVector_LUA",
+   "addr": "sub_63CBD0",
+   "line": 457156,
+   "text": "sub_650B00(v2, \"SetVector_LUA\", (int)sub_63CBD0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetVector_LUA",
+   "addr": "sub_63CC00",
+   "line": 457157,
+   "text": "sub_650B70(v2, \"GetVector_LUA\", (int)sub_63CC00, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAIEnable",
+   "addr": "sub_782EB0",
+   "line": 457158,
+   "text": "sub_6506A0(v2, \"SetAIEnable\", (int)sub_782EB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTimePauseNPCAI",
+   "addr": "sub_782F00",
+   "line": 457159,
+   "text": "sub_650BE0(v2, \"SetTimePauseNPCAI\", (int)sub_782F00, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetMajorParticle_LUA",
+   "addr": "sub_63CC30",
+   "line": 457160,
+   "text": "sub_650A20(v2, \"SetMajorParticle_LUA\", (int)sub_63CC30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetMinorParticle_LUA",
+   "addr": "sub_63CC50",
+   "line": 457161,
+   "text": "sub_650A20(v2, \"SetMinorParticle_LUA\", (int)sub_63CC50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetMajorParticle_LUA",
+   "addr": "sub_7841C0",
+   "line": 457162,
+   "text": "sub_650C50(v2, \"GetMajorParticle_LUA\", (int)sub_7841C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetMinorParticle_LUA",
+   "addr": "sub_7841F0",
+   "line": 457163,
+   "text": "sub_650C50(v2, \"GetMinorParticle_LUA\", (int)sub_7841F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ClearMinorParticle_LUA",
+   "addr": "sub_63CC70",
+   "line": 457164,
+   "text": "sub_6508D0(v2, \"ClearMinorParticle_LUA\", (int)sub_63CC70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ClearMajorParticle_LUA",
+   "addr": "sub_63CC90",
+   "line": 457165,
+   "text": "sub_6508D0(v2, \"ClearMajorParticle_LUA\", (int)sub_63CC90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetDamageEffect_LUA",
+   "addr": "sub_63CCF0",
+   "line": 457166,
+   "text": "sub_650CC0(v2, \"GetDamageEffect_LUA\", (int)sub_63CCF0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetDamageEffect_LUA",
+   "addr": "sub_63CD10",
+   "line": 457167,
+   "text": "sub_650D30(v2, \"SetDamageEffect_LUA\", (int)sub_63CD10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ClearDamageEffect_LUA",
+   "addr": "sub_63CD30",
+   "line": 457168,
+   "text": "sub_6508D0(v2, \"ClearDamageEffect_LUA\", (int)sub_63CD30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetInvincibleTime",
+   "addr": "sub_640E60",
+   "line": 457169,
+   "text": "sub_650DA0(v2, \"SetInvincibleTime\", (int)sub_640E60, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetSuperArmor",
+   "addr": "sub_640F40",
+   "line": 457170,
+   "text": "sub_6506A0(v2, \"SetSuperArmor\", (int)sub_640F40, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "CallOtherNPC",
+   "addr": "sub_782F90",
+   "line": 457171,
+   "text": "sub_651A50(v2, \"CallOtherNPC\", (int)sub_782F90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNowAnimationTime",
+   "addr": "sub_641060",
+   "line": 457172,
+   "text": "sub_650550(v2, \"GetNowAnimationTime\", (int)sub_641060, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetPassiveSpeed",
+   "addr": "sub_63CDB0",
+   "line": 457173,
+   "text": "sub_650DA0(v2, \"SetPassiveSpeed\", (int)sub_63CDB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetSpeedX",
+   "addr": "sub_63CD60",
+   "line": 457174,
+   "text": "sub_650BE0(v2, \"SetSpeedX\", (int)sub_63CD60, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetSpeedY",
+   "addr": "sub_63CD70",
+   "line": 457175,
+   "text": "sub_650BE0(v2, \"SetSpeedY\", (int)sub_63CD70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetSpeedY",
+   "addr": "sub_63CD50",
+   "line": 457176,
+   "text": "sub_650550(v2, \"GetSpeedY\", (int)sub_63CD50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetSpeedX",
+   "addr": "sub_63CD80",
+   "line": 457177,
+   "text": "sub_650550(v2, \"GetSpeedX\", (int)sub_63CD80, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetGAccel",
+   "addr": "sub_63CD90",
+   "line": 457178,
+   "text": "sub_650BE0(v2, \"SetGAccel\", (int)sub_63CD90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetReloadAccel",
+   "addr": "sub_63CDA0",
+   "line": 457179,
+   "text": "sub_650BE0(v2, \"SetReloadAccel\", (int)sub_63CDA0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetDamagedThisFrame",
+   "addr": "sub_63CDE0",
+   "line": 457180,
+   "text": "sub_6514A0(v2, \"GetDamagedThisFrame\", (int)sub_63CDE0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "HasTarget",
+   "addr": "sub_783530",
+   "line": 457181,
+   "text": "sub_6514A0(v2, \"HasTarget\", (int)sub_783530, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetDieSeq",
+   "addr": "sub_63CE20",
+   "line": 457182,
+   "text": "sub_6508D0(v2, \"SetDieSeq\", (int)sub_63CE20, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetHardLevel",
+   "addr": "sub_63CDD0",
+   "line": 457183,
+   "text": "sub_6512E0(v2, \"GetHardLevel\", (int)sub_63CDD0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetBoneRotateDegree_LUA",
+   "addr": "sub_7919F0",
+   "line": 457184,
+   "text": "sub_650E10(v2, \"GetBoneRotateDegree_LUA\", (int)sub_7919F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetBoneScale_LUA",
+   "addr": "sub_791B70",
+   "line": 457185,
+   "text": "sub_650E80(v2, \"SetBoneScale_LUA\", (int)sub_791B70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetHyperModeCount",
+   "addr": "sub_63BF40",
+   "line": 457186,
+   "text": "sub_6512E0(v2, \"GetHyperModeCount\", (int)sub_63BF40, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ChangeHyperMode_LUA",
+   "addr": "sub_788AD0",
+   "line": 457187,
+   "text": "sub_650EF0(v2, \"ChangeHyperMode_LUA\", (int)sub_788AD0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLockOnTarget",
+   "addr": "sub_7889D0",
+   "line": 457188,
+   "text": "sub_650F60(v2, \"SetLockOnTarget\", (int)sub_7889D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLockOnNearTarget",
+   "addr": "sub_788A40",
+   "line": 457189,
+   "text": "sub_650F60(v2, \"SetLockOnNearTarget\", (int)sub_788A40, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLockOn",
+   "addr": "sub_788D40",
+   "line": 457190,
+   "text": "sub_650FD0(v2, \"SetLockOn\", (int)sub_788D40, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLockOnPos",
+   "addr": "sub_7836A0",
+   "line": 457191,
+   "text": "sub_651040(v2, \"SetLockOnPos\", (int)sub_7836A0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetSiegeMode",
+   "addr": "sub_781340",
+   "line": 457192,
+   "text": "sub_6506A0(v2, \"SetSiegeMode\", (int)sub_781340, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ReleaseSiegeMode",
+   "addr": "sub_7836D0",
+   "line": 457193,
+   "text": "sub_650BE0(v2, \"ReleaseSiegeMode\", (int)sub_7836D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetUID",
+   "addr": "sub_528370",
+   "line": 457194,
+   "text": "sub_6512E0(v2, \"GetUID\", (int)sub_528370, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ClearEventCheck",
+   "addr": "sub_641B90",
+   "line": 457195,
+   "text": "sub_650BE0(v2, \"ClearEventCheck\", (int)sub_641B90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetFollowHitter",
+   "addr": "sub_63CE50",
+   "line": 457196,
+   "text": "sub_6512E0(v2, \"GetFollowHitter\", (int)sub_63CE50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetFollowHitterLost",
+   "addr": "sub_63CA00",
+   "line": 457197,
+   "text": "sub_6514A0(v2, \"GetFollowHitterLost\", (int)sub_63CA00, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetLineGroupStartPos",
+   "addr": "sub_7837D0",
+   "line": 457198,
+   "text": "sub_6510B0(v2, \"GetLineGroupStartPos\", (int)sub_7837D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetLineGroupEndPos",
+   "addr": "sub_783860",
+   "line": 457199,
+   "text": "sub_6510B0(v2, \"GetLineGroupEndPos\", (int)sub_783860, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetStateTime",
+   "addr": "sub_63CE60",
+   "line": 457200,
+   "text": "sub_650550(v2, \"GetStateTime\", (int)sub_63CE60, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetZVector",
+   "addr": "sub_63BF90",
+   "line": 457201,
+   "text": "sub_6510B0(v2, \"GetZVector\", (int)sub_63BF90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNowHP_LUA",
+   "addr": "sub_5282F0",
+   "line": 457202,
+   "text": "sub_650550(v2, \"GetNowHP_LUA\", (int)sub_5282F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetNowHP_LUA",
+   "addr": "sub_788DB0",
+   "line": 457203,
+   "text": "sub_650BE0(v2, \"SetNowHP_LUA\", (int)sub_788DB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetShow",
+   "addr": "sub_52B190",
+   "line": 457204,
+   "text": "sub_651120(v2, \"SetShow\", (int)sub_52B190, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetAITargetPos",
+   "addr": "sub_7838F0",
+   "line": 457205,
+   "text": "sub_6510B0(v2, \"GetAITargetPos\", (int)sub_7838F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetEnableLuaTargetingFunc",
+   "addr": "sub_783D80",
+   "line": 457206,
+   "text": "sub_6506A0(v2, \"SetEnableLuaTargetingFunc\", (int)sub_783D80, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLuaTargetingFunc",
+   "addr": "sub_791F00",
+   "line": 457207,
+   "text": "sub_654320(v2, \"SetLuaTargetingFunc\", (int)sub_791F00, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTargetUnit",
+   "addr": "sub_783DE0",
+   "line": 457208,
+   "text": "sub_650F60(v2, \"SetTargetUnit\", (int)sub_783DE0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTargetUnitUID",
+   "addr": "sub_783DC0",
+   "line": 457209,
+   "text": "sub_651190(v2, \"SetTargetUnitUID\", (int)sub_783DC0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTargetUnitType",
+   "addr": "sub_783DA0",
+   "line": 457210,
+   "text": "sub_6508D0(v2, \"SetTargetUnitType\", (int)sub_783DA0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetTargetUnitUID",
+   "addr": "sub_783E10",
+   "line": 457211,
+   "text": "sub_6512E0(v2, \"GetTargetUnitUID\", (int)sub_783E10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetTargetUser",
+   "addr": "sub_783E30",
+   "line": 457212,
+   "text": "sub_651200(v2, \"GetTargetUser\", (int)sub_783E30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNearestUserPos",
+   "addr": "sub_783950",
+   "line": 457213,
+   "text": "sub_6510B0(v2, \"GetNearestUserPos\", (int)sub_783950, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNearestNPCPos",
+   "addr": "sub_783A90",
+   "line": 457214,
+   "text": "sub_6510B0(v2, \"GetNearestNPCPos\", (int)sub_783A90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "IsUnitID",
+   "addr": "sub_7813E0",
+   "line": 457215,
+   "text": "sub_651270(v2, \"IsUnitID\", (int)sub_7813E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetStartState",
+   "addr": "sub_5283B0",
+   "line": 457216,
+   "text": "sub_6512E0(v2, \"GetStartState\", (int)sub_5283B0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetDisabledStateID",
+   "addr": "sub_63CE10",
+   "line": 457217,
+   "text": "sub_6512E0(v2, \"GetDisabledStateID\", (int)sub_63CE10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "StateChangeForce",
+   "addr": "sub_63BF10",
+   "line": 457218,
+   "text": "sub_650940(v2, \"StateChangeForce\", (int)sub_63BF10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetRageForce",
+   "addr": "sub_63CE40",
+   "line": 457219,
+   "text": "sub_650BE0(v2, \"SetRageForce\", (int)sub_63CE40, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNowStateID",
+   "addr": "sub_781230",
+   "line": 457220,
+   "text": "sub_6512E0(v2, \"GetNowStateID\", (int)sub_781230, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "StateChange_LUA",
+   "addr": "sub_7905E0",
+   "line": 457221,
+   "text": "sub_651350(v2, \"StateChange_LUA\", (int)sub_7905E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetTimerRestart",
+   "addr": "sub_783EC0",
+   "line": 457222,
+   "text": "sub_6508D0(v2, \"SetTimerRestart\", (int)sub_783EC0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetTimerElapsedTime",
+   "addr": "sub_783EF0",
+   "line": 457223,
+   "text": "sub_6513C0(v2, \"GetTimerElapsedTime\", (int)sub_783EF0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "IsSelfDestructing",
+   "addr": "sub_63CEB0",
+   "line": 457224,
+   "text": "sub_6514A0(v2, \"IsSelfDestructing\", (int)sub_63CEB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "StartSelfDestruction",
+   "addr": "sub_63CF10",
+   "line": 457225,
+   "text": "sub_650BE0(v2, \"StartSelfDestruction\", (int)sub_63CF10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "StopSelfDestruction",
+   "addr": "sub_63CF40",
+   "line": 457226,
+   "text": "sub_650EF0(v2, \"StopSelfDestruction\", (int)sub_63CF40, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "AttachParticle_LUA",
+   "addr": "sub_791CE0",
+   "line": 457227,
+   "text": "sub_651430(v2, \"AttachParticle_LUA\", (int)sub_791CE0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetRandVal",
+   "addr": "sub_63BEC0",
+   "line": 457228,
+   "text": "sub_650A90(v2, \"GetRandVal\", (int)sub_63BEC0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetAttackFront",
+   "addr": "sub_63CF50",
+   "line": 457229,
+   "text": "sub_6514A0(v2, \"GetAttackFront\", (int)sub_63CF50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetShowBossGage",
+   "addr": "sub_63CE70",
+   "line": 457230,
+   "text": "sub_6506A0(v2, \"SetShowBossGage\", (int)sub_63CE70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetShowBossName",
+   "addr": "sub_63CEA0",
+   "line": 457231,
+   "text": "sub_6514A0(v2, \"GetShowBossName\", (int)sub_63CEA0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetCanPassUnit",
+   "addr": "sub_641080",
+   "line": 457232,
+   "text": "sub_6506A0(v2, \"SetCanPassUnit\", (int)sub_641080, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFocusCamera",
+   "addr": "sub_5283A0",
+   "line": 457233,
+   "text": "sub_6506A0(v2, \"SetFocusCamera\", (int)sub_5283A0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUnitFadeStart",
+   "addr": "sub_783FA0",
+   "line": 457234,
+   "text": "sub_651510(v2, \"SetUnitFadeStart\", (int)sub_783FA0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUnitFadeMove",
+   "addr": "sub_784020",
+   "line": 457235,
+   "text": "sub_651580(v2, \"SetUnitFadeMove\", (int)sub_784020, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUnitFadeScale",
+   "addr": "sub_784080",
+   "line": 457236,
+   "text": "sub_6515F0(v2, \"SetUnitFadeScale\", (int)sub_784080, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUnitColor",
+   "addr": "sub_783F30",
+   "line": 457237,
+   "text": "sub_651660(v2, \"SetUnitColor\", (int)sub_783F30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "CreateArmagedonBlade",
+   "addr": "sub_78CD10",
+   "line": 457238,
+   "text": "sub_650BE0(v2, \"CreateArmagedonBlade\", (int)sub_78CD10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "CreateArmagedonBladeByBot",
+   "addr": "sub_78CDD0",
+   "line": 457239,
+   "text": "sub_650BE0(v2, \"CreateArmagedonBladeByBot\", (int)sub_78CDD0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ActiveSkillShow_LUA",
+   "addr": "sub_79E370",
+   "line": 457240,
+   "text": "sub_6516D0(v2, \"ActiveSkillShow_LUA\", (int)sub_79E370, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "AddConsultNpc",
+   "addr": "sub_78F050",
+   "line": 457241,
+   "text": "sub_650F60(v2, \"AddConsultNpc\", (int)sub_78F050, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetConsultNpc",
+   "addr": "sub_78F130",
+   "line": 457242,
+   "text": "sub_651740(v2, \"GetConsultNpc\", (int)sub_78F130, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetEntangleTrapAttackDuration",
+   "addr": "sub_63CFB0",
+   "line": 457243,
+   "text": "sub_650550(v2, \"GetEntangleTrapAttackDuration\", (int)sub_63CFB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetClassType",
+   "addr": "sub_63CAD0",
+   "line": 457244,
+   "text": "sub_6517B0(v2, \"GetClassType\", (int)sub_63CAD0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetFocusCameraForce",
+   "addr": "sub_63D060",
+   "line": 457245,
+   "text": "sub_6514A0(v2, \"GetFocusCameraForce\", (int)sub_63D060, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetFocusCameraForce",
+   "addr": "sub_63D070",
+   "line": 457246,
+   "text": "sub_6506A0(v2, \"SetFocusCameraForce\", (int)sub_63D070, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetTargetUnitUID_LUA",
+   "addr": "sub_783E10",
+   "line": 457247,
+   "text": "sub_6512E0(v2, \"GetTargetUnitUID_LUA\", (int)sub_783E10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetGroupAICommand_LUA",
+   "addr": "sub_63CFC0",
+   "line": 457248,
+   "text": "sub_651A50(v2, \"SetGroupAICommand_LUA\", (int)sub_63CFC0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetGroupAICommand_LUA",
+   "addr": "sub_5283C0",
+   "line": 457249,
+   "text": "sub_6517B0(v2, \"GetGroupAICommand_LUA\", (int)sub_5283C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "COMMAND_HOLD_LUA",
+   "addr": "sub_7846C0",
+   "line": 457250,
+   "text": "sub_650EF0(v2, \"COMMAND_HOLD_LUA\", (int)sub_7846C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "COMMAND_ATTACK_MOVE_LUA",
+   "addr": "sub_784740",
+   "line": 457251,
+   "text": "sub_651820(v2, \"COMMAND_ATTACK_MOVE_LUA\", (int)sub_784740, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "COMMAND_FORCED_MOVE_TARGET_LUA",
+   "addr": "sub_7846D0",
+   "line": 457252,
+   "text": "sub_651820(v2, \"COMMAND_FORCED_MOVE_TARGET_LUA\", (int)sub_7846D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "COMMAND_FORCED_MOVE_GROUND_LUA",
+   "addr": "sub_784700",
+   "line": 457253,
+   "text": "sub_651890(v2, \"COMMAND_FORCED_MOVE_GROUND_LUA\", (int)sub_784700, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "COMMAND_SKILL_LUA",
+   "addr": "sub_784770",
+   "line": 457254,
+   "text": "sub_651900(v2, \"COMMAND_SKILL_LUA\", (int)sub_784770, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetOnlyConsultNPC_LUA",
+   "addr": "sub_784340",
+   "line": 457255,
+   "text": "sub_651740(v2, \"GetOnlyConsultNPC_LUA\", (int)sub_784340, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetOnlyConsultedNPC_LUA",
+   "addr": "sub_7843A0",
+   "line": 457256,
+   "text": "sub_651740(v2, \"GetOnlyConsultedNPC_LUA\", (int)sub_7843A0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetConsultNearNPC_LUA",
+   "addr": "sub_78F1C0",
+   "line": 457257,
+   "text": "sub_651970(v2, \"GetConsultNearNPC_LUA\", (int)sub_78F1C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "IsRightTarget_LUA",
+   "addr": "sub_784400",
+   "line": 457258,
+   "text": "sub_6519E0(v2, \"IsRightTarget_LUA\", (int)sub_784400, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAllFlag_LUA",
+   "addr": "sub_781440",
+   "line": 457259,
+   "text": "sub_6506A0(v2, \"SetAllFlag_LUA\", (int)sub_781440, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetGroupAISelfCommandTransit_LUA",
+   "addr": "sub_63CFD0",
+   "line": 457260,
+   "text": "sub_6506A0(v2, \"SetGroupAISelfCommandTransit_LUA\", (int)sub_63CFD0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetPrevAIMessage_LUA",
+   "addr": "sub_7847A0",
+   "line": 457261,
+   "text": "sub_651A50(v2, \"SetPrevAIMessage_LUA\", (int)sub_7847A0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAItoMainAIData_LUA",
+   "addr": "sub_7847C0",
+   "line": 457262,
+   "text": "sub_650EF0(v2, \"SetAItoMainAIData_LUA\", (int)sub_7847C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAItoSubAIData_LUA",
+   "addr": "sub_7847D0",
+   "line": 457263,
+   "text": "sub_650EF0(v2, \"SetAItoSubAIData_LUA\", (int)sub_7847D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetReflectDamageOnPhysicalDamage_LUA",
+   "addr": "sub_781240",
+   "line": 457264,
+   "text": "sub_6506A0(v2, \"SetReflectDamageOnPhysicalDamage_LUA\", (int)sub_781240, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetReflectDamageOnMagicalDamage_LUA",
+   "addr": "sub_781250",
+   "line": 457265,
+   "text": "sub_6506A0(v2, \"SetReflectDamageOnMagicalDamage_LUA\", (int)sub_781250, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetRideUnit_LUA",
+   "addr": "sub_63CAE0",
+   "line": 457266,
+   "text": "sub_651AC0(v2, \"GetRideUnit_LUA\", (int)sub_63CAE0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "RideOff_LUA",
+   "addr": "sub_7832C0",
+   "line": 457267,
+   "text": "sub_650EF0(v2, \"RideOff_LUA\", (int)sub_7832C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "IsMoveableState_LUA",
+   "addr": "sub_783430",
+   "line": 457268,
+   "text": "sub_6514A0(v2, \"IsMoveableState_LUA\", (int)sub_783430, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "JumpDownFromLinemap_LUA",
+   "addr": "sub_781320",
+   "line": 457269,
+   "text": "sub_650EF0(v2, \"JumpDownFromLinemap_LUA\", (int)sub_781320, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetHitCount_LUA",
+   "addr": "sub_63CFE0",
+   "line": 457270,
+   "text": "sub_6512E0(v2, \"GetHitCount_LUA\", (int)sub_63CFE0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetHitCount_LUA",
+   "addr": "sub_63CFF0",
+   "line": 457271,
+   "text": "sub_6508D0(v2, \"SetHitCount_LUA\", (int)sub_63CFF0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetStateID_LUA",
+   "addr": "sub_790730",
+   "line": 457272,
+   "text": "sub_651B30(v2, \"GetStateID_LUA\", (int)sub_790730, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNextStateID_LUA",
+   "addr": "sub_781260",
+   "line": 457273,
+   "text": "sub_6512E0(v2, \"GetNextStateID_LUA\", (int)sub_781260, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetSiegeMode",
+   "addr": "sub_63CE30",
+   "line": 457274,
+   "text": "sub_6514A0(v2, \"GetSiegeMode\", (int)sub_63CE30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetSiegeMode",
+   "addr": "sub_781340",
+   "line": 457275,
+   "text": "sub_6506A0(v2, \"SetSiegeMode\", (int)sub_781340, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAtkPhysic_LUA",
+   "addr": "sub_641360",
+   "line": 457276,
+   "text": "sub_650BE0(v2, \"SetAtkPhysic_LUA\", (int)sub_641360, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAtkMagic_LUA",
+   "addr": "sub_6413D0",
+   "line": 457277,
+   "text": "sub_650BE0(v2, \"SetAtkMagic_LUA\", (int)sub_6413D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetDefPhysic_LUA",
+   "addr": "sub_641440",
+   "line": 457278,
+   "text": "sub_650BE0(v2, \"SetDefPhysic_LUA\", (int)sub_641440, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetDefMagic_LUA",
+   "addr": "sub_6414B0",
+   "line": 457279,
+   "text": "sub_650BE0(v2, \"SetDefMagic_LUA\", (int)sub_6414B0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetAtkPhysic_LUA",
+   "addr": "sub_63D000",
+   "line": 457280,
+   "text": "sub_650550(v2, \"GetAtkPhysic_LUA\", (int)sub_63D000, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetAtkMagic_LUA",
+   "addr": "sub_63D010",
+   "line": 457281,
+   "text": "sub_650550(v2, \"GetAtkMagic_LUA\", (int)sub_63D010, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetDefPhysic_LUA",
+   "addr": "sub_63D020",
+   "line": 457282,
+   "text": "sub_650550(v2, \"GetDefPhysic_LUA\", (int)sub_63D020, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetDefMagic_LUA",
+   "addr": "sub_63D030",
+   "line": 457283,
+   "text": "sub_650550(v2, \"GetDefMagic_LUA\", (int)sub_63D030, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ReInitAtkAndDef_LUA",
+   "addr": "sub_786920",
+   "line": 457284,
+   "text": "sub_650EF0(v2, \"ReInitAtkAndDef_LUA\", (int)sub_786920, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetEffectSet_LUA",
+   "addr": "sub_63CCB0",
+   "line": 457285,
+   "text": "sub_651BA0(v2, \"SetEffectSet_LUA\", (int)sub_63CCB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetEffectSet_LUA",
+   "addr": "sub_781420",
+   "line": 457286,
+   "text": "sub_651C10(v2, \"GetEffectSet_LUA\", (int)sub_781420, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ClearEffectSet_LUA",
+   "addr": "sub_63CCD0",
+   "line": 457287,
+   "text": "sub_6508D0(v2, \"ClearEffectSet_LUA\", (int)sub_63CCD0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetDefaultAnimSpeed_LUA",
+   "addr": "sub_63D040",
+   "line": 457288,
+   "text": "sub_650BE0(v2, \"SetDefaultAnimSpeed_LUA\", (int)sub_63D040, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetDefaultAnimSpeed_LUA",
+   "addr": "sub_63D050",
+   "line": 457289,
+   "text": "sub_650550(v2, \"GetDefaultAnimSpeed_LUA\", (int)sub_63D050, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ChangeDamageStateID_LUA",
+   "addr": "sub_792040",
+   "line": 457290,
+   "text": "sub_651C80(v2, \"ChangeDamageStateID_LUA\", (int)sub_792040, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ChangeDyingStateID_LUA",
+   "addr": "sub_792350",
+   "line": 457291,
+   "text": "sub_651C80(v2, \"ChangeDyingStateID_LUA\", (int)sub_792350, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "InsertMonsterLineMapIndex_LUA",
+   "addr": "sub_649C70",
+   "line": 457292,
+   "text": "sub_6508D0(v2, \"InsertMonsterLineMapIndex_LUA\", (int)sub_649C70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNumOfMonsterLineMap_LUA",
+   "addr": "sub_641030",
+   "line": 457293,
+   "text": "sub_651CF0(v2, \"GetNumOfMonsterLineMap_LUA\", (int)sub_641030, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetMonsterLineMapIndex_LUA",
+   "addr": "sub_641040",
+   "line": 457294,
+   "text": "sub_650A90(v2, \"GetMonsterLineMapIndex_LUA\", (int)sub_641040, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetDrainHPSeq",
+   "addr": "sub_63D080",
+   "line": 457295,
+   "text": "sub_6508D0(v2, \"SetDrainHPSeq\", (int)sub_63D080, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetReflectMagic_LUA",
+   "addr": "sub_63D090",
+   "line": 457296,
+   "text": "sub_6514A0(v2, \"GetReflectMagic_LUA\", (int)sub_63D090, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetDamageTypeThisFrame_LUA",
+   "addr": "sub_63CDF0",
+   "line": 457297,
+   "text": "sub_6517B0(v2, \"GetDamageTypeThisFrame_LUA\", (int)sub_63CDF0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "InitDamageTypeThisFrame_LUA",
+   "addr": "sub_63CE00",
+   "line": 457298,
+   "text": "sub_650EF0(v2, \"InitDamageTypeThisFrame_LUA\", (int)sub_63CE00, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLightFlowType",
+   "addr": "sub_6410B0",
+   "line": 457299,
+   "text": "sub_651A50(v2, \"SetLightFlowType\", (int)sub_6410B0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLightFlowMin",
+   "addr": "sub_641110",
+   "line": 457300,
+   "text": "sub_650BE0(v2, \"SetLightFlowMin\", (int)sub_641110, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLightFlowMax",
+   "addr": "sub_641170",
+   "line": 457301,
+   "text": "sub_650BE0(v2, \"SetLightFlowMax\", (int)sub_641170, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLightFlowSpeed",
+   "addr": "sub_6411D0",
+   "line": 457302,
+   "text": "sub_650BE0(v2, \"SetLightFlowSpeed\", (int)sub_6411D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLightFlowWide",
+   "addr": "sub_641230",
+   "line": 457303,
+   "text": "sub_650BE0(v2, \"SetLightFlowWide\", (int)sub_641230, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLightFlowColor",
+   "addr": "sub_641290",
+   "line": 457304,
+   "text": "sub_651D60(v2, \"SetLightFlowColor\", (int)sub_641290, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetLightFlowPoint",
+   "addr": "sub_641300",
+   "line": 457305,
+   "text": "sub_650BE0(v2, \"SetLightFlowPoint\", (int)sub_641300, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetBonusDrop",
+   "addr": "sub_63CF60",
+   "line": 457306,
+   "text": "sub_6506A0(v2, \"SetBonusDrop\", (int)sub_63CF60, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUserHoldReset",
+   "addr": "sub_78F260",
+   "line": 457307,
+   "text": "sub_650EF0(v2, \"SetUserHoldReset\", (int)sub_78F260, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUserHold",
+   "addr": "sub_791FB0",
+   "line": 457308,
+   "text": "sub_651DD0(v2, \"SetUserHold\", (int)sub_791FB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetUserHold",
+   "addr": "sub_63CF90",
+   "line": 457309,
+   "text": "sub_6514A0(v2, \"GetUserHold\", (int)sub_63CF90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "IsLostGrap",
+   "addr": "sub_78CA90",
+   "line": 457310,
+   "text": "sub_6514A0(v2, \"IsLostGrap\", (int)sub_78CA90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUserGrapReset",
+   "addr": "sub_78CE90",
+   "line": 457311,
+   "text": "sub_650EF0(v2, \"SetUserGrapReset\", (int)sub_78CE90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUserGrap",
+   "addr": "sub_7814D0",
+   "line": 457312,
+   "text": "sub_651E40(v2, \"SetUserGrap\", (int)sub_7814D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetUserGrap",
+   "addr": "sub_63CFA0",
+   "line": 457313,
+   "text": "sub_6514A0(v2, \"GetUserGrap\", (int)sub_63CFA0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUnHoldWhenRevenged",
+   "addr": "sub_63CF80",
+   "line": 457314,
+   "text": "sub_6506A0(v2, \"SetUnHoldWhenRevenged\", (int)sub_63CF80, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetLastAttackGameUnit",
+   "addr": "sub_63CF70",
+   "line": 457315,
+   "text": "sub_651EB0(v2, \"GetLastAttackGameUnit\", (int)sub_63CF70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetLastAttackUnit",
+   "addr": "sub_63CF70",
+   "line": 457316,
+   "text": "sub_651AC0(v2, \"GetLastAttackUnit\", (int)sub_63CF70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetHitter",
+   "addr": "sub_781480",
+   "line": 457317,
+   "text": "sub_651EB0(v2, \"GetHitter\", (int)sub_781480, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetRideToUnit_LUA",
+   "addr": "sub_7834E0",
+   "line": 457318,
+   "text": "sub_651820(v2, \"SetRideToUnit_LUA\", (int)sub_7834E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "StopRideToUnit_LUA",
+   "addr": "sub_781310",
+   "line": 457319,
+   "text": "sub_650EF0(v2, \"StopRideToUnit_LUA\", (int)sub_781310, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetPositionForce",
+   "addr": "sub_781170",
+   "line": 457320,
+   "text": "sub_650F60(v2, \"SetPositionForce\", (int)sub_781170, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetCloaking",
+   "addr": "sub_781590",
+   "line": 457321,
+   "text": "sub_650EF0(v2, \"SetCloaking\", (int)sub_781590, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetUnCloaking",
+   "addr": "sub_7815A0",
+   "line": 457322,
+   "text": "sub_650EF0(v2, \"SetUnCloaking\", (int)sub_7815A0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetApplyMotionOffset",
+   "addr": "sub_7847E0",
+   "line": 457323,
+   "text": "sub_6506A0(v2, \"SetApplyMotionOffset\", (int)sub_7847E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNearestUserUID",
+   "addr": "sub_63D0D0",
+   "line": 457324,
+   "text": "sub_651F20(v2, \"GetNearestUserUID\", (int)sub_63D0D0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetNearestUserUID",
+   "addr": "sub_63D0E0",
+   "line": 457325,
+   "text": "sub_651190(v2, \"SetNearestUserUID\", (int)sub_63D0E0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetOwnerUserUnitUID",
+   "addr": "sub_63D0C0",
+   "line": 457326,
+   "text": "sub_651F20(v2, \"GetOwnerUserUnitUID\", (int)sub_63D0C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetRageCountMax",
+   "addr": "sub_63D100",
+   "line": 457327,
+   "text": "sub_6508D0(v2, \"SetRageCountMax\", (int)sub_63D100, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetEnableAfterImageAlways",
+   "addr": "sub_63D110",
+   "line": 457328,
+   "text": "sub_6506A0(v2, \"SetEnableAfterImageAlways\", (int)sub_63D110, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ChangeAfterImageColor",
+   "addr": "sub_784890",
+   "line": 457329,
+   "text": "sub_651D60(v2, \"ChangeAfterImageColor\", (int)sub_784890, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetOwnerUserUnitUID",
+   "addr": "sub_63D0C0",
+   "line": 457330,
+   "text": "sub_651F20(v2, \"GetOwnerUserUnitUID\", (int)sub_63D0C0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetHyperModeUsed",
+   "addr": "sub_63CA30",
+   "line": 457340,
+   "text": "sub_6520E0(v2, \"GetHyperModeUsed\", (int)sub_63CA30, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetDevAddDamage",
+   "addr": "sub_63CA40",
+   "line": 457341,
+   "text": "sub_651F90(v2, \"SetDevAddDamage\", (int)sub_63CA40, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "ForceChangeHyperMode",
+   "addr": "sub_8850F0",
+   "line": 457342,
+   "text": "sub_652000(v2, \"ForceChangeHyperMode\", (int)sub_8850F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNowSpecialAttack",
+   "addr": "sub_63CA50",
+   "line": 457343,
+   "text": "sub_652070(v2, \"GetNowSpecialAttack\", (int)sub_63CA50, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetHoldSpecialAttack",
+   "addr": "sub_63CA60",
+   "line": 457344,
+   "text": "sub_6520E0(v2, \"GetHoldSpecialAttack\", (int)sub_63CA60, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetHoldingSpecialAttack",
+   "addr": "sub_63CA70",
+   "line": 457345,
+   "text": "sub_6520E0(v2, \"GetHoldingSpecialAttack\", (int)sub_63CA70, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetAttackSuccess",
+   "addr": "sub_63CA10",
+   "line": 457346,
+   "text": "sub_652150(v2, \"GetAttackSuccess\", (int)sub_63CA10, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetRotateDegree",
+   "addr": "sub_63BF80",
+   "line": 457347,
+   "text": "sub_6521C0(v2, \"GetRotateDegree\", (int)sub_63BF80, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetHold",
+   "addr": "sub_8800A0",
+   "line": 457349,
+   "text": "sub_6522A0(v2, \"SetHold\", (int)sub_8800A0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetHold",
+   "addr": "sub_63CA00",
+   "line": 457350,
+   "text": "sub_6520E0(v2, \"GetHold\", (int)sub_63CA00, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "TransformScale_LUA",
+   "addr": "sub_8853F0",
+   "line": 457351,
+   "text": "sub_652310(v2, \"TransformScale_LUA\", (int)sub_8853F0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "InitPosByMonsterPos",
+   "addr": "sub_89E800",
+   "line": 457353,
+   "text": "sub_6520E0(v2, \"InitPosByMonsterPos\", (int)sub_89E800, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetNowHit",
+   "addr": "sub_63CA80",
+   "line": 457354,
+   "text": "sub_6520E0(v2, \"GetNowHit\", (int)sub_63CA80, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetNowHit",
+   "addr": "sub_63CA90",
+   "line": 457355,
+   "text": "sub_6522A0(v2, \"SetNowHit\", (int)sub_63CA90, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetRealDamage",
+   "addr": "sub_63CAA0",
+   "line": 457356,
+   "text": "sub_6523F0(v2, \"GetRealDamage\", (int)sub_63CAA0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetAnimSpeed_LUA",
+   "addr": "sub_63CAB0",
+   "line": 457357,
+   "text": "sub_651F90(v2, \"SetAnimSpeed_LUA\", (int)sub_63CAB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "SetHyperModeCount",
+   "addr": "sub_63BEB0",
+   "line": 457358,
+   "text": "sub_652000(v2, \"SetHyperModeCount\", (int)sub_63BEB0, 0);"
+  },
+  {
+   "class": "__parent",
+   "name": "GetIsRight",
+   "addr": "sub_63BE90",
+   "line": 457359,
+   "text": "sub_6520E0(v2, \"GetIsRight\", (int)sub_63BE90, 0);"
+  },
+  {
+   "class": "CX2DamageEffect",
+   "name": "CreateInstance_LUA",
+   "addr": "sub_7680B0",
+   "line": 457361,
+   "text": "sub_652460(v2, \"CreateInstance_LUA\", (int)sub_7680B0);"
+  },
+  {
+   "class": "CX2DamageEffect",
+   "name": "CreateInstance_LUA2",
+   "addr": "sub_7682A0",
+   "line": 457362,
+   "text": "sub_6524D0(v2, \"CreateInstance_LUA2\", (int)sub_7682A0);"
+  },
+  {
+   "class": "CX2DamageEffect",
+   "name": "CreateInstanceByPet_LUA",
+   "addr": "sub_768470",
+   "line": 457363,
+   "text": "sub_6524D0(v2, \"CreateInstanceByPet_LUA\", (int)sub_768470);"
+  },
+  {
+   "class": "CX2DamageEffect",
+   "name": "CreateInstanceParabolic_LUA",
+   "addr": "sub_767F20",
+   "line": 457364,
+   "text": "sub_652540(v2, \"CreateInstanceParabolic_LUA\", (int)sub_767F20);"
+  },
+  {
+   "class": "IsLiveInstance",
+   "name": "DestroyInstance",
+   "addr": "sub_769350",
+   "line": 457376,
+   "text": "sub_6525B0(v2, \"DestroyInstance\", (int)sub_769350);"
+  },
+  {
+   "class": "CX2EffectSet",
+   "name": "AddEffectSetTemplet_LUA",
+   "addr": "sub_8C2170",
+   "line": 457378,
+   "text": "sub_652620(v2, \"AddEffectSetTemplet_LUA\", (int)sub_8C2170);"
+  },
+  {
+   "class": "CX2EffectSet",
+   "name": "PlayEffectSet_LUA",
+   "addr": "sub_8C1B00",
+   "line": 457379,
+   "text": "sub_6527E0(v2, \"PlayEffectSet_LUA\", (int)sub_8C1B00);"
+  },
+  {
+   "class": "CX2EffectSet",
+   "name": "PlayEffectSetWithCustomPos_LUA",
+   "addr": "sub_8C1CA0",
+   "line": 457380,
+   "text": "sub_652690(v2, \"PlayEffectSetWithCustomPos_LUA\", (int)sub_8C1CA0);"
+  },
+  {
+   "class": "CX2EffectSet",
+   "name": "StopEffectSet_LUA",
+   "addr": "sub_8C10B0",
+   "line": 457381,
+   "text": "sub_652700(v2, \"StopEffectSet_LUA\", (int)sub_8C10B0);"
+  },
+  {
+   "class": "CX2EffectSet",
+   "name": "PlayEffectSetTraceTarget_LUA",
+   "addr": "sub_8C1E20",
+   "line": 457382,
+   "text": "sub_652770(v2, \"PlayEffectSetTraceTarget_LUA\", (int)sub_8C1E20);"
+  },
+  {
+   "class": "CX2EffectSet",
+   "name": "PlayEffectSetByPet_LUA",
+   "addr": "sub_8C2070",
+   "line": 457383,
+   "text": "sub_6527E0(v2, \"PlayEffectSetByPet_LUA\", (int)sub_8C2070);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "AddCommandChange",
+   "addr": "sub_684960",
+   "line": 457385,
+   "text": "sub_652850(v2, \"AddCommandChange\", (int)sub_684960);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "AddString",
+   "addr": "sub_683130",
+   "line": 457386,
+   "text": "sub_6528C0(v2, \"AddString\", (int)sub_683130);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "SetCommandListHelperText",
+   "addr": "sub_683340",
+   "line": 457387,
+   "text": "sub_652930(v2, \"SetCommandListHelperText\", (int)sub_683340);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "ToggleCommandList",
+   "addr": "sub_682BD0",
+   "line": 457388,
+   "text": "sub_6529A0(v2, \"ToggleCommandList\", (int)sub_682BD0);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "SaveFileLoadedDevices",
+   "addr": "sub_6855F0",
+   "line": 457389,
+   "text": "sub_6529A0(v2, \"SaveFileLoadedDevices\", (int)sub_6855F0);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "ChangeSpirit",
+   "addr": "sub_6855F0",
+   "line": 457390,
+   "text": "sub_6529A0(v2, \"ChangeSpirit\", (int)sub_6855F0);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "PetCheat",
+   "addr": "sub_6842D0",
+   "line": 457391,
+   "text": "sub_652A10(v2, \"PetCheat\", (int)sub_6842D0);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "PetActionCheat",
+   "addr": "sub_683230",
+   "line": 457392,
+   "text": "sub_652A80(v2, \"PetActionCheat\", (int)sub_683230);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "UserEdCheat",
+   "addr": "sub_684330",
+   "line": 457393,
+   "text": "sub_652A80(v2, \"UserEdCheat\", (int)sub_684330);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "ShopCheat",
+   "addr": "sub_684440",
+   "line": 457394,
+   "text": "sub_652AF0(v2, \"ShopCheat\", (int)sub_684440);"
+  },
+  {
+   "class": "CX2GameEdit",
+   "name": "AdminGetGuildSPoint",
+   "addr": "sub_682820",
+   "line": 457395,
+   "text": "sub_652AF0(v2, \"AdminGetGuildSPoint\", (int)sub_682820);"
+  },
+  {
+   "class": "CX2Text",
+   "name": "Move",
+   "addr": "sub_6820D0",
+   "line": 457397,
+   "text": "sub_652B60(v2, \"Move\", (int)sub_6820D0);"
+  },
+  {
+   "class": "CX2TextManager",
+   "name": "AddText",
+   "addr": "sub_6824C0",
+   "line": 457399,
+   "text": "sub_652BD0(v2, \"AddText\", (int)sub_6824C0);"
+  },
+  {
+   "class": "CX2SlotManager",
+   "name": "AddSlot",
+   "addr": "sub_63BED0",
+   "line": 457401,
+   "text": "sub_652C40(v2, \"AddSlot\", (int)sub_63BED0);"
+  },
+  {
+   "class": "CX2Slot",
+   "name": "SetSlotData",
+   "addr": "sub_63BED0",
+   "line": 457433,
+   "text": "sub_652D20(v2, \"SetSlotData\", (int)sub_63BED0);"
+  },
+  {
+   "class": "CX2Slot",
+   "name": "SetClickable",
+   "addr": "sub_63BE50",
+   "line": 457434,
+   "text": "sub_652D90(v2, \"SetClickable\", (int)sub_63BE50);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "StateChange_LUA",
+   "addr": "sub_91FB50",
+   "line": 457445,
+   "text": "sub_652E00(v2, \"StateChange_LUA\", (int)sub_91FB50, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "SetRight_LUA",
+   "addr": "sub_63D480",
+   "line": 457446,
+   "text": "sub_652E70(v2, \"SetRight_LUA\", (int)sub_63D480, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetRight_LUA",
+   "addr": "sub_63D490",
+   "line": 457447,
+   "text": "sub_6530A0(v2, \"GetRight_LUA\", (int)sub_63D490, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetPureLeft_LUA",
+   "addr": "sub_63D380",
+   "line": 457448,
+   "text": "sub_6530A0(v2, \"GetPureLeft_LUA\", (int)sub_63D380, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetOneLeft_LUA",
+   "addr": "sub_63D390",
+   "line": 457449,
+   "text": "sub_6530A0(v2, \"GetOneLeft_LUA\", (int)sub_63D390, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetPureDoubleLeft_LUA",
+   "addr": "sub_63D3A0",
+   "line": 457450,
+   "text": "sub_6530A0(v2, \"GetPureDoubleLeft_LUA\", (int)sub_63D3A0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetOneDoubleLeft_LUA",
+   "addr": "sub_63D3B0",
+   "line": 457451,
+   "text": "sub_6530A0(v2, \"GetOneDoubleLeft_LUA\", (int)sub_63D3B0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetPureRight_LUA",
+   "addr": "sub_63D3C0",
+   "line": 457452,
+   "text": "sub_6530A0(v2, \"GetPureRight_LUA\", (int)sub_63D3C0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetOneRight_LUA",
+   "addr": "sub_63D3D0",
+   "line": 457453,
+   "text": "sub_6530A0(v2, \"GetOneRight_LUA\", (int)sub_63D3D0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetPureDoubleRight_LUA",
+   "addr": "sub_63D3E0",
+   "line": 457454,
+   "text": "sub_6530A0(v2, \"GetPureDoubleRight_LUA\", (int)sub_63D3E0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetOneDoubleRight_LUA",
+   "addr": "sub_63D3F0",
+   "line": 457455,
+   "text": "sub_6530A0(v2, \"GetOneDoubleRight_LUA\", (int)sub_63D3F0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetPureUp_LUA",
+   "addr": "sub_63D400",
+   "line": 457456,
+   "text": "sub_6530A0(v2, \"GetPureUp_LUA\", (int)sub_63D400, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetOneUp_LUA",
+   "addr": "sub_63D410",
+   "line": 457457,
+   "text": "sub_6530A0(v2, \"GetOneUp_LUA\", (int)sub_63D410, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetPureDoubleUp_LUA",
+   "addr": "sub_63D420",
+   "line": 457458,
+   "text": "sub_6530A0(v2, \"GetPureDoubleUp_LUA\", (int)sub_63D420, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetOneDoubleUp_LUA",
+   "addr": "sub_63D430",
+   "line": 457459,
+   "text": "sub_6530A0(v2, \"GetOneDoubleUp_LUA\", (int)sub_63D430, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetPureDown_LUA",
+   "addr": "sub_63D440",
+   "line": 457460,
+   "text": "sub_6530A0(v2, \"GetPureDown_LUA\", (int)sub_63D440, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetOneDown_LUA",
+   "addr": "sub_63D450",
+   "line": 457461,
+   "text": "sub_6530A0(v2, \"GetOneDown_LUA\", (int)sub_63D450, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetPureDoubleDown_LUA",
+   "addr": "sub_63D460",
+   "line": 457462,
+   "text": "sub_6530A0(v2, \"GetPureDoubleDown_LUA\", (int)sub_63D460, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetOneDoubleDown_LUA",
+   "addr": "sub_63D470",
+   "line": 457463,
+   "text": "sub_6530A0(v2, \"GetOneDoubleDown_LUA\", (int)sub_63D470, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetFootOnLine_LUA",
+   "addr": "sub_63D4A0",
+   "line": 457464,
+   "text": "sub_652EE0(v2, \"GetFootOnLine_LUA\", (int)sub_63D4A0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "CanDown_LUA",
+   "addr": "sub_9182C0",
+   "line": 457465,
+   "text": "sub_6530A0(v2, \"CanDown_LUA\", (int)sub_9182C0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "AddPosY_LUA",
+   "addr": "sub_63D4B0",
+   "line": 457466,
+   "text": "sub_652F50(v2, \"AddPosY_LUA\", (int)sub_63D4B0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetYSpeed_LUA",
+   "addr": "sub_63D4D0",
+   "line": 457467,
+   "text": "sub_652FC0(v2, \"GetYSpeed_LUA\", (int)sub_63D4D0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "SetXSpeed_LUA",
+   "addr": "sub_63D4E0",
+   "line": 457468,
+   "text": "sub_652F50(v2, \"SetXSpeed_LUA\", (int)sub_63D4E0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "SetYSpeed_LUA",
+   "addr": "sub_63D4F0",
+   "line": 457469,
+   "text": "sub_652F50(v2, \"SetYSpeed_LUA\", (int)sub_63D4F0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "SetActId_LUA",
+   "addr": "sub_917FD0",
+   "line": 457470,
+   "text": "sub_653030(v2, \"SetActId_LUA\", (int)sub_917FD0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "GetFieldUnit_LUA",
+   "addr": "sub_63D500",
+   "line": 457471,
+   "text": "sub_6530A0(v2, \"GetFieldUnit_LUA\", (int)sub_63D500, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "IsMyUnit",
+   "addr": "sub_63D510",
+   "line": 457472,
+   "text": "sub_6530A0(v2, \"IsMyUnit\", (int)sub_63D510, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "PlaySound_LUA",
+   "addr": "sub_91B6D0",
+   "line": 457473,
+   "text": "sub_653110(v2, \"PlaySound_LUA\", (int)sub_91B6D0, 0);"
+  },
+  {
+   "class": "CX2SquareUnit",
+   "name": "IsAnimationEnd_LUA",
+   "addr": "sub_9188A0",
+   "line": 457474,
+   "text": "sub_6530A0(v2, \"IsAnimationEnd_LUA\", (int)sub_9188A0, 0);"
+  },
+  {
+   "class": "CX2SkillTree",
+   "name": "AddSkillTemplet_LUA",
+   "addr": "sub_5B51F0",
+   "line": 457476,
+   "text": "sub_64A4B0(v2, \"AddSkillTemplet_LUA\", (int)sub_5B51F0);"
+  },
+  {
+   "class": "CX2SkillTree",
+   "name": "AddSkillTreeTemplet_LUA",
+   "addr": "sub_5BADB0",
+   "line": 457477,
+   "text": "sub_64A4B0(v2, \"AddSkillTreeTemplet_LUA\", (int)sub_5BADB0);"
+  },
+  {
+   "class": "CX2SkillTree",
+   "name": "AddSealSkillInfo",
+   "addr": "sub_5B3620",
+   "line": 457478,
+   "text": "sub_64A520(v2, \"AddSealSkillInfo\", (int)sub_5B3620);"
+  },
+  {
+   "class": "CX2SkillTree",
+   "name": "AddGuildSkillTreeTemplet_LUA",
+   "addr": "sub_5BB170",
+   "line": 457479,
+   "text": "sub_64A4B0(v2, \"AddGuildSkillTreeTemplet_LUA\", (int)sub_5BB170);"
+  },
+  {
+   "class": "CX2EXPTable",
+   "name": "AddExpTable_LUA",
+   "addr": "sub_908E00",
+   "line": 457481,
+   "text": "sub_64A590(v2, \"AddExpTable_LUA\", (int)sub_908E00);"
+  },
+  {
+   "class": "CEffect",
+   "name": "SetLockOnNPCUID",
+   "addr": "sub_63C820",
+   "line": 457483,
+   "text": "sub_653180(v2, \"SetLockOnNPCUID\", (int)sub_63C820);"
+  },
+  {
+   "class": "CEffect",
+   "name": "GetMainEffect",
+   "addr": "sub_75E440",
+   "line": 457484,
+   "text": "sub_6531F0(v2, \"GetMainEffect\", (int)sub_75E440);"
+  },
+  {
+   "class": "CEffect",
+   "name": "SetPos",
+   "addr": "sub_760220",
+   "line": 457485,
+   "text": "sub_653260(v2, \"SetPos\", (int)sub_760220);"
+  },
+  {
+   "class": "KTrainingCenterTable",
+   "name": "AddTCTemplet",
+   "addr": "sub_93C370",
+   "line": 457487,
+   "text": "sub_64A600(v2, \"AddTCTemplet\", (int)sub_93C370);"
+  },
+  {
+   "class": "KTrainingCenterTable",
+   "name": "SetTrainingListByUnitClass_LUA",
+   "addr": "sub_93CA50",
+   "line": 457488,
+   "text": "sub_64A600(v2, \"SetTrainingListByUnitClass_LUA\", (int)sub_93CA50);"
+  },
+  {
+   "class": "CX2DropItemManager",
+   "name": "AddDropItem_LUA",
+   "addr": "sub_8704B0",
+   "line": 457490,
+   "text": "sub_6532D0(v2, \"AddDropItem_LUA\", (int)sub_8704B0);"
+  },
+  {
+   "class": "CX2DropItemManager",
+   "name": "CountDropItemByID",
+   "addr": "sub_86F280",
+   "line": 457491,
+   "text": "sub_653340(v2, \"CountDropItemByID\", (int)sub_86F280);"
+  },
+  {
+   "class": "CX2DropItemManager",
+   "name": "DeleteAllItem",
+   "addr": "sub_870010",
+   "line": 457492,
+   "text": "sub_6533B0(v2, \"DeleteAllItem\", (int)sub_870010);"
+  },
+  {
+   "class": "CX2DropItemManager",
+   "name": "GetDropItemPosition",
+   "addr": "sub_86F2C0",
+   "line": 457493,
+   "text": "sub_653420(v2, \"GetDropItemPosition\", (int)sub_86F2C0);"
+  },
+  {
+   "class": "CX2PVPEmblem",
+   "name": "AddEmblemData_LUA",
+   "addr": "sub_521780",
+   "line": 457495,
+   "text": "sub_653490(v2, \"AddEmblemData_LUA\", (int)sub_521780);"
+  },
+  {
+   "class": "CX2SocketItem",
+   "name": "AddSocketData_LUA",
+   "addr": "sub_971540",
+   "line": 457497,
+   "text": "sub_64A670(v2, \"AddSocketData_LUA\", (int)sub_971540);"
+  },
+  {
+   "class": "CXSLStringFilter",
+   "name": "AddNickNameFilter",
+   "addr": "sub_5C53E0",
+   "line": 457499,
+   "text": "sub_653500(v2, \"AddNickNameFilter\", (int)sub_5C53E0);"
+  },
+  {
+   "class": "CXSLStringFilter",
+   "name": "AddNickNameWordFilter",
+   "addr": "sub_5C54E0",
+   "line": 457500,
+   "text": "sub_653500(v2, \"AddNickNameWordFilter\", (int)sub_5C54E0);"
+  },
+  {
+   "class": "CXSLStringFilter",
+   "name": "AddWordFilter",
+   "addr": "sub_5C55E0",
+   "line": 457501,
+   "text": "sub_653500(v2, \"AddWordFilter\", (int)sub_5C55E0);"
+  },
+  {
+   "class": "CX2LVUpEventMgr",
+   "name": "AddLevelUpEvent_LUA",
+   "addr": "sub_67B300",
+   "line": 457503,
+   "text": "sub_653570(v2, \"AddLevelUpEvent_LUA\", (int)sub_67B300);"
+  },
+  {
+   "class": "CX2MapSelectWindow",
+   "name": "AddMapInfo_LUA",
+   "addr": "sub_613AE0",
+   "line": 457505,
+   "text": "sub_6535E0(v2, \"AddMapInfo_LUA\", (int)sub_613AE0);"
+  },
+  {
+   "class": "CX2EnchantItem",
+   "name": "AddEnchantData_LUA",
+   "addr": "sub_96ABF0",
+   "line": 457507,
+   "text": "sub_64A6E0(v2, \"AddEnchantData_LUA\", (int)sub_96ABF0);"
+  },
+  {
+   "class": "CX2EnchantItem",
+   "name": "AddEnchantRequire_LUA",
+   "addr": "sub_96D210",
+   "line": 457508,
+   "text": "sub_64A750(v2, \"AddEnchantRequire_LUA\", (int)sub_96D210);"
+  },
+  {
+   "class": "CX2TitleManager",
+   "name": "AddTitleInfo_LUA",
+   "addr": "sub_7595D0",
+   "line": 457510,
+   "text": "sub_64A7C0(v2, \"AddTitleInfo_LUA\", (int)sub_7595D0);"
+  },
+  {
+   "class": "CX2TitleManager",
+   "name": "AddTitleMissionInfo_LUA",
+   "addr": "sub_75D320",
+   "line": 457511,
+   "text": "sub_64A7C0(v2, \"AddTitleMissionInfo_LUA\", (int)sub_75D320);"
+  },
+  {
+   "class": "CX2TitleManager",
+   "name": "AddSubTitleMissionInfo_LUA",
+   "addr": "sub_75C690",
+   "line": 457512,
+   "text": "sub_64A7C0(v2, \"AddSubTitleMissionInfo_LUA\", (int)sub_75C690);"
+  },
+  {
+   "class": "CX2GuildManager",
+   "name": "SetLimitGuildLevel",
+   "addr": "sub_5BB950",
+   "line": 457514,
+   "text": "sub_653650(v2, \"SetLimitGuildLevel\", (int)sub_5BB950);"
+  },
+  {
+   "class": "CX2GuildManager",
+   "name": "AddGuildEXP",
+   "addr": "sub_5BCE70",
+   "line": 457515,
+   "text": "sub_6536C0(v2, \"AddGuildEXP\", (int)sub_5BCE70);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "AnimEventTimer",
+   "addr": "sub_63D150",
+   "line": 457561,
+   "text": "sub_653730(v2, \"AnimEventTimer\", (int)sub_63D150, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetNowAnimTime",
+   "addr": "sub_63D190",
+   "line": 457562,
+   "text": "sub_6537A0(v2, \"GetNowAnimTime\", (int)sub_63D190, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetLandPosition_LUA",
+   "addr": "sub_63D1A0",
+   "line": 457563,
+   "text": "sub_653810(v2, \"GetLandPosition_LUA\", (int)sub_63D1A0, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetPos",
+   "addr": "sub_63D120",
+   "line": 457564,
+   "text": "sub_653810(v2, \"GetPos\", (int)sub_63D120, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetBonePos_LUA",
+   "addr": "sub_649C90",
+   "line": 457565,
+   "text": "sub_653880(v2, \"GetBonePos_LUA\", (int)sub_649C90, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetRotateDegree",
+   "addr": "sub_63D240",
+   "line": 457566,
+   "text": "sub_653810(v2, \"GetRotateDegree\", (int)sub_63D240, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "IsAttacking",
+   "addr": "sub_871CB0",
+   "line": 457567,
+   "text": "sub_6538F0(v2, \"IsAttacking\", (int)sub_871CB0, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetDistTarget",
+   "addr": "sub_871EC0",
+   "line": 457568,
+   "text": "sub_6537A0(v2, \"GetDistTarget\", (int)sub_871EC0, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "IsTargetFront",
+   "addr": "sub_871CE0",
+   "line": 457569,
+   "text": "sub_6538F0(v2, \"IsTargetFront\", (int)sub_871CE0, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "InitOtherTarget",
+   "addr": "sub_871D00",
+   "line": 457570,
+   "text": "sub_653960(v2, \"InitOtherTarget\", (int)sub_871D00, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetMaster",
+   "addr": "sub_63D270",
+   "line": 457571,
+   "text": "sub_6539D0(v2, \"GetMaster\", (int)sub_63D270, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetUIMajorParticle",
+   "addr": "sub_871D80",
+   "line": 457572,
+   "text": "sub_653A40(v2, \"GetUIMajorParticle\", (int)sub_871D80, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "GetUIEffectSet",
+   "addr": "sub_871D90",
+   "line": 457573,
+   "text": "sub_653AB0(v2, \"GetUIEffectSet\", (int)sub_871D90, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "SetIsRight",
+   "addr": "sub_63D1D0",
+   "line": 457574,
+   "text": "sub_653B20(v2, \"SetIsRight\", (int)sub_63D1D0, 0);"
+  },
+  {
+   "class": "CX2PET",
+   "name": "SetStateEffect",
+   "addr": "sub_63D280",
+   "line": 457575,
+   "text": "sub_653B90(v2, \"SetStateEffect\", (int)sub_63D280, 0);"
+  },
+  {
+   "class": "CX2PetManager",
+   "name": "AddPetTemplet",
+   "addr": "sub_6C5030",
+   "line": 457577,
+   "text": "return sub_64A830(v2, \"AddPetTemplet\", (int)sub_6C5030);"
+  }
+ ]
+}

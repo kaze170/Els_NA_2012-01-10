@@ -1,0 +1,10 @@
+# Large extracted/decrypted game assets (regenerable with tools/)
+extracted/
+decrypted/
+*.tmp
+node_modules/
+dist/
+build/
+*.db
+*.db-journal
+.env

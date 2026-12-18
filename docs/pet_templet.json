@@ -1,0 +1,3166 @@
+{
+ "files": [
+  {
+   "file": "data036/PetTemplet.lua",
+   "seconds": 0.0,
+   "calls": {
+    "g_pPetManager.AddPetTemplet": [
+     [
+      {
+       "PET_ID": 1,
+       "COMMON_NAME": "\uc058\ub760 \uc5d0\uc774\uc158\ud2b8 \ubf40\ub8e8",
+       "CAPRICE": 1.3,
+       "APPETITE": 1.15,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_ANCIENT_PPORU_STEB_1.lua",
+        "3": "PET_ANCIENT_PPORU_STEB_2.lua",
+        "4": "PET_ANCIENT_PPORU_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_A_PPO_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_A_PPO_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_A_PPO_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_ANCIENT_PPORU_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_ANCIENT_PPORU_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_ANCIENT_PPORU_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_01",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_02",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11202,
+        "2": 11321
+       },
+       "AURA_SKILL_2": {
+        "1": 12022,
+        "2": 12042
+       },
+       "AURA_SKILL_3": {
+        "1": 13242,
+        "2": 13342
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 2,
+       "COMMON_NAME": "\uc058\ub760 \ubf40\ub8e8",
+       "CAPRICE": 1,
+       "APPETITE": 0.7,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 1,
+        "4": 1
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_PETTE_PPORU_STEB_1.lua",
+        "3": "PET_PETTE_PPORU_STEB_2.lua",
+        "4": "PET_PETTE_PPORU_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_PPO_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_PPO_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_PPO_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_PPORU_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_PPORU_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_PPORU_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_PPORU_01",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_PPORU_02",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_PPORU_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ppo_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ppo_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ppo_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11161,
+        "2": 11281
+       },
+       "AURA_SKILL_2": {
+        "1": 12041,
+        "2": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 13322
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Starve!",
+        "2": "NoFood!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 3,
+       "COMMON_NAME": "\uc058\ub760 \uc5d0\uc774\uc158\ud2b8 \ubf40\ub8e8",
+       "CAPRICE": 1.3,
+       "APPETITE": 1.15,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 3,
+        "3": 3,
+        "4": 3
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_ANCIENT_PPORU_STEB_1.lua",
+        "3": "PET_ANCIENT_PPORU_STEB_2.lua",
+        "4": "PET_ANCIENT_PPORU_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_A_PPO_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_A_PPO_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_A_PPO_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_ANCIENT_PPORU_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_ANCIENT_PPORU_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_ANCIENT_PPORU_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_01",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_02",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ap_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ap_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ap_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11202,
+        "2": 11321
+       },
+       "AURA_SKILL_2": {
+        "1": 12022,
+        "2": 12042
+       },
+       "AURA_SKILL_3": {
+        "1": 13242,
+        "2": 13342
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Worship!",
+        "2": "WorshipMe!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 4,
+       "COMMON_NAME": "\ud2b8\ub9ac \ub098\uc774\ud2b8",
+       "CAPRICE": 0.7,
+       "APPETITE": 1,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 3,
+        "3": 3,
+        "4": 3
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_TREE_KNIGHT_STEB_1.lua",
+        "3": "PET_TREE_KNIGHT_STEB_2.lua",
+        "4": "PET_TREE_KNIGHT_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_TREE_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_TREE_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_TREE_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_TREE_KNIGHT_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_TREE_KNIGHT_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_TREE_KNIGHT_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_01",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_02",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11182,
+        "2": 11301
+       },
+       "AURA_SKILL_2": {
+        "1": 12002,
+        "2": 12062
+       },
+       "AURA_SKILL_3": {
+        "1": 13242,
+        "2": 13321
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Charge!",
+        "2": "Train!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 5,
+       "COMMON_NAME": "\uc57c\uc0dd \uc058\ub760 \ubf40\ub8e8",
+       "CAPRICE": 1,
+       "APPETITE": 0.7,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 1
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_PETTE_PPORU_STEB_3_Event.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_WILD_PPO"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_WILD_PPORU"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_PPORU_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ppo_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ppo_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ppo_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11161,
+        "2": 11281
+       },
+       "AURA_SKILL_2": {
+        "1": 12041,
+        "2": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 13322
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Starve!",
+        "2": "NoFood!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 6,
+       "COMMON_NAME": "\uc058\ub760 \uc5d0\uc774\uc158\ud2b8 \ubf40\ub8e8",
+       "CAPRICE": 1.3,
+       "APPETITE": 1.15,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 3
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_ANCIENT_PPORU_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_A_PPO_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_PETTE_ANCIENT_PPORU_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ap_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ap_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ap_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11202,
+        "2": 11321
+       },
+       "AURA_SKILL_2": {
+        "1": 12022,
+        "2": 12042
+       },
+       "AURA_SKILL_3": {
+        "1": 13242,
+        "2": 13342
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Worship!",
+        "2": "WorshipMe!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 7,
+       "COMMON_NAME": "\ud2b8\ub9ac \ub098\uc774\ud2b8",
+       "CAPRICE": 0.7,
+       "APPETITE": 1,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 3
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_TREE_KNIGHT_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_TREE_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PAT_TREE_KNIGHT_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11182,
+        "2": 11301
+       },
+       "AURA_SKILL_2": {
+        "1": 12002,
+        "2": 12062
+       },
+       "AURA_SKILL_3": {
+        "1": 13242,
+        "2": 13321
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Charge!",
+        "2": "Train!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 8,
+       "COMMON_NAME": "\ud560\ub85c\uc704\uce58",
+       "CAPRICE": 1.3,
+       "APPETITE": 1.15,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_HOLLO_WITCH_STEB_1.lua",
+        "3": "PET_HOLLO_WITCH_STEB_2.lua",
+        "4": "PET_HOLLO_WITCH_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_hollowitch_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_hollowitch_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_hollowitch_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_GAGE_HOLLO_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_GAGE_HOLLO_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_GAGE_HOLLO_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_HOLLO_01",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_HOLLO_02",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_HOLLO_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_hol_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_hol_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_hol_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11222,
+        "2": 11341
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12001,
+        "3": 12021
+       },
+       "AURA_SKILL_3": {
+        "1": 13241,
+        "2": 13261,
+        "3": 13282,
+        "4": 13302
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Warp!",
+        "2": "Fly!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 9,
+       "COMMON_NAME": "\ud560\ub85c\uc704\uce58",
+       "CAPRICE": 1.3,
+       "APPETITE": 1.15,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_HOLLO_WITCH_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_hollowitch_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_GAGE_HOLLO_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_HOLLO_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_hol_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_hol_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_hol_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11222,
+        "2": 11341
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12001,
+        "3": 12021
+       },
+       "AURA_SKILL_3": {
+        "1": 13241,
+        "2": 13261,
+        "3": 13282,
+        "4": 13302
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Warp!",
+        "2": "Fly!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 10,
+       "COMMON_NAME": "\ub8e8\ub3cc\ubf40",
+       "CAPRICE": 1.15,
+       "APPETITE": 1.15,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_PETTE_PPORU_XMAS2010_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EVENT_PPO"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_GAGE_EVENT_PPO"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "PET_EVENT_PPO_SKILL1",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "PET_EVENT_PPO_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "PET_EVENT_PPO_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "PET_EVENT_PPO_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11142,
+        "2": 11261
+       },
+       "AURA_SKILL_2": {
+        "1": 1305,
+        "2": 12042,
+        "3": 12062
+       },
+       "AURA_SKILL_3": {
+        "1": 1501,
+        "2": 2404
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "NoPresents!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 11,
+       "COMMON_NAME": "\ubbf8\uc2a4\ud2f1",
+       "CAPRICE": 0.8,
+       "APPETITE": 1.2,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 3,
+        "3": 3,
+        "4": 3
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_Mystic_Norm_1.lua",
+        "3": "PET_Mystic_Norm_2.lua",
+        "4": "PET_Mystic_Norm_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "nasod1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "nasod2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "nasod3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture40.tga",
+         "2": "nasod01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture40.tga",
+         "2": "nasod02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture40.tga",
+         "2": "nasod03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "missile_1",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "missile_2",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "missile_3",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "PET_NASOD_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_NASOD_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_NASOD_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3720,
+        "2": 11241
+       },
+       "AURA_SKILL_2": {
+        "1": 12002,
+        "2": 12022
+       },
+       "AURA_SKILL_3": {
+        "1": 1602,
+        "2": 4500
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Launch!",
+        "2": "Fireworks!",
+        "3": "Fire!",
+        "4": "Firecracker!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 12,
+       "COMMON_NAME": "\ubbf8\uc2a4\ud2f1 - \ube14\ub799",
+       "CAPRICE": 0.8,
+       "APPETITE": 1.2,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_Mystic_Blk_1.lua",
+        "3": "PET_Mystic_Blk_2.lua",
+        "4": "PET_Mystic_Blk_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "nasod_rare_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "nasod_rare_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "nasod_rare_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture43.tga",
+         "2": "pet_yellow_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture43.tga",
+         "2": "pet_yellow_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture43.tga",
+         "2": "pet_yellow_3"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "missile_1",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "missile_2",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "missile_3",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "PET_NASOD_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_NASOD_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_NASOD_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3720,
+        "2": 11241
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12001,
+        "3": 12021
+       },
+       "AURA_SKILL_3": {
+        "1": 1602,
+        "2": 4500,
+        "3": 1701,
+        "4": 1901
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Launch!",
+        "2": "Fireworks!",
+        "3": "Fire!",
+        "4": "Firecracker!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 13,
+       "COMMON_NAME": "\ubbf8\uc2a4\ud2f1 - \ud654\uc774\ud2b8",
+       "CAPRICE": 0.8,
+       "APPETITE": 1.2,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_Mystic_Wht_1.lua",
+        "3": "PET_Mystic_Wht_2.lua",
+        "4": "PET_Mystic_Wht_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "pet_white_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "pet_white_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "pet_white_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture50.tga",
+         "2": "pet_white_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture50.tga",
+         "2": "pet_white_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture50.tga",
+         "2": "pet_white_3"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "missile_1",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "missile_2",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "missile_3",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "PET_NASOD_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_NASOD_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_NASOD_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3720,
+        "2": 11241
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12001,
+        "3": 12021
+       },
+       "AURA_SKILL_3": {
+        "1": 1602,
+        "2": 4500,
+        "3": 1701,
+        "4": 1901
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Launch!",
+        "2": "Fireworks!",
+        "3": "Fire!",
+        "4": "Firecracker!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 14,
+       "COMMON_NAME": "\ubbf8\uc2a4\ud2f1 - \ub808\ub4dc",
+       "CAPRICE": 0.8,
+       "APPETITE": 1.2,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_Mystic_Red_1.lua",
+        "3": "PET_Mystic_Red_2.lua",
+        "4": "PET_Mystic_Red_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "pet_red_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "pet_red_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "pet_red_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture31.tga",
+         "2": "pet_red_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture31.tga",
+         "2": "pet_red_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture31.tga",
+         "2": "pet_red_3"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "missile_1",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "missile_2",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "missile_3",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "PET_NASOD_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_NASOD_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_NASOD_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3720,
+        "2": 11241
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12001,
+        "3": 12021
+       },
+       "AURA_SKILL_3": {
+        "1": 1602,
+        "2": 4500,
+        "3": 1701,
+        "4": 1901
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Launch!",
+        "2": "Fireworks!",
+        "3": "Fire!",
+        "4": "Firecracker!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 15,
+       "COMMON_NAME": "\ud574\uce28\ub9c1",
+       "CAPRICE": 1,
+       "APPETITE": 1,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_Haech_Ice_1.lua",
+        "3": "PET_Haech_Ice_2.lua",
+        "4": "PET_Haech_Ice_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_NORMAL_PIC_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_NORMAL_PIC_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_NORMAL_PIC_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_NORMAL_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_NORMAL_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_NORMAL_3"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_ICE",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_ICE",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_ICE",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3760,
+        "2": 11261
+       },
+       "AURA_SKILL_2": {
+        "1": 12044,
+        "2": 12064
+       },
+       "AURA_SKILL_3": {
+        "1": 40004,
+        "2": 40502
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Spray!",
+        "2": "LoveYou!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 16,
+       "COMMON_NAME": "\ud574\uce28\ub9c1 - \ub2e4\ud06c",
+       "CAPRICE": 1.3,
+       "APPETITE": 1.3,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_Haech_Dark_1.lua",
+        "3": "PET_Haech_Dark_2.lua",
+        "4": "PET_Haech_Dark_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_DARK_PIC_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_DARK_PIC_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_DARK_PIC_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_DARK_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_DARK_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_DARK_3"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_DARK",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_DARK",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_DARK",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11222,
+        "2": 11341
+       },
+       "AURA_SKILL_2": {
+        "1": 12002,
+        "2": 12022,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 40104,
+        "2": 40502,
+        "3": 40902,
+        "4": 40802
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Spray!",
+        "2": "LoveYou!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 17,
+       "COMMON_NAME": "\ud574\uce28\ub9c1 - \ud30c\uc774\uc5b4",
+       "CAPRICE": 1.3,
+       "APPETITE": 1.3,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_Haech_Fire_1.lua",
+        "3": "PET_Haech_Fire_2.lua",
+        "4": "PET_Haech_Fire_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_FIRE_PIC_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_FIRE_PIC_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_FIRE_PIC_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_FIRE_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_FIRE_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture52.tga",
+         "2": "PET_DRAGON_FIRE_3"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_FIRE",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_FIRE",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_FIRE",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3720,
+        "2": 11241
+       },
+       "AURA_SKILL_2": {
+        "1": 12002,
+        "2": 12022,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 40104,
+        "2": 40502,
+        "3": 40902,
+        "4": 40802
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Spray!",
+        "2": "LoveYou!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 18,
+       "COMMON_NAME": "\ud574\uce28\ub9c1 - \ub77c\uc774\ud2b8",
+       "CAPRICE": 1.3,
+       "APPETITE": 1.3,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_Haech_Light_1.lua",
+        "3": "PET_Haech_Light_2.lua",
+        "4": "PET_Haech_Light_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture55.tga",
+         "2": "PET_DRAGON_LIGHT_PIC_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture55.tga",
+         "2": "PET_DRAGON_LIGHT_PIC_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture55.tga",
+         "2": "PET_DRAGON_LIGHT_PIC_3"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture55.tga",
+         "2": "PET_DRAGON_LIGHT_1"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture55.tga",
+         "2": "PET_DRAGON_LIGHT_2"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture55.tga",
+         "2": "PET_DRAGON_LIGHT_3"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_LIGHT",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_LIGHT",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben2.tga",
+         "2": "BREATHE_LIGHT",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PET_DRAGON_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11202,
+        "2": 11321
+       },
+       "AURA_SKILL_2": {
+        "1": 12002,
+        "2": 12022,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 40104,
+        "2": 40502,
+        "3": 40902,
+        "4": 40802
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Spray!",
+        "2": "LoveYou!"
+       }
+      }
+     ],
+     [
+      {
+       "COMMON_NAME": "\uac80\uc740 \uc058\ub760 \uc5d0\uc774\uc158\ud2b8 \ubf40\ub8e8",
+       "CAPRICE": 1.2,
+       "APPETITE": 1.3,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_ANCIENT_PPORU_HALLOW_DARK.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture51.tga",
+         "2": "PETIT_ANCIENT_HALLOW_DARK_PIC"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture55.tga",
+         "2": "PETIT_ANCIENT_HALLOW_DARK"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_DARK_SKILL",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPIRITS_SKILL",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_ATTITUDE_SKILL",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11222,
+        "2": 11341
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12021,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 40002,
+        "2": 1903,
+        "3": 2703
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "\uc7ac\uac04\ub465\uc774!"
+       }
+      }
+     ],
+     [
+      {
+       "COMMON_NAME": "\ubd88\uaf43 \uc058\ub760 \uc5d0\uc774\uc158\ud2b8 \ubf40\ub8e8",
+       "CAPRICE": 1.2,
+       "APPETITE": 1.3,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_ANCIENT_PPORU_HALLOW_FLAME.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture51.tga",
+         "2": "PETIT_ANCIENT_HALLOW_FLAME_PIC"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture51.tga",
+         "2": "PETIT_ANCIENT_HALLOW_FLAME"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_FLAME_SKILL",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPIRITS_SKILL",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_ATTITUDE_SKILL",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3720,
+        "2": 11241
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12021,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 40002,
+        "2": 1903,
+        "3": 2703
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "\uc7ac\uac04\ub465\uc774!"
+       }
+      }
+     ],
+     [
+      {
+       "COMMON_NAME": "\uc720\ub839 \uc058\ub760 \uc5d0\uc774\uc158\ud2b8 \ubf40\ub8e8",
+       "CAPRICE": 1.2,
+       "APPETITE": 1.3,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_ANCIENT_PPORU_HALLOW_SPOOK.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture51.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPOOK_PIC"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture51.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPOOK"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPOOK_SKILL",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPIRITS_SKILL",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_ATTITUDE_SKILL",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3760,
+        "2": 11261
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12021,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 40002,
+        "2": 1903,
+        "3": 2703
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "\uc7ac\uac04\ub465\uc774!"
+       }
+      }
+     ],
+     [
+      {
+       "COMMON_NAME": "\uc815\ub839 \uc058\ub760 \uc5d0\uc774\uc158\ud2b8 \ubf40\ub8e8",
+       "CAPRICE": 1.2,
+       "APPETITE": 1.3,
+       "EVOLUTION_ALL_STEP": 0,
+       "PET_STATUS": {
+        "1": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "PET_ANCIENT_PPORU_HALLOW_SPRITE.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture51.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPRITE_PIC"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture55.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPRITE"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_ANCIENT_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_ap_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_SPIRITS_SKILL",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_02.tga",
+         "2": "PETIT_ANCIENT_HALLOW_ATTITUDE_SKILL",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11202,
+        "2": 11321
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12021,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 40002,
+        "2": 1903,
+        "3": 2703
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "\uc7ac\uac04\ub465\uc774!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 110,
+       "COMMON_NAME": "\ud2b8\ub9ac \ub098\uc774\ud2b8 \ubd04",
+       "CAPRICE": 0.7,
+       "APPETITE": 1,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_TREE_KNIGHT_SPRING_STEB_1.lua",
+        "3": "PET_TREE_KNIGHT_SPRING_STEB_2.lua",
+        "4": "PET_TREE_KNIGHT_SPRING_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_CHERRY_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_CHERRY_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_CHERRY_03"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_CHERRY_BLOSSOM_WARRIOR_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_CHERRY_BLOSSOM_WARRIOR_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_CHERRY_BLOSSOM_WARRIOR_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_01",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_02",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 11182,
+        "2": 11301
+       },
+       "AURA_SKILL_2": {
+        "1": 12002,
+        "2": 12062
+       },
+       "AURA_SKILL_3": {
+        "1": 13242,
+        "2": 13321
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Charge!",
+        "2": "Train!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 111,
+       "COMMON_NAME": "\ud2b8\ub9ac \ub098\uc774\ud2b8 \uac00\uc744",
+       "CAPRICE": 0.7,
+       "APPETITE": 1,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_TREE_KNIGHT_FALL_STEB_1.lua",
+        "3": "PET_TREE_KNIGHT_FALL_STEB_2.lua",
+        "4": "PET_TREE_KNIGHT_FALL_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_FALL_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_FALL_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_FALL_03"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_FALL_LEGIONNAIRE_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_FALL_LEGIONNAIRE_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_FALL_LEGIONNAIRE_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_01",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_02",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3720,
+        "2": 11241
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12001,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 13242,
+        "2": 13321
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Charge!",
+        "2": "Train!"
+       }
+      }
+     ],
+     [
+      {
+       "PET_ID": 112,
+       "COMMON_NAME": "\ud2b8\ub9ac \ub098\uc774\ud2b8 \uaca8\uc6b8",
+       "CAPRICE": 0.7,
+       "APPETITE": 1,
+       "EVOLUTION_ALL_STEP": 3,
+       "PET_STATUS": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "INVENSLOT_WIDTH_SIZE": {
+        "1": 0,
+        "2": 4,
+        "3": 4,
+        "4": 4
+       },
+       "INVENSLOT_HEIGHT_SIZE": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3
+       },
+       "EVOLUTION_STEP_MAX": {
+        "1": 38160,
+        "2": 152640,
+        "3": 305280,
+        "4": 534240
+       },
+       "EVOLUTION_STEP_SCRIPTNAME": {
+        "1": "BasicPet.lua",
+        "2": "PET_TREE_KNIGHT_WINTER_STEB_1.lua",
+        "3": "PET_TREE_KNIGHT_WINTER_STEB_2.lua",
+        "4": "PET_TREE_KNIGHT_WINTER_STEB_3.lua"
+       },
+       "EVOLUTION_STEP_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture42.tga",
+         "2": "PET_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_SNOWY_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_SNOWY_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PET_SNOWY_03"
+        }
+       },
+       "EVOLUTION_STEP_GAME_IMAGE": {
+        "1": {
+         "1": "DLG_UI_Common_Texture41.tga",
+         "2": "PET_GAGE_EGG"
+        },
+        "2": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_SNOWY_KNIGHT_01"
+        },
+        "3": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_SNOWY_KNIGHT_02"
+        },
+        "4": {
+         "1": "DLG_UI_Common_Texture61.tga",
+         "2": "PAT_SNOWY_KNIGHT_03"
+        }
+       },
+       "ATTACK_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_01",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_02",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_TREE_03",
+         "3": {},
+         "4": {}
+        }
+       },
+       "CHEER_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_Ruben.tga",
+         "2": "SKILL_CHEER",
+         "3": {},
+         "4": {}
+        }
+       },
+       "AURA_SKILL_INFO": {
+        "1": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_01",
+         "3": {}
+        },
+        "2": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_02",
+         "3": {}
+        },
+        "3": {
+         "1": "DLG_SKILL_Pet_P_01.tga",
+         "2": "Pet_tr_P_03",
+         "3": {}
+        }
+       },
+       "AURA_SKILL_1": {
+        "1": 3760,
+        "2": 11261
+       },
+       "AURA_SKILL_2": {
+        "1": 12121,
+        "2": 12021,
+        "3": 12041,
+        "4": 12061
+       },
+       "AURA_SKILL_3": {
+        "1": 13242,
+        "2": 13321
+       },
+       "SPECIAL_ACTION_COMMAND": {
+        "1": "Charge!",
+        "2": "Train!"
+       }
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "errors": []
+}

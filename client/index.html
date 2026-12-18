@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Elsword NA 2012-01-10 — headless client</title>
+    <style>
+      :root {
+        --bg: #0d1117;
+        --panel: #161b22;
+        --line: #30363d;
+        --fg: #e6edf3;
+        --dim: #8b949e;
+        --accent: #58a6ff;
+        --hp: #3fb950;
+        --mp: #a371f7;
+        --npc: #f0883e;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        overflow: hidden;
+      }
+      #app { display: grid; grid-template-columns: 260px 1fr; grid-template-rows: 100vh; }
+      #side { background: var(--panel); border-right: 1px solid var(--line); padding: 12px; overflow-y: auto; }
+      #side h1 { font-size: 13px; margin: 0 0 8px; color: var(--accent); letter-spacing: 0.4px; }
+      #side h2 { font-size: 11px; margin: 14px 0 6px; color: var(--dim); text-transform: uppercase; letter-spacing: 1px; }
+      #side select, #side input, #side button {
+        width: 100%; padding: 5px 6px; margin: 4px 0; background: #0d1117; color: var(--fg);
+        border: 1px solid var(--line); border-radius: 4px; font: inherit;
+      }
+      #side button { cursor: pointer; background: #21262d; }
+      #side button:hover { border-color: var(--accent); }
+      #worlds { max-height: 260px; overflow-y: auto; border: 1px solid var(--line); border-radius: 4px; }
+      #worlds div { padding: 3px 6px; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      #worlds div:hover { background: #21262d; }
+      #worlds div.on { background: #1f6feb33; color: var(--accent); }
+      #log { flex: 1; overflow-y: auto; padding: 8px; display: flex; flex-direction: column; }
+      #view { flex: 1; position: relative; min-width: 0; }
+      canvas { display: block; width: 100%; height: 100%; background: #05070a; cursor: crosshair; }
+      #hud {
+        position: absolute; top: 8px; left: 8px; right: 8px; display: flex; gap: 16px;
+        pointer-events: none; text-shadow: 0 1px 2px #000;
+      }
+      #hud .bar { width: 160px; height: 8px; background: #222; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; }
+      #hud .bar i { display: block; height: 100%; }
+      #hud .hp i { background: var(--hp); }
+      #hud .mp i { background: var(--mp); }
+      #stat { position: absolute; bottom: 8px; left: 8px; color: var(--dim); text-shadow: 0 1px 2px #000; }
+      #keys { color: var(--dim); font-size: 11px; margin-top: 10px; }
+      #keys kbd { background: #21262d; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
+      .row { display: flex; justify-content: space-between; }
+      .dim { color: var(--dim); }
+      #skillbar { display: flex; flex-direction: column; gap: 4px; }
+      .skill {
+        display: grid; grid-template-columns: 18px 1fr; gap: 2px 6px; align-items: center;
+        background: #0d1117; border: 1px solid var(--line); border-radius: 4px; padding: 4px 6px;
+        cursor: pointer;
+      }
+      .skill:hover { border-color: var(--accent); }
+      .skill .sname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .skill .dim { grid-column: 2; font-size: 10px; }
+      .skill.cooling { opacity: 0.5; }
+      .skill kbd { background: #21262d; border: 1px solid var(--line); border-radius: 3px; text-align: center; }
+      #chat {
+        position: absolute; bottom: 8px; right: 8px; width: 240px; padding: 4px 6px;
+        background: #0d1117cc; color: var(--fg); border: 1px solid var(--line); border-radius: 4px;
+        font: inherit;
+      }
+      #tree { display: flex; flex-direction: column; gap: 2px; max-height: 260px; overflow-y: auto; }
+      #tree .tier { margin-top: 4px; text-transform: uppercase; letter-spacing: 1px; font-size: 10px; }
+      #tree .node {
+        display: flex; flex-direction: column; padding: 3px 5px;
+        background: #0d1117; border: 1px solid var(--line); border-radius: 4px; cursor: pointer;
+        font-size: 11px;
+      }
+      #tree .node.avail { border-color: #3fb950; }
+      #tree .node.learned { border-color: var(--accent); }
+      #tree .node .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      #equip, #inv { display: flex; flex-direction: column; gap: 3px; }
+      #inv { max-height: 220px; overflow-y: auto; }
+      .eq, .it {
+        display: flex; flex-direction: column; gap: 1px; padding: 3px 5px;
+        background: #0d1117; border: 1px solid var(--line); border-radius: 4px; cursor: pointer;
+        font-size: 11px;
+      }
+      .eq:hover, .it:hover { border-color: var(--accent); }
+      .it .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      #questlog { display: flex; flex-direction: column; gap: 4px; max-height: 200px; overflow-y: auto; font-size: 11px; }
+      #questlog .qlrow { display: flex; flex-direction: column; background: #0d1117; border: 1px solid var(--line); border-radius: 4px; padding: 3px 5px; }
+      #questlog .qlrow .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      #questlog .ok { color: var(--hp); }
+      #dialog {
+        position: absolute; top: 40px; right: 8px; width: 280px; max-height: 70%;
+        overflow-y: auto; padding: 8px; background: #161b22ee; border: 1px solid var(--line);
+        border-radius: 6px; display: none;
+      }
+      #dialog.open { display: block; }
+      #dialog h2 { font-size: 11px; margin: 0 0 6px; color: var(--dim); text-transform: uppercase; }
+      #dialog .q { display: flex; flex-direction: column; gap: 3px; padding: 5px; border-top: 1px solid var(--line); }
+      #dialog .qhead { display: flex; justify-content: space-between; gap: 6px; }
+      #dialog .qtext { font-size: 11px; }
+      #dialog .qsub.ok { color: var(--hp); }
+      #dialog .qbtn { align-self: flex-start; padding: 2px 8px; background: #21262d; color: var(--fg); border: 1px solid var(--line); border-radius: 4px; cursor: pointer; font: inherit; }
+      #dialog .qbtn:hover { border-color: var(--accent); }
+      #dialog .qbtn:disabled { opacity: 0.4; cursor: default; }
+      #shop {
+        position: absolute; top: 40px; right: 8px; width: 250px; max-height: 70%;
+        overflow-y: auto; padding: 8px; background: #161b22ee; border: 1px solid var(--line);
+        border-radius: 6px; display: none;
+      }
+      #shop.open { display: block; }
+      #shop h2 { font-size: 11px; margin: 0 0 6px; color: var(--dim); text-transform: uppercase; }
+      .shopgrid { display: flex; flex-direction: column; gap: 3px; }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="side">
+        <h1>ELSHEADLESS</h1>
+        <div class="dim">Elsword NA 2012-01-10 · KTDG · Lua 5.1</div>
+        <h2>World</h2>
+        <select id="worldSel"><option value="">— choose —</option></select>
+        <input id="name" placeholder="character name" value="Elsword" />
+        <button id="join">Join</button>
+        <h2>Worlds</h2>
+        <div id="worlds"></div>
+        <h2>Connection</h2>
+        <div class="row"><span>state</span><span id="conn" class="dim">offline</span></div>
+        <div class="row"><span>tick</span><span id="tick" class="dim">—</span></div>
+        <div class="row"><span>units</span><span id="unitCount" class="dim">—</span></div>
+        <div class="row"><span>lines</span><span id="lineCount" class="dim">—</span></div>
+        <h2>Skills</h2>
+        <div id="skillbar" class="dim">join a world</div>
+        <h2>Class</h2>
+        <select id="classSel"></select>
+        <h2>Skill tree</h2>
+        <div id="tree" class="dim">join a world</div>
+        <h2>Equipment</h2>
+        <div id="equip" class="dim">—</div>
+        <h2>Quests</h2>
+        <div id="questlog" class="dim">join a world</div>
+        <h2>Inventory</h2>
+        <div class="row"><span>ED</span><span id="ed" class="dim">—</span></div>
+        <div id="inv" class="dim">—</div>
+        <div id="keys">
+          <div><kbd>click</kbd> move</div>
+          <div><kbd>shift+click</kbd> run</div>
+          <div><kbd>space</kbd> jump</div>
+          <div><kbd>1</kbd>–<kbd>9</kbd> skills</div>
+          <div><kbd>wheel</kbd> zoom</div>
+          <div><kbd>right-drag</kbd> pan</div>
+          <div><kbd>C</kbd> follow camera</div>
+          <div><kbd>E</kbd> talk / trade</div>
+          <div><kbd>Enter</kbd> chat</div>
+        </div>
+      </div>
+      <div id="view">
+        <canvas id="cv"></canvas>
+        <div id="hud">
+          <div>
+            <div class="dim" id="hudName">—</div>
+            <div class="bar hp"><i id="hpBar" style="width:100%"></i></div>
+            <div class="bar mp"><i id="mpBar" style="width:100%"></i></div>
+            <div class="dim"><span id="hudHp">—</span> · <span id="hudMp">—</span></div>
+          </div>
+          <div>
+            <div id="hudState">—</div>
+            <div class="dim" id="hudPos">—</div>
+          </div>
+        </div>
+        <div id="stat"></div>
+        <div id="dialog"></div>
+        <div id="shop"></div>
+        <input id="chat" placeholder="chat (Enter)" />
+      </div>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

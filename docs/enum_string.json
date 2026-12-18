@@ -1,0 +1,7899 @@
+{
+ "files": [
+  {
+   "file": "data036/EnumString.lua",
+   "seconds": 0.01,
+   "calls": {
+    "g_pEnumManager.AddWorldEnumData_LUA": [
+     [
+      {
+       "ENUM_ID": 0,
+       "ENUM_STRING": "WI_NONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 1,
+       "ENUM_STRING": "WI_FOREST_OF_EL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 2,
+       "ENUM_STRING": "WI_TREE_OF_LIGHT_TOP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 253,
+       "ENUM_STRING": "WI_EL_FOREST_MAIN_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 3,
+       "ENUM_STRING": "WI_EL_FOREST_MAIN_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 4,
+       "ENUM_STRING": "WI_EL_FOREST_MAIN_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 5,
+       "ENUM_STRING": "WI_EL_FOREST_MAIN_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 6,
+       "ENUM_STRING": "WI_TEMP0"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 7,
+       "ENUM_STRING": "WI_TEMP1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 8,
+       "ENUM_STRING": "WI_TEMP2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 9,
+       "ENUM_STRING": "WI_TEMP3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 10,
+       "ENUM_STRING": "WI_TEMP4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 11,
+       "ENUM_STRING": "WI_TEMP5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 12,
+       "ENUM_STRING": "WI_EL_FOREST_WEST_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 13,
+       "ENUM_STRING": "WI_EL_FOREST_WEST_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 14,
+       "ENUM_STRING": "WI_EL_FOREST_WEST_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 15,
+       "ENUM_STRING": "WI_EL_FOREST_WEST_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 16,
+       "ENUM_STRING": "WI_EL_FOREST_WEST_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 17,
+       "ENUM_STRING": "WI_EL_FOREST_MAIN_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 18,
+       "ENUM_STRING": "WI_EL_FOREST_MAIN_STAGE3_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 19,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 20,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 21,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE1_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 22,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 23,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE2B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 24,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 25,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 26,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 27,
+       "ENUM_STRING": "WI_TUTORIAL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 28,
+       "ENUM_STRING": "WI_NOVICE_FOREST_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 29,
+       "ENUM_STRING": "WI_NOVICE_FOREST_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 30,
+       "ENUM_STRING": "WI_ELDER_BENDERS_CAVE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 31,
+       "ENUM_STRING": "WI_ELDER_BENDERS_CAVE_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 32,
+       "ENUM_STRING": "WI_ELDER_BENDERS_CAVE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 33,
+       "ENUM_STRING": "WI_ELDER_BENDERS_CAVE_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 34,
+       "ENUM_STRING": "WI_ELDER_BENDERS_CAVE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 35,
+       "ENUM_STRING": "WI_ELDER_NATURE_CAVE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 36,
+       "ENUM_STRING": "WI_ELDER_NATURE_CAVE_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 37,
+       "ENUM_STRING": "WI_ELDER_NATURE_CAVE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 38,
+       "ENUM_STRING": "WI_ELDER_NATURE_CAVE_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 39,
+       "ENUM_STRING": "WI_ELDER_NATURE_CAVE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 40,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 41,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 41,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 41,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 41,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 45,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_CAVE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 46,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_CAVE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 47,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_CAVE_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 48,
+       "ENUM_STRING": "WI_EL_FOREST_EXTRA_CAVE_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 49,
+       "ENUM_STRING": "WI_SQUARE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 50,
+       "ENUM_STRING": "WI_ELDER_DRUID_FOREST_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 51,
+       "ENUM_STRING": "WI_ELDER_DRUID_FOREST_STAGE1_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 52,
+       "ENUM_STRING": "WI_ELDER_DRUID_FOREST_STAGE1_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 53,
+       "ENUM_STRING": "WI_ELDER_DRUID_FOREST_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 54,
+       "ENUM_STRING": "WI_ELDER_DRUID_FOREST_STAGE2B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 55,
+       "ENUM_STRING": "WI_ELDER_DRUID_FOREST_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 56,
+       "ENUM_STRING": "WI_ELDER_DRUID_FOREST_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 57,
+       "ENUM_STRING": "WI_ELDER_DRUID_FOREST_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 58,
+       "ENUM_STRING": "WI_ELDER_EXTRA_CAVE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 59,
+       "ENUM_STRING": "WI_ELDER_EXTRA_CAVE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 60,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE1_1B_MIRROR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 61,
+       "ENUM_STRING": "WI_EL_FOREST_NORTH_STAGE2_1_MIRROR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 62,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 63,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 64,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 65,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 66,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 67,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 68,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 69,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 70,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 71,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 72,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 73,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 73,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 85,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 86,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 87,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_STAGE2B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 88,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 89,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 90,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 91,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 92,
+       "ENUM_STRING": "WI_BESMA_MINE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 93,
+       "ENUM_STRING": "WI_BESMA_MINE_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 94,
+       "ENUM_STRING": "WI_BESMA_MINE_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 95,
+       "ENUM_STRING": "WI_BESMA_MINE_STAGE2_2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 96,
+       "ENUM_STRING": "WI_BESMA_MINE_STAGE3A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 98,
+       "ENUM_STRING": "WI_TRAINING_CENTER_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 99,
+       "ENUM_STRING": "WI_TRAINING_CENTER_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 100,
+       "ENUM_STRING": "WI_TRAINING_CENTER_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 101,
+       "ENUM_STRING": "WI_TRAINING_CENTER_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 102,
+       "ENUM_STRING": "WI_BESMA_LAKE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 103,
+       "ENUM_STRING": "WI_BESMA_LAKE_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 104,
+       "ENUM_STRING": "WI_BESMA_LAKE_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 105,
+       "ENUM_STRING": "WI_BESMA_LAKE_STAGE3A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 106,
+       "ENUM_STRING": "WI_BESMA_LAKE_STAGE3_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 107,
+       "ENUM_STRING": "WI_BESMA_LAKE_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 108,
+       "ENUM_STRING": "WI_BESMA_LAKE_NIGHT_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 109,
+       "ENUM_STRING": "WI_BESMA_LAKE_NIGHT_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 110,
+       "ENUM_STRING": "WI_BESMA_LAKE_NIGHT_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 111,
+       "ENUM_STRING": "WI_BESMA_LAKE_NIGHT_STAGE3A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 112,
+       "ENUM_STRING": "WI_BESMA_LAKE_NIGHT_STAGE3_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 113,
+       "ENUM_STRING": "WI_BESMA_LAKE_NIGHT_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 114,
+       "ENUM_STRING": "WI_BESMA_DRAGON_NEST_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 115,
+       "ENUM_STRING": "WI_BESMA_DRAGON_NEST_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 116,
+       "ENUM_STRING": "WI_BESMA_DRAGON_NEST_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 117,
+       "ENUM_STRING": "WI_BESMA_DRAGON_NEST_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 118,
+       "ENUM_STRING": "WI_BESMA_DRAGON_NEST_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 119,
+       "ENUM_STRING": "WI_BESMA_DRAGON_NEST_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 120,
+       "ENUM_STRING": "WI_BESMA_AIRSHIP_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 121,
+       "ENUM_STRING": "WI_BESMA_AIRSHIP_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 122,
+       "ENUM_STRING": "WI_BESMA_AIRSHIP_STAGE2B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 123,
+       "ENUM_STRING": "WI_BESMA_AIRSHIP_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 124,
+       "ENUM_STRING": "WI_BESMA_AIRSHIP_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 125,
+       "ENUM_STRING": "WI_BESMA_AIRSHIP_STAGE3A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 126,
+       "ENUM_STRING": "WI_BESMA_AIRSHIP_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 127,
+       "ENUM_STRING": "WI_BESMA_AIRSHIP_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 128,
+       "ENUM_STRING": "WI_BESMA_MINE2_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 129,
+       "ENUM_STRING": "WI_BESMA_MINE2_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 130,
+       "ENUM_STRING": "WI_BESMA_MINE2_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 131,
+       "ENUM_STRING": "WI_BESMA_MINE2_STAGE2_2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 132,
+       "ENUM_STRING": "WI_BESMA_MINE2_STAGE3A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 133,
+       "ENUM_STRING": "WI_BESMA_MINE2_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 134,
+       "ENUM_STRING": "WI_BESMA_LAKE_CANYON_STAGE3_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 135,
+       "ENUM_STRING": "WI_BESMA_LAKE_CANYON_STAGE3A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 136,
+       "ENUM_STRING": "WI_BESMA_LAKE_CANYON_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 137,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 138,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 139,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE2B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 140,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 141,
+       "ENUM_STRING": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 142,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 143,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 144,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_STAGE2B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 145,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 146,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 147,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 148,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 149,
+       "ENUM_STRING": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 150,
+       "ENUM_STRING": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 151,
+       "ENUM_STRING": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 152,
+       "ENUM_STRING": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 153,
+       "ENUM_STRING": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 154,
+       "ENUM_STRING": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE6"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 155,
+       "ENUM_STRING": "WI_WORLDTOOL_DEFAULT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 156,
+       "ENUM_STRING": "WI_ALTERA_BELOW_TUNNEL_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 157,
+       "ENUM_STRING": "WI_ALTERA_BELOW_TUNNEL_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 158,
+       "ENUM_STRING": "WI_ALTERA_BELOW_TUNNEL_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 159,
+       "ENUM_STRING": "WI_ALTERA_BELOW_TUNNEL_STAGE2_2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 160,
+       "ENUM_STRING": "WI_ALTERA_BELOW_TUNNEL_STAGE3A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 161,
+       "ENUM_STRING": "WI_ALTERA_BELOW_TUNNEL_STAGE3A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 162,
+       "ENUM_STRING": "WI_BESMA_BESMA_LAKE_PVPMAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 163,
+       "ENUM_STRING": "WI_SQUARE_MARKET"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 164,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_LAB_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 165,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_LAB_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 166,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_LAB_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 167,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_LAB_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 168,
+       "ENUM_STRING": "WI_ELDER_WALLY_CASTLE_LAB_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 359,
+       "ENUM_STRING": "WI_ELDER_SECRET_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 360,
+       "ENUM_STRING": "WI_ELDER_SECRET_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 169,
+       "ENUM_STRING": "WI_BESMA_AIR_SHIP_PVPMAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 170,
+       "ENUM_STRING": "WI_EL_TREE_MAIN_TEST_DUNGEON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 171,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_RECYCLE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 172,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_RECYCLE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 173,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_RECYCLE_STAGE2B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 174,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_RECYCLE_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 175,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_RECYCLE_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 176,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_RECYCLE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 177,
+       "ENUM_STRING": "WI_ALTERA_PLAIN_RECYCLE_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 178,
+       "ENUM_STRING": "WI_ALTERA_NASOD_FACTORY_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 179,
+       "ENUM_STRING": "WI_ALTERA_NASOD_FACTORY_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 180,
+       "ENUM_STRING": "WI_ALTERA_NASOD_FACTORY_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 181,
+       "ENUM_STRING": "WI_ALTERA_NASOD_FACTORY_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 182,
+       "ENUM_STRING": "WI_ALTERA_NASOD_FACTORY_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 183,
+       "ENUM_STRING": "WI_ALTERA_NASOD_FACTORY_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 184,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 185,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 186,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 187,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 188,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE3_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 189,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 190,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 191,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE6"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 192,
+       "ENUM_STRING": "WI_BESMA_SECRET_STAGE7"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 193,
+       "ENUM_STRING": "WI_BESMA_SECRET_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 375,
+       "ENUM_STRING": "WI_ALTERA_HELL_EXTRA_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 375,
+       "ENUM_STRING": "WI_ALTERA_HELL_EXTRA_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 376,
+       "ENUM_STRING": "WI_ALTERA_HELL_EXTRA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 377,
+       "ENUM_STRING": "WI_ALTERA_HELL_EXTRA_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 378,
+       "ENUM_STRING": "WI_ALTERA_HELL_EXTRA_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 379,
+       "ENUM_STRING": "WI_ALTERA_HELL_EXTRA_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 466,
+       "ENUM_STRING": "WI_VELDER_SECRET_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 467,
+       "ENUM_STRING": "WI_VELDER_SECRET_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 468,
+       "ENUM_STRING": "WI_VELDER_SECRET_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 469,
+       "ENUM_STRING": "WI_VELDER_SECRET_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 470,
+       "ENUM_STRING": "WI_VELDER_SECRET_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 471,
+       "ENUM_STRING": "WI_VELDER_SECRET_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 472,
+       "ENUM_STRING": "WI_VELDER_SECRET_EXTRA_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 473,
+       "ENUM_STRING": "WI_VELDER_SECRET_EXTRA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 474,
+       "ENUM_STRING": "WI_VELDER_SECRET_EXTRA_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 475,
+       "ENUM_STRING": "WI_VELDER_SECRET_EXTRA_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 476,
+       "ENUM_STRING": "WI_VELDER_SECRET_EXTRA_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 477,
+       "ENUM_STRING": "WI_VELDER_SECRET_EXTRA_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 194,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 195,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 196,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE1_2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 197,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 198,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 199,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 200,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 201,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE6"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 202,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE7"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 203,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE8"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 204,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE8_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 205,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE9"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 206,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE10"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 207,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE11"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 208,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE12"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 209,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE13"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 210,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE14"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 211,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE15"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 212,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE16"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 213,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE17"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 214,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE18"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 215,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE19"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 216,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE20"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 217,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE21"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 218,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE22"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 219,
+       "ENUM_STRING": "WI_ARCADE_RUBEN_STAGE23"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 220,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 221,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 222,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 223,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE3_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 224,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 225,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 226,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE5_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 227,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE6"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 228,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE7"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 229,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE8"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 230,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE9"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 231,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE10"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 232,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE11"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 233,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE12"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 234,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE13"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 235,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE14"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 236,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE15"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 237,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE30"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 238,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE31"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 239,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE32"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 240,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE33"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 241,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE34"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 242,
+       "ENUM_STRING": "WI_ARCADE_ELDER_STAGE35"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 243,
+       "ENUM_STRING": "WI_SUMMER_2008_PVP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 244,
+       "ENUM_STRING": "WI_ALTERA_CORE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 245,
+       "ENUM_STRING": "WI_ALTERA_CORE_STAGE1_MIDDLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 246,
+       "ENUM_STRING": "WI_ALTERA_CORE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 247,
+       "ENUM_STRING": "WI_ALTERA_CORE_STAGE2_MIDDLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 248,
+       "ENUM_STRING": "WI_ALTERA_CORE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 249,
+       "ENUM_STRING": "WI_ALTERA_CORE_STAGE3_MIDDLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 250,
+       "ENUM_STRING": "WI_ALTERA_CORE_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 251,
+       "ENUM_STRING": "WI_ALTERA_CORE_STAGE4_MIDDLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 252,
+       "ENUM_STRING": "WI_ALTERA_CORE_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 254,
+       "ENUM_STRING": "WI_TRAINING_CENTER_FREESTAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 255,
+       "ENUM_STRING": "WI_EL_FOREST_MONKEY_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 256,
+       "ENUM_STRING": "WI_EL_FOREST_MONKEY_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 257,
+       "ENUM_STRING": "WI_EL_FOREST_MONKEY_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 258,
+       "ENUM_STRING": "WI_VILLAGE_RUBEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 259,
+       "ENUM_STRING": "WI_DUNGEON_GATE_RUBEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 260,
+       "ENUM_STRING": "WI_ELDER_HALLOWEEN_CARNIVAL_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 261,
+       "ENUM_STRING": "WI_ELDER_HALLOWEEN_CARNIVAL_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 262,
+       "ENUM_STRING": "WI_VILLAGE_BESMA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 263,
+       "ENUM_STRING": "WI_VILLAGE_ELDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 264,
+       "ENUM_STRING": "WI_DUNGEON_GATE_ELDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 265,
+       "ENUM_STRING": "WI_VILLAGE_ALTERA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 266,
+       "ENUM_STRING": "WI_DUNGEON_GATE_BESMA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 267,
+       "ENUM_STRING": "WI_DUNGEON_GATE_ALTERA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 268,
+       "ENUM_STRING": "WI_DUNGEON_GATE_PEITA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 269,
+       "ENUM_STRING": "PEITA_OFFERINGS_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 270,
+       "ENUM_STRING": "PEITA_OFFERINGS_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 271,
+       "ENUM_STRING": "PEITA_OFFERINGS_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 272,
+       "ENUM_STRING": "PEITA_OFFERINGS_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 273,
+       "ENUM_STRING": "PEITA_OFFERINGS_STAGE_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 274,
+       "ENUM_STRING": "PEITA_SPIRAL_CORRIDOR_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 275,
+       "ENUM_STRING": "PEITA_SPIRAL_CORRIDOR_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 276,
+       "ENUM_STRING": "PEITA_SPIRAL_CORRIDOR_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 277,
+       "ENUM_STRING": "PEITA_SPIRAL_CORRIDOR_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 278,
+       "ENUM_STRING": "PEITA_SPIRAL_CORRIDOR_STAGE_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 285,
+       "ENUM_STRING": "WI_ALTERA_SECRET_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 286,
+       "ENUM_STRING": "WI_ALTERA_SECRET_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 287,
+       "ENUM_STRING": "WI_ALTERA_SECRET_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 288,
+       "ENUM_STRING": "WI_ALTERA_SECRET_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 289,
+       "ENUM_STRING": "WI_ALTERA_SECRET_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 290,
+       "ENUM_STRING": "WI_ALTERA_SECRET_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 291,
+       "ENUM_STRING": "WI_ALTERA_SECRET_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 292,
+       "ENUM_STRING": "WI_PEITA_OFFERING_PVP_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 294,
+       "ENUM_STRING": "WI_PEITA_CHAPEL_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 295,
+       "ENUM_STRING": "WI_PEITA_CHAPEL_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 296,
+       "ENUM_STRING": "WI_PEITA_CHAPEL_STAGE2_2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 297,
+       "ENUM_STRING": "WI_PEITA_CHAPEL_STAGE2_3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 298,
+       "ENUM_STRING": "WI_PEITA_CHAPEL_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 299,
+       "ENUM_STRING": "WI_PEITA_CHAPEL_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 300,
+       "ENUM_STRING": "WI_PEITA_CHAPEL_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 301,
+       "ENUM_STRING": "WI_PEITA_CHAPEL_STAGE_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 302,
+       "ENUM_STRING": "WI_PEITA_UNDER_GARDEN_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 303,
+       "ENUM_STRING": "WI_PEITA_UNDER_GARDEN_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 304,
+       "ENUM_STRING": "WI_PEITA_UNDER_GARDEN_STAGE_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 314,
+       "ENUM_STRING": "WI_ARCADE_NEW_STAGE_REST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 280,
+       "ENUM_STRING": "WI_DUNGEON_LOUNGE_RUBEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 281,
+       "ENUM_STRING": "WI_DUNGEON_LOUNGE_ELDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 282,
+       "ENUM_STRING": "WI_DUNGEON_LOUNGE_BESMA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 283,
+       "ENUM_STRING": "WI_DUNGEON_LOUNGE_ALTERA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 284,
+       "ENUM_STRING": "WI_DUNGEON_LOUNGE_PEITA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 328,
+       "ENUM_STRING": "WI_DUNGEON_LOUNGE_VELDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 326,
+       "ENUM_STRING": "WI_VILLAGE_VELDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 327,
+       "ENUM_STRING": "WI_DUNGEON_GATE_VELDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 346,
+       "ENUM_STRING": "WI_ELDER_BRIDGE_HOPE_PVPMAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 417,
+       "ENUM_STRING": "WI_VILLAGE_HAMEL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 418,
+       "ENUM_STRING": "WI_DUNGEON_GATE_HAMEL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 347,
+       "ENUM_STRING": "WI_WINTER_PVPMAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 329,
+       "ENUM_STRING": "WI_NEW_ELDER_BELOW_PASSAGE_STAGE3_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 330,
+       "ENUM_STRING": "WI_NEW_ELDER_WALLY_CASTLE_ROOF_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 331,
+       "ENUM_STRING": "WI_NEW_ELDER_WALLY_CASTLE_ROOF_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 332,
+       "ENUM_STRING": "WI_NEW_ELDER_WALLY_CASTLE_ROOF_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 333,
+       "ENUM_STRING": "WI_NEW_ELDER_WALLY_CASTLE_ROOF_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 334,
+       "ENUM_STRING": "WI_NEW_ELDER_WALLY_CASTLE_CENTER_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 335,
+       "ENUM_STRING": "WI_NEW_ELDER_WALLY_CASTLE_CENTER_STAGE1_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 336,
+       "ENUM_STRING": "WI_NEW_BESMA_DRAGON_ROAD_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 337,
+       "ENUM_STRING": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 338,
+       "ENUM_STRING": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 339,
+       "ENUM_STRING": "WI_NEW_BESMA_DRAGON_ROAD_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 340,
+       "ENUM_STRING": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 341,
+       "ENUM_STRING": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2_1A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 342,
+       "ENUM_STRING": "WI_NEW_BESMA_LAKE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 343,
+       "ENUM_STRING": "WI_NEW_BESMA_LAKE_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 344,
+       "ENUM_STRING": "WI_NEW_BESMA_DRAGON_NEST_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 345,
+       "ENUM_STRING": "WI_NEW_BESMA_DRAGON_NEST_STAGE2_1B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 348,
+       "ENUM_STRING": "WI_NEW_BESMA_LAKE_NIGHT_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 349,
+       "ENUM_STRING": "WI_NEW_BESMA_LAKE_NIGHT_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 350,
+       "ENUM_STRING": "WI_NEW_BESMA_AIRSHIP_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 351,
+       "ENUM_STRING": "WI_NEW_BESMA_MINE_STAGE2_2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 352,
+       "ENUM_STRING": "WI_NEW_BESMA_MINE_STAGE2A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 353,
+       "ENUM_STRING": "WI_NEW_BESMA_AIRSHIP_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 358,
+       "ENUM_STRING": "WI_BESMA_HELL_EXTRA_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 361,
+       "ENUM_STRING": "WI_BESMA_HELL_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 362,
+       "ENUM_STRING": "WI_BESMA_HELL_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 363,
+       "ENUM_STRING": "WI_BESMA_HELL_STAGE3_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 364,
+       "ENUM_STRING": "WI_BESMA_HELL_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 365,
+       "ENUM_STRING": "WI_BESMA_HELL_EXTRA_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 366,
+       "ENUM_STRING": "WI_BESMA_HELL_EXTRA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 367,
+       "ENUM_STRING": "WI_BESMA_HELL_EXTRA_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 368,
+       "ENUM_STRING": "WI_BESMA_HELL_EXTRA_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 369,
+       "ENUM_STRING": "WI_BESMA_HELL_EXTRA_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 370,
+       "ENUM_STRING": "WI_ELDER_HELL_EXTRA_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 371,
+       "ENUM_STRING": "WI_ELDER_HELL_EXTRA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 372,
+       "ENUM_STRING": "WI_ELDER_HELL_EXTRA_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 373,
+       "ENUM_STRING": "WI_ELDER_HELL_EXTRA_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 374,
+       "ENUM_STRING": "WI_ELDER_HELL_EXTRA_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 380,
+       "ENUM_STRING": "WI_RUBEN_EL_TREE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 381,
+       "ENUM_STRING": "WI_RUBEN_EL_TREE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 382,
+       "ENUM_STRING": "WI_RUBEN_EL_TREE_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 383,
+       "ENUM_STRING": "WI_RUBEN_RUIN_OF_ELF_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 384,
+       "ENUM_STRING": "WI_RUBEN_RUIN_OF_ELF_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 385,
+       "ENUM_STRING": "WI_RUBEN_RUIN_OF_ELF_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 386,
+       "ENUM_STRING": "WI_RUBEN_SWAMP_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 387,
+       "ENUM_STRING": "WI_RUBEN_SWAMP_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 388,
+       "ENUM_STRING": "WI_RUBEN_SWAMP_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 389,
+       "ENUM_STRING": "WI_RUBEN_SWAMP_STAGE3_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 390,
+       "ENUM_STRING": "WI_RUBEN_SWAMP_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 391,
+       "ENUM_STRING": "WI_VELDER_PALACE_ENTRANCE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 392,
+       "ENUM_STRING": "WI_VELDER_PALACE_ENTRANCE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 393,
+       "ENUM_STRING": "WI_VELDER_PALACE_ENTRANCE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 394,
+       "ENUM_STRING": "WI_VELDER_PALACE_ENTRANCE_STAGE_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 395,
+       "ENUM_STRING": "WI_VELDER_BRIDGE_BURNING_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 396,
+       "ENUM_STRING": "WI_VELDER_BRIDGE_BURNING_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 397,
+       "ENUM_STRING": "WI_VELDER_BRIDGE_BURNING_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 398,
+       "ENUM_STRING": "WI_VELDER_BRIDGE_BURNING_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 399,
+       "ENUM_STRING": "WI_VELDER_BRIDGE_BURNING_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 400,
+       "ENUM_STRING": "WI_VELDER_MARKET_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 401,
+       "ENUM_STRING": "WI_VELDER_MARKET_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 402,
+       "ENUM_STRING": "WI_VELDER_MARKET_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 403,
+       "ENUM_STRING": "WI_VELDER_MARKET_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 404,
+       "ENUM_STRING": "WI_VELDER_MARKET_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 405,
+       "ENUM_STRING": "WI_VELDER_GATE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 406,
+       "ENUM_STRING": "WI_VELDER_GATE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 407,
+       "ENUM_STRING": "WI_VELDER_GATE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 408,
+       "ENUM_STRING": "WI_VELDER_GATE_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 411,
+       "ENUM_STRING": "WI_EVENT_HALLOWEEN_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 412,
+       "ENUM_STRING": "WI_EVENT_HALLOWEEN_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 413,
+       "ENUM_STRING": "WI_EVENT_HALLOWEEN_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 414,
+       "ENUM_STRING": "WI_EVENT_HALLOWEEN_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 415,
+       "ENUM_STRING": "WI_EVENT_HALLOWEEN_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 416,
+       "ENUM_STRING": "WI_EVENT_HALLOWEEN_STAGE_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 478,
+       "ENUM_STRING": "WI_EVENT_HALLOWEEN_STAGE6"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 420,
+       "ENUM_STRING": "WI_VELDER_BATTLE_SHIP_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 421,
+       "ENUM_STRING": "WI_HAMEL_BATTLE_SHIP_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 422,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 423,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 424,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 425,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 426,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 427,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 428,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 429,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 430,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 431,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_UNDERWATER_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 432,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_UNDERWATER_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 433,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_UNDERWATER_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 434,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_UNDERWATER_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 435,
+       "ENUM_STRING": "WI_HAMEL_RESIAM_UNDERWATER_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 436,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_CORE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 437,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_CORE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 438,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_CORE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 439,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_CORE_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 440,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_CORE_STAGE4_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 441,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_CORE_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 442,
+       "ENUM_STRING": "WI_HAMEL_WATERWAY_CORE_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 447,
+       "ENUM_STRING": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 448,
+       "ENUM_STRING": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 449,
+       "ENUM_STRING": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 479,
+       "ENUM_STRING": "WI_END"
+      }
+     ]
+    ],
+    "g_pEnumManager.AddNpcEnumData_LUA": [
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_RESIAM_STAGE3_1"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_CAVE_OF_MAGMANTA_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE2_1"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE3_1"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_TEMPLE_B0SS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_HALL_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_HALL_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_HALL_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_HALL_STAGE4"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_HALL_STAGE5"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "WI_HAMEL_FROZEN_WATER_HALL_BOSS_STAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 0,
+       "ENUM_STRING": "NUI_NONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 1,
+       "ENUM_STRING": "NUI_BEE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 2,
+       "ENUM_STRING": "NUI_BEEBOMB"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 3,
+       "ENUM_STRING": "NUI_BEEBOMBHOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 4,
+       "ENUM_STRING": "NUI_BEEHOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 352,
+       "ENUM_STRING": "NUI_BEE_JUMP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 5,
+       "ENUM_STRING": "NUI_BENDERS_NORMAL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 6,
+       "ENUM_STRING": "NUI_BENDERS_HARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 7,
+       "ENUM_STRING": "NUI_BENDERS_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 8,
+       "ENUM_STRING": "NUI_CHAINGATE_GREEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 9,
+       "ENUM_STRING": "NUI_CHAINGATE_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 10,
+       "ENUM_STRING": "NUI_CHAINGATE_YELLOW"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 11,
+       "ENUM_STRING": "NUI_CHAINGATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 12,
+       "ENUM_STRING": "NUI_CHAINGATE_POST_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 13,
+       "ENUM_STRING": "NUI_MONKEY_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 14,
+       "ENUM_STRING": "NUI_MONKEY_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 15,
+       "ENUM_STRING": "NUI_MONKEY_APPLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 16,
+       "ENUM_STRING": "NUI_SMALLGATE_GREEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 17,
+       "ENUM_STRING": "NUI_SMALLGATE_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 18,
+       "ENUM_STRING": "NUI_SMALLGATE_YELLOW"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 19,
+       "ENUM_STRING": "NUI_SMALLGATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 20,
+       "ENUM_STRING": "NUI_CHEST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 21,
+       "ENUM_STRING": "NUI_BOX"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 22,
+       "ENUM_STRING": "NUI_MONKEY_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 353,
+       "ENUM_STRING": "NUI_MONKEY_BOSS_EASY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 23,
+       "ENUM_STRING": "NUI_BOX_TUTORIAL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 24,
+       "ENUM_STRING": "NUI_BOX_TUTORIAL2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 25,
+       "ENUM_STRING": "NUI_MUSHROOM"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 26,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_NORMAL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 364,
+       "ENUM_STRING": "NUI_ANCIENT_PPORU"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 27,
+       "ENUM_STRING": "NUI_PPORU_GIANT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 28,
+       "ENUM_STRING": "NUI_PPORU_GIANT_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 29,
+       "ENUM_STRING": "NUI_CHEST_MONSTER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 30,
+       "ENUM_STRING": "NUI_SPIKEBOARD_HERB"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 31,
+       "ENUM_STRING": "NUI_BEE_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 32,
+       "ENUM_STRING": "NUI_BEEBOMB_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 33,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 34,
+       "ENUM_STRING": "NUI_CHAINGATE_BOSS_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 35,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 36,
+       "ENUM_STRING": "NUI_CHAINGATE_BOSS_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 37,
+       "ENUM_STRING": "NUI_EXTRAGATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 38,
+       "ENUM_STRING": "NUI_MONKEY_C"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 39,
+       "ENUM_STRING": "NUI_BENDERS_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 40,
+       "ENUM_STRING": "NUI_BENDERS_UPGRADE_NORMAL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 41,
+       "ENUM_STRING": "NUI_BENDERS_UPGRADE_HARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 42,
+       "ENUM_STRING": "NUI_BENDERS_UPGRADE_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 43,
+       "ENUM_STRING": "NUI_THIEF_THIN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 44,
+       "ENUM_STRING": "NUI_THIEF_FAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 45,
+       "ENUM_STRING": "NUI_BAT_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 46,
+       "ENUM_STRING": "NUI_BAT_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 47,
+       "ENUM_STRING": "NUI_MONKEY_C_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 48,
+       "ENUM_STRING": "NUI_MUSHROOM_HORN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 49,
+       "ENUM_STRING": "NUI_PPORU_GIANT_BLACK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 50,
+       "ENUM_STRING": "NUI_MONKEY_A_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 51,
+       "ENUM_STRING": "NUI_MONKEY_B_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 52,
+       "ENUM_STRING": "NUI_MONKEY_C_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 53,
+       "ENUM_STRING": "NUI_MONKEY_APPLE_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 54,
+       "ENUM_STRING": "NUI_CHAINGATE_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 55,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_HARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 56,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 57,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_BENDERS_CAVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 58,
+       "ENUM_STRING": "NUI_SMALLGATE_BENDERS_CAVE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 59,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_DRUID_FOREST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 60,
+       "ENUM_STRING": "NUI_SMALLGATE_DRUID_FOREST_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 61,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_NATURE_CAVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 62,
+       "ENUM_STRING": "NUI_SMALLGATE_NATURE_CAVE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 63,
+       "ENUM_STRING": "NUI_SMALLGATE_WALLY_CASTLE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 64,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_POST_BENDERS_CAVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 65,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_BENDERS_CAVE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 66,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_POST_DRUID_FOREST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 67,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_DRUID_FOREST_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 68,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_POST_NATURE_CAVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 69,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_NATURE_CAVE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 70,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_WALLY_CASTLE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 71,
+       "ENUM_STRING": "NUI_BEEPOISON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 72,
+       "ENUM_STRING": "NUI_BEEPOISON_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 73,
+       "ENUM_STRING": "NUI_BEEPOISONHOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 74,
+       "ENUM_STRING": "NUI_BAT_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 75,
+       "ENUM_STRING": "NUI_SOLDIER_THIN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 76,
+       "ENUM_STRING": "NUI_SOLDIER_FAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 77,
+       "ENUM_STRING": "NUI_SOLDIER_CROSSBOW"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 78,
+       "ENUM_STRING": "NUI_ENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 79,
+       "ENUM_STRING": "NUI_WALLY_8TH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 80,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 81,
+       "ENUM_STRING": "NUI_MONKEY_BOMB"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 82,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 83,
+       "ENUM_STRING": "NUI_MUSHROOM_POISON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 84,
+       "ENUM_STRING": "NUI_BENDERS_NASOD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 85,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 86,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_C"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 87,
+       "ENUM_STRING": "NUI_MOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 88,
+       "ENUM_STRING": "NUI_PPORU_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 89,
+       "ENUM_STRING": "NUI_BARRICADE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 90,
+       "ENUM_STRING": "NUI_LATTICE_GATE_BELOW_PASSAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 91,
+       "ENUM_STRING": "NUI_LIZARDMAN_SPEAR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 92,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 93,
+       "ENUM_STRING": "NUI_SCORPION"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 94,
+       "ENUM_STRING": "NUI_ARMADILLO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 95,
+       "ENUM_STRING": "NUI_MOUSEHOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 96,
+       "ENUM_STRING": "NUI_MOUSE_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 97,
+       "ENUM_STRING": "NUI_THIEF_FAT_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 98,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 99,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_RAGGED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 100,
+       "ENUM_STRING": "NUI_BUNKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 101,
+       "ENUM_STRING": "NUI_DOWN_STONE_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 102,
+       "ENUM_STRING": "NUI_STEAM_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 103,
+       "ENUM_STRING": "NUI_WOOD_POST_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 104,
+       "ENUM_STRING": "NUI_NASOD_HEALER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 105,
+       "ENUM_STRING": "NUI_BAT_A_NODROP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 106,
+       "ENUM_STRING": "NUI_ENT_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 107,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 108,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMAN_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 109,
+       "ENUM_STRING": "NUI_WALLY_8TH_MK2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 110,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 111,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 112,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_C"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 113,
+       "ENUM_STRING": "NUI_SCORPION_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 114,
+       "ENUM_STRING": "NUI_ARMADILLO_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 115,
+       "ENUM_STRING": "NUI_LIZARDMAN_SPEAR_DARK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 116,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 117,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_THIEF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 118,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_THIEF_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 119,
+       "ENUM_STRING": "NUI_NASOD_MINER_THIN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 120,
+       "ENUM_STRING": "NUI_SCORPION_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 121,
+       "ENUM_STRING": "NUI_SMALLGATE_BESMA_MINE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 122,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_BESMA_MINE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 123,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_BESMA_MINE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 124,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_POST_BESMA_MINE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 125,
+       "ENUM_STRING": "NUI_BEE_NASOD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 126,
+       "ENUM_STRING": "NUI_LIZARDMAN_OLDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 127,
+       "ENUM_STRING": "NUI_NASOD_RAIL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 128,
+       "ENUM_STRING": "NUI_NASOD_RAIL_CART"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 129,
+       "ENUM_STRING": "NUI_NASOD_RAIL_HOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 130,
+       "ENUM_STRING": "NUI_SUMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 131,
+       "ENUM_STRING": "NUI_MUSHROOM_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 132,
+       "ENUM_STRING": "NUI_BEE_QUEEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 133,
+       "ENUM_STRING": "NUI_MONKEY_BOMB_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 134,
+       "ENUM_STRING": "NUI_PPORU_GIANT_WHITE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 135,
+       "ENUM_STRING": "NUI_BOX_DROPPER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 136,
+       "ENUM_STRING": "NUI_ELSWORD_SWORDMAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 137,
+       "ENUM_STRING": "NUI_ARME_VIOLET_MAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 138,
+       "ENUM_STRING": "NUI_LIRE_ELVEN_RANGER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 139,
+       "ENUM_STRING": "NUI_INVISIBLE_DUMMY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 140,
+       "ENUM_STRING": "NUI_MUSHROOM_WOODEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 141,
+       "ENUM_STRING": "NUI_WISP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 142,
+       "ENUM_STRING": "NUI_MUSHROOM_KING_BLACK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 143,
+       "ENUM_STRING": "NUI_WALLY_9TH_ARMOR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 144,
+       "ENUM_STRING": "NUI_BESMA_TOTEM_BASE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 145,
+       "ENUM_STRING": "NUI_SMALLGATE_BESMA_DRAGON_NEST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 146,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_BESMA_DRAGON_NEST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 147,
+       "ENUM_STRING": "NUI_SMALLGATE_BESMA_DRAGON_ROAD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 148,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_BESMA_DRAGON_ROAD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 149,
+       "ENUM_STRING": "NUI_NASOD_SPRAY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 150,
+       "ENUM_STRING": "NUI_BEE_ASSAULT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 151,
+       "ENUM_STRING": "NUI_NASOD_DRILLER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 152,
+       "ENUM_STRING": "NUI_SMALLGATE_BESMA_LAKE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 153,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_BESMA_LAKE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 154,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_BESMA_LAKE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 155,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_POST_BESMA_LAKE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 156,
+       "ENUM_STRING": "NUI_SMALLGATE_BESMA_AIR_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 157,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 158,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_BESMA_AIR_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 159,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_POST_BESMA_AIR_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 160,
+       "ENUM_STRING": "NUI_SMALLGATE_BESMA_MINE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 161,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_BESMA_MINE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 162,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_BESMA_MINE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 163,
+       "ENUM_STRING": "NUI_SMALLGATE_BOSS_POST_BESMA_MINE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 164,
+       "ENUM_STRING": "NUI_CACTUS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 165,
+       "ENUM_STRING": "NUI_ARMADILLO_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 166,
+       "ENUM_STRING": "NUI_BAT_B_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 167,
+       "ENUM_STRING": "NUI_CACTUS_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 168,
+       "ENUM_STRING": "NUI_LIZARDMAN_SPEAR_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 169,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMAN_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 170,
+       "ENUM_STRING": "NUI_LIZARDMAN_OLDER_BLACK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 171,
+       "ENUM_STRING": "NUI_WALLY_9TH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 172,
+       "ENUM_STRING": "NUI_STEAM_GEYSER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 173,
+       "ENUM_STRING": "NUI_NASOD_MINER_THIN_AIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 174,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_A_AIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 175,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_B_AIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 176,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_C_AIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 177,
+       "ENUM_STRING": "NUI_NASOD_DRILLER_AIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 178,
+       "ENUM_STRING": "NUI_NASOD_MINER_THIN_BIG"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 179,
+       "ENUM_STRING": "NUI_BAT_KING_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 180,
+       "ENUM_STRING": "NUI_DOWN_STONE_TRAP_BESMA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 181,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 182,
+       "ENUM_STRING": "NUI_WALLY_8TH_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 183,
+       "ENUM_STRING": "NUI_WALLY_8TH_MK2_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 184,
+       "ENUM_STRING": "NUI_NASOD_DRILLER_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 185,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 186,
+       "ENUM_STRING": "NUI_LIZARDMAN_OLDER_BLACK_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 187,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMAN_KING_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 188,
+       "ENUM_STRING": "NUI_WALLY_9TH_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 189,
+       "ENUM_STRING": "NUI_WALLY_9TH_ARMOR_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 190,
+       "ENUM_STRING": "NUI_LIZARDMAN_OLDER_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 191,
+       "ENUM_STRING": "NUI_SCORPION_KING_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 192,
+       "ENUM_STRING": "NUI_MONKEY_ROLLING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 365,
+       "ENUM_STRING": "NUI_MONKEY_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 193,
+       "ENUM_STRING": "NUI_NASOD_GUARDIAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 194,
+       "ENUM_STRING": "NUI_NASOD_SHERIFF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 195,
+       "ENUM_STRING": "NUI_NASOD_GUARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 196,
+       "ENUM_STRING": "NUI_NASOD_MINER_THIN_DEFECT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 197,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_C_DEFECT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 198,
+       "ENUM_STRING": "NUI_NASOD_DRILLER_CANNON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 199,
+       "ENUM_STRING": "NUI_NASOD_DRILLER_CANNON_DEFECT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 200,
+       "ENUM_STRING": "NUI_NASOD_WATCH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 201,
+       "ENUM_STRING": "NUI_THIEF_THIN_ZERO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 202,
+       "ENUM_STRING": "NUI_AIRSHIP_SOLDIER_REPAIRMAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 203,
+       "ENUM_STRING": "NUI_AIRSHIP_SOLDIER_SWORDMAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 204,
+       "ENUM_STRING": "NUI_AIRSHIP_SOLDIER_GUNNER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 205,
+       "ENUM_STRING": "NUI_AIRSHIP_SOLDIER_HIGH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 206,
+       "ENUM_STRING": "NUI_BENDERS_THIEF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 207,
+       "ENUM_STRING": "NUI_GHOST_CLOWN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 208,
+       "ENUM_STRING": "NUI_GHOST_CLOWN_THUNDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 209,
+       "ENUM_STRING": "NUI_WALLY_8TH_FIST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 210,
+       "ENUM_STRING": "NUI_WALLY_8TH_MISSILE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 211,
+       "ENUM_STRING": "NUI_WALLY_8TH_LASER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 212,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS_THIEF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 213,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS_ROYAL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 214,
+       "ENUM_STRING": "NUI_SOLDIER_CROSSBOW_POISON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 215,
+       "ENUM_STRING": "NUI_SOLDIER_CROSSBOW_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 216,
+       "ENUM_STRING": "NUI_GHOST_SOLDIER_THUNDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 217,
+       "ENUM_STRING": "NUI_PPORU_SMALL_BLACK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 218,
+       "ENUM_STRING": "NUI_WALLY_7TH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 219,
+       "ENUM_STRING": "NUI_ARMADILLO_EARTH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 220,
+       "ENUM_STRING": "NUI_BAT_SONIC"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 221,
+       "ENUM_STRING": "NUI_PARASITE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 222,
+       "ENUM_STRING": "NUI_CANNON_FORT_PARASITE_BODY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 223,
+       "ENUM_STRING": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 224,
+       "ENUM_STRING": "NUI_CANNON_FORT_PARASITE_TOP_EYE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 225,
+       "ENUM_STRING": "NUI_CANNON_FORT_PARASITE_TOP_CANNON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 226,
+       "ENUM_STRING": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 227,
+       "ENUM_STRING": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 228,
+       "ENUM_STRING": "NUI_CANNON_HEAVY_MACHINE_GUN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 229,
+       "ENUM_STRING": "NUI_PARASITE_HOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 230,
+       "ENUM_STRING": "NUI_CANNON_MINI"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 231,
+       "ENUM_STRING": "NUI_CANNON_BIG"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 232,
+       "ENUM_STRING": "NUI_NASOD_ELEMENT_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 233,
+       "ENUM_STRING": "NUI_NASOD_ELEMENT_ICE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 234,
+       "ENUM_STRING": "NUI_BARRIERMACHINE_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 235,
+       "ENUM_STRING": "NUI_BARRIERMACHINE_ICE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 236,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 237,
+       "ENUM_STRING": "NUI_NASOD_MINER_THIN_DEFECT_DIE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 238,
+       "ENUM_STRING": "NUI_RAVEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 239,
+       "ENUM_STRING": "NUI_CANNON_MINI_UP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 240,
+       "ENUM_STRING": "NUI_CANNON_BIG_DOWN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 241,
+       "ENUM_STRING": "NUI_ALTERA_MINE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 242,
+       "ENUM_STRING": "NUI_ALTERA_MINE_NONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 256,
+       "ENUM_STRING": "NUI_USER_MINE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 243,
+       "ENUM_STRING": "NUI_MUSHROOM_WOODEN_NO_ATTACK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 244,
+       "ENUM_STRING": "NUI_STEAM_TRAP_UP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 245,
+       "ENUM_STRING": "NUI_STEAM_TRAP_SIDE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 246,
+       "ENUM_STRING": "NUI_STEAM_TRAP_DOWN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 247,
+       "ENUM_STRING": "NUI_CANNON_FORT_PARASITE_BODY_SHELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 248,
+       "ENUM_STRING": "NUI_STEAM_CONTROLER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 249,
+       "ENUM_STRING": "NUI_NASOD_ELEMENT_FIRE_SOLO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 250,
+       "ENUM_STRING": "NUI_NASOD_ELEMENT_ICE_SOLO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 251,
+       "ENUM_STRING": "NUI_NASOD_GUARDIAN_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 252,
+       "ENUM_STRING": "NUI_SHOCK_STICK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 253,
+       "ENUM_STRING": "NUI_NASOD_MOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 254,
+       "ENUM_STRING": "NUI_NASOD_MOUSE_HOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 255,
+       "ENUM_STRING": "NUI_NASOD_MAKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 258,
+       "ENUM_STRING": "NUI_SHOCK_STICK_NONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 257,
+       "ENUM_STRING": "NUI_FACTORY_PRESS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 259,
+       "ENUM_STRING": "NUI_WALLY_9TH_TYPE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 260,
+       "ENUM_STRING": "NUI_NASOD_HEALER_BLADER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 261,
+       "ENUM_STRING": "NUI_RAVEN_CLONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 262,
+       "ENUM_STRING": "NUI_RAVEN_CLONE_PROTO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 263,
+       "ENUM_STRING": "NUI_FACTORY_PRESS1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 264,
+       "ENUM_STRING": "NUI_FACTORY_PRESS2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 265,
+       "ENUM_STRING": "NUI_FACTORY_PRESS3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 266,
+       "ENUM_STRING": "NUI_MONKEY_APPLE_TEST1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 267,
+       "ENUM_STRING": "NUI_MONKEY_APPLE_TEST2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 268,
+       "ENUM_STRING": "NUI_MONKEY_APPLE_TEST3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 269,
+       "ENUM_STRING": "NUI_MONKEY_APPLE_TEST4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 270,
+       "ENUM_STRING": "NUI_MONKEY_APPLE_TEST5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 271,
+       "ENUM_STRING": "NUI_BAT_C"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 272,
+       "ENUM_STRING": "NUI_CACTUS_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 273,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMAN_DARK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 274,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMANKING_DARK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 525,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMANKING_DARK_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 275,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMANKING_DARK_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 276,
+       "ENUM_STRING": "NUI_BESMA_ROCK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 277,
+       "ENUM_STRING": "NUI_BESMA_ROCK_CONTROLER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 278,
+       "ENUM_STRING": "NUI_BESMA_ROCK_END"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 279,
+       "ENUM_STRING": "NUI_BESMA_ROCK_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 283,
+       "ENUM_STRING": "NUI_LIZARDMAN_SPEAR_DARK_2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 280,
+       "ENUM_STRING": "NUI_GHOST_CLOWN_THUNDER_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 281,
+       "ENUM_STRING": "NUI_SPIKEBOARD_HERB_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 282,
+       "ENUM_STRING": "NUI_MONKEY_ROLLING_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 284,
+       "ENUM_STRING": "NUI_MONKEY_ROLLING_ARCADE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 317,
+       "ENUM_STRING": "NUI_MONKEY_ROLLING_ARCADE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 285,
+       "ENUM_STRING": "NUI_PPORU_GIANT_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 286,
+       "ENUM_STRING": "NUI_BESMA_ROCK_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 287,
+       "ENUM_STRING": "NUI_BESMA_ROCK_CONTROLER_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 288,
+       "ENUM_STRING": "NUI_BESMA_ROCK_END_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 289,
+       "ENUM_STRING": "NUI_NASOD_KING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 290,
+       "ENUM_STRING": "NUI_MUSHROOM_KING_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 291,
+       "ENUM_STRING": "NUI_MUSHROOM_KING_BLACK_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 292,
+       "ENUM_STRING": "NUI_MUSHROOM_POISON_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 293,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 294,
+       "ENUM_STRING": "NUI_WISP_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 295,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_THIEF_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 344,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_THIEF_ARCADE_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 296,
+       "ENUM_STRING": "NUI_WALLY_8TH_MISSILE_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 297,
+       "ENUM_STRING": "NUI_WALLY_8TH_LASER_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 298,
+       "ENUM_STRING": "NUI_MONKEY_BOMB_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 299,
+       "ENUM_STRING": "NUI_MONKEY_BOMB_ARCADE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 300,
+       "ENUM_STRING": "NUI_ENT_SMALL_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 305,
+       "ENUM_STRING": "NUI_ENT_SMALL_ARCADE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 301,
+       "ENUM_STRING": "NUI_GHOST_SOLDIER_THUNDER_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 302,
+       "ENUM_STRING": "NUI_WOOD_POST_TRAP_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 303,
+       "ENUM_STRING": "NUI_SOLDIER_FAT_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 304,
+       "ENUM_STRING": "NUI_SOLDIER_CROSSBOW_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 306,
+       "ENUM_STRING": "NUI_BEE_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 307,
+       "ENUM_STRING": "NUI_BESMA_ROCK_SMALL_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 308,
+       "ENUM_STRING": "NUI_BESMA_ROCK_SMALL_CONTROLER_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 309,
+       "ENUM_STRING": "NUI_ROCK_DROPPER_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 310,
+       "ENUM_STRING": "NUI_STEAM_UP_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 311,
+       "ENUM_STRING": "NUI_STEAM_DOWN_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 312,
+       "ENUM_STRING": "NUI_STEAM_LEFT_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 313,
+       "ENUM_STRING": "NUI_STEAM_RIGHT_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 314,
+       "ENUM_STRING": "NUI_STEAM_LEFT2_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 315,
+       "ENUM_STRING": "NUI_STEAM_RIGHT2_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 316,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS_THIEF_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 318,
+       "ENUM_STRING": "NUI_MONKEY_BOMB_KING_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 319,
+       "ENUM_STRING": "NUI_CHEST_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 324,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_C_ARCADE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 325,
+       "ENUM_STRING": "NUI_ALARM_SYSTEM_B_MOVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 326,
+       "ENUM_STRING": "NUI_EL_EXTRACTOR_NORMAL_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 327,
+       "ENUM_STRING": "NUI_EL_EXTRACTOR_NORMAL_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 328,
+       "ENUM_STRING": "NUI_ALARM_SYSTEM_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 329,
+       "ENUM_STRING": "NUI_ALARM_SYSTEM_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 330,
+       "ENUM_STRING": "NUI_ALARM_SYSTEM_C"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 331,
+       "ENUM_STRING": "NUI_ALARM_SYSTEM_C_MOVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 332,
+       "ENUM_STRING": "NUI_EL_EXTRACTOR_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 333,
+       "ENUM_STRING": "NUI_EL_EXTRACTOR_ICE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 334,
+       "ENUM_STRING": "NUI_EL_EXTRACTOR_EARTH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 335,
+       "ENUM_STRING": "NUI_EL_EXTRACTOR_NOVA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 336,
+       "ENUM_STRING": "NUI_NASOD_ELITE_SHERIFF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 337,
+       "ENUM_STRING": "NUI_NASOD_SPRAY_ICE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 338,
+       "ENUM_STRING": "NUI_EL_POWER_PLANT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 339,
+       "ENUM_STRING": "NUI_NASOD_ELITE_GUARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 340,
+       "ENUM_STRING": "NUI_RAVEN_CLONE_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 341,
+       "ENUM_STRING": "NUI_NASOD_ELEMENT_FIRE_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 342,
+       "ENUM_STRING": "NUI_NASOD_ELEMENT_ICE_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 343,
+       "ENUM_STRING": "NUI_PD_MONSTER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 345,
+       "ENUM_STRING": "NUI_DDONGUGI_ELSWORD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 349,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_KOREAN_CLOTHES"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 350,
+       "ENUM_STRING": "NUI_MUSHROOM_EASY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 351,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_TREASURE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 354,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_MANUFACTURE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 355,
+       "ENUM_STRING": "NUI_TREE_KNIGHT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 356,
+       "ENUM_STRING": "NUI_GLITER_SHIELD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 357,
+       "ENUM_STRING": "NUI_GLITER_LANCE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 358,
+       "ENUM_STRING": "NUI_GLITER_ARCHER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 359,
+       "ENUM_STRING": "NUI_GLITER_HAMMER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 360,
+       "ENUM_STRING": "NUI_GLITER_NECROMANCER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 361,
+       "ENUM_STRING": "NUI_PPORU_GIANT_EVENT_COPPER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 362,
+       "ENUM_STRING": "NUI_PPORU_GIANT_EVENT_SILVER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 363,
+       "ENUM_STRING": "NUI_PPORU_GIANT_EVENT_GOLD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 366,
+       "ENUM_STRING": "NUI_MUSHROOM_ELEMENTAL_DARK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 367,
+       "ENUM_STRING": "NUI_MUSHROOM_ELEMENTAL_LIGHT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 368,
+       "ENUM_STRING": "NUI_MUSHROOM_ELEMENTAL_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 369,
+       "ENUM_STRING": "NUI_MUSHROOM_ELEMENTAL_ICE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 370,
+       "ENUM_STRING": "NUI_MUSHROOM_ELEMENTAL_NATURE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 371,
+       "ENUM_STRING": "NUI_MUSHROOM_ELEMENTAL_WIND"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 372,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_EVENT1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 373,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_EVENT2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 374,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_EVENT3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 375,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_EVENT_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 376,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_EVENT11"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 377,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_EVENT22"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 378,
+       "ENUM_STRING": "NUI_GHOST_MAGICIAN_EVENT33"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 379,
+       "ENUM_STRING": "NUI_GOLEM_STONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 380,
+       "ENUM_STRING": "NUI_GOLEM_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 381,
+       "ENUM_STRING": "NUI_DULLAHAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 382,
+       "ENUM_STRING": "NUI_FLY_LANTERN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 383,
+       "ENUM_STRING": "NUI_TRAP_COLUMN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 384,
+       "ENUM_STRING": "NUI_NASOD_WATCH_EVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 385,
+       "ENUM_STRING": "NUI_WALLY_9TH_EVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 386,
+       "ENUM_STRING": "NUI_NASOD_ELEMENT_FIRE_EVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 387,
+       "ENUM_STRING": "NUI_PEITA_OFFERINGS_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 388,
+       "ENUM_STRING": "NUI_PEITA_OFFERINGS_GATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 389,
+       "ENUM_STRING": "NUI_PEITA_SPIRAL_CORRIDOR_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 390,
+       "ENUM_STRING": "NUI_PEITA_SPIRAL_CORRIDOR_GATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 391,
+       "ENUM_STRING": "NUI_PEITA_OFFERINGS_BOSS_GATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 392,
+       "ENUM_STRING": "NUI_PEITA_SPIRAL_CORRIDOR_BOSS_GATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 393,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_SANTA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 394,
+       "ENUM_STRING": "NUI_TRAP_COLUMN_NONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 395,
+       "ENUM_STRING": "NUI_ELSWORD_PARASITE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 396,
+       "ENUM_STRING": "NUI_NASOD_ELITE_SHERIFF_P"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 397,
+       "ENUM_STRING": "NUI_NASOD_SPRAY_ICE_P"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 398,
+       "ENUM_STRING": "NUI_WALLY_9TH_TYPE2_P"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 399,
+       "ENUM_STRING": "NUI_NASOD_GUARDIAN_SMALL_P"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 400,
+       "ENUM_STRING": "NUI_NASOD_WATCH_P"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 401,
+       "ENUM_STRING": "NUI_PARASITE_EVOLUTION"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 402,
+       "ENUM_STRING": "NUI_PARASITE_HOUSE_EVOLUTION"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 403,
+       "ENUM_STRING": "NUI_NASOD_GUARDIAN_SMALL_P_DIE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 404,
+       "ENUM_STRING": "NUI_NASOD_WATCH_P_DIE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 405,
+       "ENUM_STRING": "NUI_RAVEN_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 406,
+       "ENUM_STRING": "NUI_BENDERS_UPGRADE_NORMAL_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 407,
+       "ENUM_STRING": "NUI_WALLY_8TH_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 408,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_NORMAL_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 409,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_VALENTINE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 410,
+       "ENUM_STRING": "NUI_GUARDIAN_SP1_EVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 411,
+       "ENUM_STRING": "NUI_GUARDIAN_SP2_EVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 412,
+       "ENUM_STRING": "NUI_GUARDIAN_EVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 413,
+       "ENUM_STRING": "NUI_PPORU_THIEF_BLACKDAY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 414,
+       "ENUM_STRING": "NUI_BENDERS_BLACKDAY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 415,
+       "ENUM_STRING": "NUI_GOLEM_STONE_RAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 416,
+       "ENUM_STRING": "NUI_GLITER_SHIELD_ELITE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 417,
+       "ENUM_STRING": "NUI_GLITER_LANCE_ELITE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 418,
+       "ENUM_STRING": "NUI_GLITER_ARCHER_ELITE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 419,
+       "ENUM_STRING": "NUI_GLITER_HAMMER_ELITE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 420,
+       "ENUM_STRING": "NUI_GLITER_NECROMANCER_ELITE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 421,
+       "ENUM_STRING": "NUI_GLITER_NECROMANCER_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 422,
+       "ENUM_STRING": "NUI_GLITER_HAMMER_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 423,
+       "ENUM_STRING": "NUI_GLITER_ARCHER_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 424,
+       "ENUM_STRING": "NUI_FLY_LANTERN_THUNDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 425,
+       "ENUM_STRING": "NUI_MANA_EATER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 426,
+       "ENUM_STRING": "NUI_AMETHYST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 438,
+       "ENUM_STRING": "NUI_AMETHYST_ATTACKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 427,
+       "ENUM_STRING": "NUI_PLANT_DROSERA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 428,
+       "ENUM_STRING": "NUI_PLANT_OVERLOAD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 429,
+       "ENUM_STRING": "NUI_PLANT_WHIP_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 430,
+       "ENUM_STRING": "NUI_PLANT_WHIP_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 431,
+       "ENUM_STRING": "NUI_GARGOYLE_STONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 432,
+       "ENUM_STRING": "NUI_CUTTYSARK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 433,
+       "ENUM_STRING": "NUI_TRAP_CHAIN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 434,
+       "ENUM_STRING": "NUI_ANCIENT_PPORU_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 435,
+       "ENUM_STRING": "NUI_GOLEM_BOSS_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 436,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_CAPTION1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 437,
+       "ENUM_STRING": "NUI_SMALLGATE_POST_CAPTION2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 439,
+       "ENUM_STRING": "NUI_JUBIGEE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 440,
+       "ENUM_STRING": "NUI_PEITA_CHAPEL_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 441,
+       "ENUM_STRING": "NUI_PEITA_CHAPEL_BOSS_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 442,
+       "ENUM_STRING": "NUI_PEITA_UNDER_GARDEN_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 443,
+       "ENUM_STRING": "NUI_PEITA_UNDER_GARDEN_GATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 444,
+       "ENUM_STRING": "NUI_PEITA_UNDER_GARDEN_GATE_STEM"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 445,
+       "ENUM_STRING": "NUI_PEITA_UNDER_GARDEN_GATE_BOSS_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 446,
+       "ENUM_STRING": "NUI_PEITA_UNDER_GARDEN_GATE_BOSS_STEM"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 447,
+       "ENUM_STRING": "NUI_BOX_HENIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 448,
+       "ENUM_STRING": "NUI_GATE_HENIR_YES"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 449,
+       "ENUM_STRING": "NUI_GATE_HENIR_NO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 450,
+       "ENUM_STRING": "NUI_SUMMON_BOSS_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 451,
+       "ENUM_STRING": "NUI_GATE_FLYING_STONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 452,
+       "ENUM_STRING": "NUI_GATE_FLYING_STONE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 453,
+       "ENUM_STRING": "NUI_TRAP_CROSSBOW"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 454,
+       "ENUM_STRING": "NUI_TRAP_CHAIN_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 456,
+       "ENUM_STRING": "NUI_PLANT_OVERLOAD_HENIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 457,
+       "ENUM_STRING": "NUI_ENTANGLE_TRAP_RENA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 458,
+       "ENUM_STRING": "NUI_GLITER_SHIELD_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 459,
+       "ENUM_STRING": "NUI_GLITER_LANCE_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 460,
+       "ENUM_STRING": "NUI_GLITER_ARCHER_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 461,
+       "ENUM_STRING": "NUI_GLITER_HAMMER_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 462,
+       "ENUM_STRING": "NUI_GLITER_FRAIL_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 463,
+       "ENUM_STRING": "NUI_GLITER_THIEF_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 464,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 465,
+       "ENUM_STRING": "NUI_GLITER_COMMANDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 466,
+       "ENUM_STRING": "NUI_GLITER_LANCE_GREAT_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 467,
+       "ENUM_STRING": "NUI_GLITER_THIEF_GREAT_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 468,
+       "ENUM_STRING": "NUI_GLITER_FRAIL_GREAT_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 469,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 470,
+       "ENUM_STRING": "NUI_DARKELF_SENTINEL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 471,
+       "ENUM_STRING": "NUI_ELEMENTAL_KENAZ"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 472,
+       "ENUM_STRING": "NUI_COACKATRIGLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 473,
+       "ENUM_STRING": "NUI_WYVERN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 474,
+       "ENUM_STRING": "NUI_BLOOD_EATER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 475,
+       "ENUM_STRING": "NUI_CANNON_DEMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 476,
+       "ENUM_STRING": "NUI_BARRICADE_DEMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 477,
+       "ENUM_STRING": "NUI_UNOHOUND"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 478,
+       "ENUM_STRING": "NUI_DARKELF_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 479,
+       "ENUM_STRING": "NUI_GLITER_VANGARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 478,
+       "ENUM_STRING": "NUI_DARKELF_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 480,
+       "ENUM_STRING": "NUI_DOSHOUND"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 481,
+       "ENUM_STRING": "NUI_DARK_NEPHILIM"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 482,
+       "ENUM_STRING": "NUI_VELDER_DWELLING_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 483,
+       "ENUM_STRING": "NUI_VELDER_DWELLING_GATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 484,
+       "ENUM_STRING": "NUI_VELDER_BRIDGE_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 485,
+       "ENUM_STRING": "NUI_EL_POWER_PLANT_HENIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 486,
+       "ENUM_STRING": "NUI_NASOD_KING_HENIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 487,
+       "ENUM_STRING": "NUI_SUMMON_BOSS_A_HENIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 488,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK_NEW"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 489,
+       "ENUM_STRING": "NUI_KOMODO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 490,
+       "ENUM_STRING": "NUI_FIRE_KOMODO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 491,
+       "ENUM_STRING": "NUI_LIZARDMAN_SAURUS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 492,
+       "ENUM_STRING": "NUI_SAURUS_HIGH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 493,
+       "ENUM_STRING": "NUI_SAURUS_HIGH_DARK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 494,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_GENIUS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 495,
+       "ENUM_STRING": "NUI_UFO_AISHA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 496,
+       "ENUM_STRING": "NUI_STATUE_OF_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 497,
+       "ENUM_STRING": "NUI_STATUE_OF_BLUE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 498,
+       "ENUM_STRING": "NUI_FUEL_TANK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 499,
+       "ENUM_STRING": "NUI_MARIO_BLOCK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 500,
+       "ENUM_STRING": "NUI_PIG_BAT_AISHA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 501,
+       "ENUM_STRING": "NUI_STONE_WALL_AISHA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 502,
+       "ENUM_STRING": "NUI_LUTO"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "NUI_EVENT_BOX"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 504,
+       "ENUM_STRING": "NUI_NASOD_MINER_THIN_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 505,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_A_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 506,
+       "ENUM_STRING": "NUI_NASOD_MINER_FAT_C_AIR_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 507,
+       "ENUM_STRING": "NUI_NASOD_RAIL_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 508,
+       "ENUM_STRING": "NUI_NASOD_RAIL_CART_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 509,
+       "ENUM_STRING": "NUI_NASOD_SPRAY_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 510,
+       "ENUM_STRING": "NUI_WALLY_9TH_TYPE2_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 511,
+       "ENUM_STRING": "NUI_NASOD_WATCH_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 512,
+       "ENUM_STRING": "NUI_TREE_KNIGHT_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 513,
+       "ENUM_STRING": "NUI_ENT_SMALL_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 514,
+       "ENUM_STRING": "NUI_ENT_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 515,
+       "ENUM_STRING": "NUI_NASOD_DRILLER_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 516,
+       "ENUM_STRING": "NUI_WALLY_9TH_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 517,
+       "ENUM_STRING": "NUI_WALLY_8TH_MK2_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 518,
+       "ENUM_STRING": "NUI_NASOD_ELEMENT_FIRE_B_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 520,
+       "ENUM_STRING": "NUI_GUARDIAN_SP2_EVE_MEMO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 519,
+       "ENUM_STRING": "NUI_NASOD_WATCH_EVE_MEMO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 521,
+       "ENUM_STRING": "NUI_NASOD_INSPECTOR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 522,
+       "ENUM_STRING": "NUI_ANCIENT_BONE_DRAGON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 523,
+       "ENUM_STRING": "NUI_NASOD_INSPECTOR_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 524,
+       "ENUM_STRING": "NUI_ANCIENT_BONE_DRAGON_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 526,
+       "ENUM_STRING": "NUI_WALLY_8TH_FIST_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 527,
+       "ENUM_STRING": "NUI_WALLY_8TH_MISSILE_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 528,
+       "ENUM_STRING": "NUI_WALLY_8TH_LASER_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 529,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS_THIEF_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 530,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS_ROYAL_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 531,
+       "ENUM_STRING": "NUI_SOLDIER_CROSSBOW_POISON_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 532,
+       "ENUM_STRING": "NUI_SOLDIER_CROSSBOW_FIRE_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 533,
+       "ENUM_STRING": "NUI_PPORU_SMALL_BLACK_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 534,
+       "ENUM_STRING": "NUI_WALLY_7TH_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 535,
+       "ENUM_STRING": "NUI_WALLY_8TH_FIST_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 536,
+       "ENUM_STRING": "NUI_WALLY_8TH_MISSILE_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 537,
+       "ENUM_STRING": "NUI_WALLY_8TH_LASER_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 538,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS_THIEF_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 539,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS_ROYAL_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 540,
+       "ENUM_STRING": "NUI_SOLDIER_CROSSBOW_POISON_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 541,
+       "ENUM_STRING": "NUI_SOLDIER_CROSSBOW_FIRE_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 542,
+       "ENUM_STRING": "NUI_PPORU_SMALL_BLACK_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 543,
+       "ENUM_STRING": "NUI_WALLY_7TH_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 544,
+       "ENUM_STRING": "NUI_SAURUS_HIGH_DARK_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 545,
+       "ENUM_STRING": "NUI_LIZARDMAN_SPEAR_DARK_2_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 546,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMAN_DARK_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 547,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 548,
+       "ENUM_STRING": "NUI_BESMA_ROCK_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 549,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK_NEW_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 550,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 550,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 551,
+       "ENUM_STRING": "NUI_FIRE_KOMODO_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 552,
+       "ENUM_STRING": "NUI_BAT_B_FIRE_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 553,
+       "ENUM_STRING": "NUI_LIZARDMAN_OLDER_BLACK_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 554,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMANKING_DARK_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 555,
+       "ENUM_STRING": "NUI_SAURUS_HIGH_DARK_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 556,
+       "ENUM_STRING": "NUI_LIZARDMAN_SPEAR_DARK_2_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 557,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMAN_DARK_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 558,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 559,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK_NEW_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 560,
+       "ENUM_STRING": "NUI_LIZARDMAN_HIGH_DARK_NEW_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 561,
+       "ENUM_STRING": "NUI_FIRE_KOMODO_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 562,
+       "ENUM_STRING": "NUI_BAT_B_FIRE_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 563,
+       "ENUM_STRING": "NUI_LIZARDMAN_OLDER_BLACK_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 564,
+       "ENUM_STRING": "NUI_NASOD_ELITE_GUARD_P_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 565,
+       "ENUM_STRING": "NUI_NASOD_ELITE_GUARD_P_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 566,
+       "ENUM_STRING": "NUI_NASOD_HEALER_BLADER_P_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 567,
+       "ENUM_STRING": "NUI_NASOD_HEALER_BLADER_P_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 568,
+       "ENUM_STRING": "NUI_BESMA_ROCK_CONTROLER_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 569,
+       "ENUM_STRING": "NUI_BESMA_ROCK_COMMON_END"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 570,
+       "ENUM_STRING": "NUI_BESMA_ROCK_SMALL_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 571,
+       "ENUM_STRING": "NUI_ELSWORD_PARASITE_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 572,
+       "ENUM_STRING": "NUI_NASOD_ELITE_SHERIFF_P_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 573,
+       "ENUM_STRING": "NUI_NASOD_SPRAY_ICE_P_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 574,
+       "ENUM_STRING": "NUI_WALLY_9TH_TYPE2_P_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 575,
+       "ENUM_STRING": "NUI_NASOD_GUARDIAN_SMALL_P_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 576,
+       "ENUM_STRING": "NUI_NASOD_WATCH_P_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 577,
+       "ENUM_STRING": "NUI_PARASITE_EVOLUTION_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 578,
+       "ENUM_STRING": "NUI_PARASITE_HOUSE_EVOLUTION_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 579,
+       "ENUM_STRING": "NUI_NASOD_GUARDIAN_SMALL_P_DIE_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 580,
+       "ENUM_STRING": "NUI_NASOD_WATCH_P_DIE_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 581,
+       "ENUM_STRING": "NUI_ELSWORD_PARASITE_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 582,
+       "ENUM_STRING": "NUI_NASOD_ELITE_SHERIFF_P_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 583,
+       "ENUM_STRING": "NUI_NASOD_SPRAY_ICE_P_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 584,
+       "ENUM_STRING": "NUI_WALLY_9TH_TYPE2_P_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 585,
+       "ENUM_STRING": "NUI_NASOD_GUARDIAN_SMALL_P_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 586,
+       "ENUM_STRING": "NUI_NASOD_WATCH_P_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 587,
+       "ENUM_STRING": "NUI_PARASITE_EVOLUTION_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 588,
+       "ENUM_STRING": "NUI_PARASITE_HOUSE_EVOLUTION_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 589,
+       "ENUM_STRING": "NUI_NASOD_GUARDIAN_SMALL_P_DIE_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 590,
+       "ENUM_STRING": "NUI_NASOD_WATCH_P_DIE_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 591,
+       "ENUM_STRING": "NUI_PARASITE_HOUSE_EVOLUTION_REVERS_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 592,
+       "ENUM_STRING": "NUI_PARASITE_HOUSE_EVOLUTION_REVERS_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 592,
+       "ENUM_STRING": "NUI_PARASITE_HOUSE_EVOLUTION_REVERS_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 593,
+       "ENUM_STRING": "NUI_GATE_OF_NIGHTMARE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 594,
+       "ENUM_STRING": "NUI_LATTICE_GATE_ELDER_SECRET"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 595,
+       "ENUM_STRING": "NUI_BESMA_ROCK_BIG_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 596,
+       "ENUM_STRING": "NUI_BESMA_ROCK_COMMON_START"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 597,
+       "ENUM_STRING": "NUI_BESMA_ROCK_CONTROLER_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 598,
+       "ENUM_STRING": "NUI_ELSWORD_PARASITE_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 599,
+       "ENUM_STRING": "NUI_NASOD_INSPECTOR_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 600,
+       "ENUM_STRING": "NUI_ANCIENT_BONE_DRAGON_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 601,
+       "ENUM_STRING": "NUI_LIZARDMAN_SHAMANKING_DARK_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 602,
+       "ENUM_STRING": "NUI_PARASITE_HOUSE_EVOLUTION_REVERS_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 603,
+       "ENUM_STRING": "NUI_PARASITE_EVOLUTION_REVERS_COMMON"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 604,
+       "ENUM_STRING": "NUI_PARASITE_EVOLUTION_REVERS_HELL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 605,
+       "ENUM_STRING": "NUI_PARASITE_EVOLUTION_REVERS_EXTRA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 606,
+       "ENUM_STRING": "NUI_BONE_GARGOYLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 607,
+       "ENUM_STRING": "NUI_GLITER_VANGUARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 608,
+       "ENUM_STRING": "NUI_GLITER_LANCE_GREAT_MOUNT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 609,
+       "ENUM_STRING": "NUI_COACKTRIGLE_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 610,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_GREAT_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 611,
+       "ENUM_STRING": "NUI_SIEGE_TOWER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 612,
+       "ENUM_STRING": "NUI_GLITER_GREAT_STONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 613,
+       "ENUM_STRING": "NUI_CRAZY_PUPPET"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 614,
+       "ENUM_STRING": "NUI_CRAZY_PUPPET_SMALL_TRUE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 615,
+       "ENUM_STRING": "NUI_CRAZY_PUPPET_SMALL_FALSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 616,
+       "ENUM_STRING": "NUI_SOCCER_PPORU"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 617,
+       "ENUM_STRING": "NUI_FAIRY_GUARDIAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 618,
+       "ENUM_STRING": "NUI_CHICKEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 619,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_CUTE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 620,
+       "ENUM_STRING": "NUI_PPORU_WILLIAM_CUTE_THIEF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 621,
+       "ENUM_STRING": "NUI_THIEF_THIN_TOTO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 625,
+       "ENUM_STRING": "NUI_RUBEN_EL_TREE_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 626,
+       "ENUM_STRING": "NUI_RUBEN_EL_TREE_GATE_POST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 627,
+       "ENUM_STRING": "NNUI_RUBEN_RUIN_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 628,
+       "ENUM_STRING": "NNUI_RUBEN_SWAMP_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 629,
+       "ENUM_STRING": "NUI_SOLDIER_BENDERS_STRONG"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 630,
+       "ENUM_STRING": "NUI_VELDER_MISSION"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 631,
+       "ENUM_STRING": "NUI_RUBEN_MISSION"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 633,
+       "ENUM_STRING": "NUI_TUTORIAL_MARS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 636,
+       "ENUM_STRING": "NUI_BOX_VELDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 643,
+       "ENUM_STRING": "NUI_BOX_ALTERA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 644,
+       "ENUM_STRING": "NUI_BOX_BESMA1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 645,
+       "ENUM_STRING": "NUI_BOX_BESMA2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 646,
+       "ENUM_STRING": "NUI_BOX_PEITA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 637,
+       "ENUM_STRING": "NUI_GLITER_GREAT_ROCK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 638,
+       "ENUM_STRING": "NUI_DUNGEON_CHECKER1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 639,
+       "ENUM_STRING": "NUI_DUNGEON_CHECKER2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 640,
+       "ENUM_STRING": "NUI_DUNGEON_CHECKER3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 641,
+       "ENUM_STRING": "NUI_DUNGEON_CHECKER4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 642,
+       "ENUM_STRING": "NUI_DUNGEON_CHECKER5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 647,
+       "ENUM_STRING": "NUI_VELDER_MARKET_WALL_BREAK1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 648,
+       "ENUM_STRING": "NUI_VELDER_MARKET_WALL_BREAK2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 649,
+       "ENUM_STRING": "NUI_VELDER_MARKET_WALL_BREAK3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 650,
+       "ENUM_STRING": "NUI_SPRIGGAN_LIGHT_BALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 651,
+       "ENUM_STRING": "NUI_SPRIGGAN_ENTANGLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 652,
+       "ENUM_STRING": "NUI_VELDER_MARKET_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 653,
+       "ENUM_STRING": "NUI_VELDER_MARKET_BOSS_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 622,
+       "ENUM_STRING": "NUI_SPRIGGAN_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 623,
+       "ENUM_STRING": "NUI_SPRIGGAN_BIG"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 654,
+       "ENUM_STRING": "NUI_VELDER_STAGE6_BOSS_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 655,
+       "ENUM_STRING": "NUI_VELDER_STAGE6_BOSS_TRAP_SWITCH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 662,
+       "ENUM_STRING": "NUI_GHOST_PPORU"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 663,
+       "ENUM_STRING": "NUI_FLAME_RED_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 664,
+       "ENUM_STRING": "NUI_FLAME_BLUE_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 665,
+       "ENUM_STRING": "NUI_JOKE_PPORU"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 666,
+       "ENUM_STRING": "NUI_NASOD_DRILLER_HENIR"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 667,
+       "ENUM_STRING": "NUI_HALLOWEEN_CACTUS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 668,
+       "ENUM_STRING": "NUI_HALLOWEEN_DULLAHAN_KNIGHT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 669,
+       "ENUM_STRING": "NUI_HALLOWEEN_GLITER_HAMMER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 670,
+       "ENUM_STRING": "NUI_HALLOWEEN_LIZARDMAN_SHAMANKING"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 671,
+       "ENUM_STRING": "NUI_HALLOWEEN_MANA_EATER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 672,
+       "ENUM_STRING": "NUI_HALLOWEEN_MUSHROOM"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 673,
+       "ENUM_STRING": "NUI_HALLOWEEN_WILLIAMPPORU_THIEF_FIRE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 674,
+       "ENUM_STRING": "NUI_GUARDIAN_SP1_EVE_MEMO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 675,
+       "ENUM_STRING": "NUI_DUMMY_WAIT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 676,
+       "ENUM_STRING": "NUI_DUMMY_MOVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 677,
+       "ENUM_STRING": "NUI_DUMMY_BIG_WAIT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 678,
+       "ENUM_STRING": "NUI_DUMMY_BIG_MOVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 680,
+       "ENUM_STRING": "NUI_FAIRY_GUARDIAN_BLUE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 679,
+       "ENUM_STRING": "NUI_FAIRY_GUARDIAN_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 682,
+       "ENUM_STRING": "NUI_ATOMIC_SHIELD_EVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 683,
+       "ENUM_STRING": "NUI_MAST_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 684,
+       "ENUM_STRING": "NUI_MAST_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 685,
+       "ENUM_STRING": "NUI_MAST_C"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 686,
+       "ENUM_STRING": "NUI_SANTA_CHLOE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 687,
+       "ENUM_STRING": "NUI_SHADOW_WALKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 688,
+       "ENUM_STRING": "NUI_SHADOW_CHARGER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 689,
+       "ENUM_STRING": "NUI_SHADOW_SNIPER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 690,
+       "ENUM_STRING": "NUI_SHADOW_DEFENDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 691,
+       "ENUM_STRING": "NUI_SHADOW_LINKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 692,
+       "ENUM_STRING": "NUI_SHADOW_TRICKSTER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 693,
+       "ENUM_STRING": "NUI_SHADOW_VOIDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 694,
+       "ENUM_STRING": "NUI_LAGUZ"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 695,
+       "ENUM_STRING": "NUI_IS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 696,
+       "ENUM_STRING": "NUI_HAGALAZ"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 697,
+       "ENUM_STRING": "NUI_CHILLING_HEDGEHOG"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 698,
+       "ENUM_STRING": "NUI_ANCIENTNASOD_SENTRY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 699,
+       "ENUM_STRING": "NUI_ANCIENTNASOD_SENTRY_MINI"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 700,
+       "ENUM_STRING": "NUI_ANCIENTNASOD_GUARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 701,
+       "ENUM_STRING": "NUI_ANCIENT_COACKATRIGLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 702,
+       "ENUM_STRING": "NUI_PIRANHA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 703,
+       "ENUM_STRING": "NUI_ANCIENT_CRAB"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 704,
+       "ENUM_STRING": "NUI_MERMAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 705,
+       "ENUM_STRING": "NUI_DEEPSEA_FISH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 706,
+       "ENUM_STRING": "NUI_BLACK_FLOWER_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 707,
+       "ENUM_STRING": "NUI_VORTEX_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 708,
+       "ENUM_STRING": "NUI_CRYSTAL_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 709,
+       "ENUM_STRING": "NUI_ICE_PILLAR_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 710,
+       "ENUM_STRING": "NUI_CHILLING_SPINE_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 711,
+       "ENUM_STRING": "NUI_ICE_SLOPE_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 712,
+       "ENUM_STRING": "NUI_BROKEN_TOWER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 713,
+       "ENUM_STRING": "NUI_SHADOW_STINGER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 714,
+       "ENUM_STRING": "NUI_CLOE_THE_CORRUPTION"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 715,
+       "ENUM_STRING": "NUI_CONRAD_THE_ODD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 716,
+       "ENUM_STRING": "NUI_BOBOSSE_THE_REDHAMMER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 717,
+       "ENUM_STRING": "NUI_SHADOW_MASTER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 718,
+       "ENUM_STRING": "NUI_CORAL_SERPENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 719,
+       "ENUM_STRING": "NUI_TARANVASH_THE_SHINE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 720,
+       "ENUM_STRING": "NUI_VICTOR"
+      }
+     ],
+     [
+      {
+       "ENUM_STRING": "NUI_SILVER_CRESCENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 722,
+       "ENUM_STRING": "NUI_AVALANCHE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 723,
+       "ENUM_STRING": "NUI_RAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 724,
+       "ENUM_STRING": "NUI_PIRANHA_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 725,
+       "ENUM_STRING": "NUI_GLITER_LANCE_GREAT_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 726,
+       "ENUM_STRING": "NUI_GLITER_THIEF_GREAT_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 727,
+       "ENUM_STRING": "NUI_DARKELF_SENTINEL_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 728,
+       "ENUM_STRING": "NUI_MAST_D"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 729,
+       "ENUM_STRING": "NUI_MAST_E"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 730,
+       "ENUM_STRING": "NUI_MAST_F"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 731,
+       "ENUM_STRING": "NUI_ANCIENT_CRAB_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 732,
+       "ENUM_STRING": "NUI_MERMAN_SHIP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 733,
+       "ENUM_STRING": "NUI_BLACK_FLOWER_TRAP_SIDE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 734,
+       "ENUM_STRING": "NUI_GEAR_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 735,
+       "ENUM_STRING": "NUI_GEAR_RESPAWN_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 736,
+       "ENUM_STRING": "NUI_GEAR_RESPAWN_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 737,
+       "ENUM_STRING": "NUI_PIRANHA_HOUSE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 738,
+       "ENUM_STRING": "NUI_SHADOW_MASTER_DARK_BALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 739,
+       "ENUM_STRING": "NUI_TARANVASH_THE_SHINE_FAKE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 740,
+       "ENUM_STRING": "NUI_TARANVASH_THE_SHINE_FAKE_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 741,
+       "ENUM_STRING": "NUI_CRYSTAL_TRAP_RIGHT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 742,
+       "ENUM_STRING": "NUI_CRYSTAL_TRAP_LEFT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 743,
+       "ENUM_STRING": "NUI_WATERWAY_CORE_RESPAWNER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 744,
+       "ENUM_STRING": "NUI_BOX_HAMEL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 745,
+       "ENUM_STRING": "NUI_RESIAM_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 746,
+       "ENUM_STRING": "NUI_RESIAM_BOSS_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 747,
+       "ENUM_STRING": "NUI_WATERWAY_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 748,
+       "ENUM_STRING": "NUI_WATERWAY_BOSS_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 749,
+       "ENUM_STRING": "NUI_UNDERWATER_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 750,
+       "ENUM_STRING": "NUI_UNDERWATER_BOSS_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 751,
+       "ENUM_STRING": "NUI_MERMAN_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 752,
+       "ENUM_STRING": "NUI_SHADOW_WALKER_EVENT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 753,
+       "ENUM_STRING": "NUI_REJECTION_MONKEY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 761,
+       "ENUM_STRING": "NUI_EVENT_CHALLENGER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 762,
+       "ENUM_STRING": "NUI_EVENT_EL_THIEF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 763,
+       "ENUM_STRING": "NUI_DEFENCE_THIEF_THIN_ZERO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 764,
+       "ENUM_STRING": "NUI_DEFENCE_GHOST_MAGICIAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 765,
+       "ENUM_STRING": "NUI_DEFENCE_NASOD_GUARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 766,
+       "ENUM_STRING": "NUI_DEFENCE_GOLEM_STONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 767,
+       "ENUM_STRING": "NUI_DEFENCE_WALLY_8TH"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 768,
+       "ENUM_STRING": "NUI_DEFENCE_RAVEN_CLONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 769,
+       "ENUM_STRING": "NUI_DEFENCE_UNOHOUND"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 770,
+       "ENUM_STRING": "NUI_SHADOW_TRICKSTER_TOTEM_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 771,
+       "ENUM_STRING": "NUI_SHADOW_TRICKSTER_TOTEM_C"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 772,
+       "ENUM_STRING": "NUI_DEVELOPER_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 773,
+       "ENUM_STRING": "NUI_DEVELOPER_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 774,
+       "ENUM_STRING": "NUI_DEVELOPER_C"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 775,
+       "ENUM_STRING": "NUI_DEVELOPER_D"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 776,
+       "ENUM_STRING": "NUI_DEVELOPER_E"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 784,
+       "ENUM_STRING": "NUI_EVENT_FREST_KNIGHT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 785,
+       "ENUM_STRING": "NUI_EVENT_FREST_LORD_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 786,
+       "ENUM_STRING": "NUI_EVENT_FREST_LORD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 787,
+       "ENUM_STRING": "NUI_EVENT_FREST_FAIRY"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 788,
+       "ENUM_STRING": "NUI_KNIGHT_LORD_KNIGHT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 788,
+       "ENUM_STRING": "NUI_KNIGHT_LORD_KNIGHT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 791,
+       "ENUM_STRING": "NUI_SHADOW_SNIPER_TRAP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 792,
+       "ENUM_STRING": "NUI_BLOOD_LINKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 793,
+       "ENUM_STRING": "NUI_MANA_LINKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 794,
+       "ENUM_STRING": "NUI_GIANT_LINKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 795,
+       "ENUM_STRING": "NUI_MANTA_RAI"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 796,
+       "ENUM_STRING": "NUI_MANTA_RES"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 797,
+       "ENUM_STRING": "NUI_GOCHI_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 798,
+       "ENUM_STRING": "NUI_GOCHI_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 799,
+       "ENUM_STRING": "NUI_ICE_STINGER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 800,
+       "ENUM_STRING": "NUI_DEFENCE_CRYSTAL_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 801,
+       "ENUM_STRING": "NUI_DEFENCE_DARK_BALL_NORMAL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 802,
+       "ENUM_STRING": "NUI_DEFENCE_DARK_BALL_HARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 803,
+       "ENUM_STRING": "NUI_DEFENCE_DARK_BALL_EXPERT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 807,
+       "ENUM_STRING": "NUI_DEFENCE_WALKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 808,
+       "ENUM_STRING": "NUI_DEFENCE_HAMMER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 809,
+       "ENUM_STRING": "NUI_DEFENCE_HAMMER_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 810,
+       "ENUM_STRING": "NUI_DEFENCE_ARCHER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 811,
+       "ENUM_STRING": "NUI_DEFENCE_ARCHER_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 812,
+       "ENUM_STRING": "NUI_DEFENCE_DARK_ELF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 813,
+       "ENUM_STRING": "NUI_DEFENCE_SHIELD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 814,
+       "ENUM_STRING": "NUI_DEFENCE_SHIELD_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 815,
+       "ENUM_STRING": "NUI_DEFENCE_FRAIL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 816,
+       "ENUM_STRING": "NUI_DEFENCE_GOLEM"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 817,
+       "ENUM_STRING": "NUI_DEFENCE_GOLEM_RAGE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 818,
+       "ENUM_STRING": "NUI_DEFENCE_GOLEM_NASOD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 800,
+       "ENUM_STRING": "NUI_DEFENCE_CRYSTAL_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 819,
+       "ENUM_STRING": "NUI_DEFENCE_THIEF_GREAT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 820,
+       "ENUM_STRING": "NUI_DEFENCE_MANA_EATER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 821,
+       "ENUM_STRING": "NUI_DEFENCE_BLOOD_EATER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 822,
+       "ENUM_STRING": "NUI_DEFENCE_CLOE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 823,
+       "ENUM_STRING": "NUI_DEFENCE_THIEF_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 824,
+       "ENUM_STRING": "NUI_DEFENCE_ARCHER_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 825,
+       "ENUM_STRING": "NUI_DEFENCE_STINGER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 826,
+       "ENUM_STRING": "NUI_DEFENCE_HAMMER_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 827,
+       "ENUM_STRING": "NUI_DEFENCE_DURAHAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 828,
+       "ENUM_STRING": "NUI_DEFENCE_GOLEM_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 829,
+       "ENUM_STRING": "NUI_DEFENCE_PUPPET"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 830,
+       "ENUM_STRING": "NUI_DEFENCE_SHADOW_BLAST_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 833,
+       "ENUM_STRING": "NUI_AVALANCHE_ICE_PILLAR_BIG"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 834,
+       "ENUM_STRING": "NUI_AVALANCHE_ICE_PILLAR_SMALL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 835,
+       "ENUM_STRING": "NUI_SHADOW_SNIPER_SIDE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 836,
+       "ENUM_STRING": "NUI_BOBOSSE_THE_REDHAMMER_DP"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 837,
+       "ENUM_STRING": "NUI_BLACK_FLOWER_FRONT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 841,
+       "ENUM_STRING": "NUI_PVP_BOT_ELSWORD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 842,
+       "ENUM_STRING": "NUI_PVP_BOT_AISHA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 843,
+       "ENUM_STRING": "NUI_PVP_BOT_RENA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 844,
+       "ENUM_STRING": "NUI_PVP_BOT_RAVEN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 845,
+       "ENUM_STRING": "NUI_PVP_BOT_EVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 846,
+       "ENUM_STRING": "NUI_PVP_BOT_CHUNG"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 847,
+       "ENUM_STRING": "NUI_PVP_HERO_LOW"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 848,
+       "ENUM_STRING": "NUI_PVP_HERO_PENENSIO"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 849,
+       "ENUM_STRING": "NUI_PVP_HERO_NOA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 850,
+       "ENUM_STRING": "NUI_PVP_HERO_SPIKA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 851,
+       "ENUM_STRING": "NUI_PVP_HERO_LIME"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 852,
+       "ENUM_STRING": "NUI_PVP_HERO_AMELIA"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 853,
+       "ENUM_STRING": "NUI_PVP_HERO_EDAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 854,
+       "ENUM_STRING": "NUI_PVP_HERO_BALAK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 855,
+       "ENUM_STRING": "NUI_PVP_HERO_CODE_Q_PROTO_00"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 856,
+       "ENUM_STRING": "NUI_PVP_HERO_APPLE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 857,
+       "ENUM_STRING": "NUI_PVP_RUNE_GUARD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 860,
+       "ENUM_STRING": "NUI_NUI_AVALANCHE_STATUE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 861,
+       "ENUM_STRING": "NUI_ICE_ROCK"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 862,
+       "ENUM_STRING": "NUI_ANCIENT_ICE_CRAB"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 863,
+       "ENUM_STRING": "NUI_TARGETING_CHUNG"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 864,
+       "ENUM_STRING": "NUI_CAVE_OF_MAGMANTA_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 865,
+       "ENUM_STRING": "NUI_FROZEN_WATER_TEMPLE_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 867,
+       "ENUM_STRING": "NUI_VICTOR_LAST"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 868,
+       "ENUM_STRING": "NUI_LORD_KNIGHT_CORRUPTION"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 869,
+       "ENUM_STRING": "NUI_RUNE_SLAYER_CORRUPTION"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 870,
+       "ENUM_STRING": "NUI_SHADOW_FORT_WALKER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 871,
+       "ENUM_STRING": "NUI_SHADOW_FORT_CHARGER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 872,
+       "ENUM_STRING": "NUI_SHADOW_FORT_DEFENDER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 873,
+       "ENUM_STRING": "NUI_SHADOW_FORT_TRICKSTER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 874,
+       "ENUM_STRING": "NUI_FROZEN_WATER_HALL_GATE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 875,
+       "ENUM_STRING": "NUI_LORD_KNIGHT_RESPAWN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 876,
+       "ENUM_STRING": "NUI_RUNE_SLAYER_RESPAWN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 877,
+       "ENUM_STRING": "NUI_CHINAJOY_PPORU"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 878,
+       "ENUM_STRING": "NUI_SUMMER_PPORU"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 879,
+       "ENUM_STRING": "NUI_PEITA_PPORU"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 911,
+       "ENUM_STRING": "NUI_HENIR_SECRETROOM_GLAVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 912,
+       "ENUM_STRING": "NUI_HENIR_RESTROOM_CUBE_A"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 913,
+       "ENUM_STRING": "NUI_HENIR_RESTROOM_CUBE_B"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 914,
+       "ENUM_STRING": "NUI_HENIR_CRYSTAL_TRAP_LEFT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 915,
+       "ENUM_STRING": "NUI_HENIR_CRYSTAL_TRAP_RIGHT"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 916,
+       "ENUM_STRING": "NUI_HENIR_CODE_Q_PROTO_00"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 918,
+       "ENUM_STRING": "NUI_BLOODY_GLITER_LANCE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 919,
+       "ENUM_STRING": "NUI_BLOODY_GLITER_SHIELD"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 920,
+       "ENUM_STRING": "NUI_BLOODY_GLITER_ARCHER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 921,
+       "ENUM_STRING": "NUI_BLOODY_GLITER_HAMMER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 922,
+       "ENUM_STRING": "NUI_BLOODY_GLITER_THIEF"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 923,
+       "ENUM_STRING": "NUI_BLOODY_GLITER_BOMB"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 924,
+       "ENUM_STRING": "NUI_BLOODY_MAGIC_GLITER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 925,
+       "ENUM_STRING": "NUI_BLOODY_RAVEN_GLITER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 926,
+       "ENUM_STRING": "NUI_BLOODY_RENA_GLITER"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 927,
+       "ENUM_STRING": "NUI_BLOODY_WYVERN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 928,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE0"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 929,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 930,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 931,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_GREAT_BOSS_STAGE3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 932,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_POT_RED"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 933,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_POT_YELLOW"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 934,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_POT_BLUE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 935,
+       "ENUM_STRING": "NUI_CRAZY_PUPPET_NOT_MOVE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 936,
+       "ENUM_STRING": "NUI_CRAZY_PUPPET_DOLL"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 937,
+       "ENUM_STRING": "NUI_BLOODY_UNOHOUND"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 938,
+       "ENUM_STRING": "NUI_VELDER_WRECK1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 939,
+       "ENUM_STRING": "NUI_VELDER_WRECK2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 940,
+       "ENUM_STRING": "NUI_VELDER_WRECK3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 941,
+       "ENUM_STRING": "NUI_VELDER_WRECK4"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 942,
+       "ENUM_STRING": "NUI_VELDER_WRECK5"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 943,
+       "ENUM_STRING": "NUI_GLITER_TOMBSTONE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 944,
+       "ENUM_STRING": "NUI_GLITER_ZOMBIE"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 945,
+       "ENUM_STRING": "NUI_GIANT_UNOHOUND"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 946,
+       "ENUM_STRING": "NUI_GIANT_PUPPET"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 947,
+       "ENUM_STRING": "NUI_GIANT_SPRIGAN"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 948,
+       "ENUM_STRING": "NUI_GLITER_ALCHEMYST_SECRET_BOSS"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 995,
+       "ENUM_STRING": "UI_PUMPKIN_BOX_1"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 996,
+       "ENUM_STRING": "UI_PUMPKIN_BOX_2"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 997,
+       "ENUM_STRING": "UI_PUMPKIN_BOX_3"
+      }
+     ],
+     [
+      {
+       "ENUM_ID": 998,
+       "ENUM_STRING": "UI_PUMPKIN_BOX_4"
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "errors": []
+}

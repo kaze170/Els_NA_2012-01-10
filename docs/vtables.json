@@ -1,0 +1,5707 @@
+{
+ "CKTDGObject": {
+  "vftable": "0xb6a52c",
+  "slots": [
+   {
+    "addr": "0x45c130",
+    "kind": "code",
+    "name": "sub_45C130",
+    "class": "CKTDGObject",
+    "slot": 0,
+    "offset": 0,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x6fdba0",
+    "kind": "code",
+    "name": "sub_6FDBA0",
+    "class": "CKTDGObject",
+    "slot": 1,
+    "offset": 4,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x45c110",
+    "kind": "code",
+    "name": "sub_45C110",
+    "class": "CKTDGObject",
+    "slot": 2,
+    "offset": 8,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 3,
+    "offset": 12,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x412370",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 4,
+    "offset": 16,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412370",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 5,
+    "offset": 20,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412370",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 6,
+    "offset": 24,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412380",
+    "kind": "code",
+    "name": "sub_412380",
+    "class": "CKTDGParticleSystem",
+    "slot": 7,
+    "offset": 28,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 8,
+    "offset": 32,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x42ce00",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 9,
+    "offset": 36,
+    "is_func_start": false
+   }
+  ]
+ },
+ "CKTDGMatrix": {
+  "vftable": "0xb6a524",
+  "slots": [
+   {
+    "addr": "0x45bf70",
+    "kind": "code",
+    "name": "sub_45BF70",
+    "class": "CKTDGMatrix",
+    "slot": 0,
+    "offset": 0,
+    "is_func_start": true
+   }
+  ]
+ },
+ "CX2GameUnit": {
+  "vftable": "0xb98274",
+  "slots": [
+   {
+    "addr": "0x780fc0",
+    "kind": "code",
+    "name": "sub_780FC0",
+    "class": "CX2GameUnit",
+    "slot": 0,
+    "offset": 0,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77ae60",
+    "kind": "code",
+    "name": "sub_77AE60",
+    "class": "CX2GameUnit",
+    "slot": 1,
+    "offset": 4,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x45c110",
+    "kind": "code",
+    "name": "sub_45C110",
+    "class": "CKTDGObject",
+    "slot": 2,
+    "offset": 8,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 3,
+    "offset": 12,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x412370",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 4,
+    "offset": 16,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 5,
+    "offset": 20,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 6,
+    "offset": 24,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x412380",
+    "kind": "code",
+    "name": "sub_412380",
+    "class": "CKTDGParticleSystem",
+    "slot": 7,
+    "offset": 28,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76e530",
+    "kind": "code",
+    "name": "sub_76E530",
+    "class": "CX2GameUnit",
+    "slot": 8,
+    "offset": 32,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x42ce00",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 9,
+    "offset": 36,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 10,
+    "offset": 40,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f6d0",
+    "kind": "code",
+    "name": "sub_77F6D0",
+    "class": "CX2GameUnit",
+    "slot": 11,
+    "offset": 44,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 12,
+    "offset": 48,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77cc70",
+    "kind": "code",
+    "name": "sub_77CC70",
+    "class": "CX2GameUnit",
+    "slot": 13,
+    "offset": 52,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76c490",
+    "kind": "code",
+    "name": "sub_76C490",
+    "class": "CX2GameUnit",
+    "slot": 14,
+    "offset": 56,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76c640",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GameUnit",
+    "slot": 15,
+    "offset": 60,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f4b0",
+    "kind": "code",
+    "name": "sub_77F4B0",
+    "class": "CX2GameUnit",
+    "slot": 16,
+    "offset": 64,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 17,
+    "offset": 68,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 18,
+    "offset": 72,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 19,
+    "offset": 76,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x76e8c0",
+    "kind": "code",
+    "name": "sub_76E8C0",
+    "class": "CX2GameUnit",
+    "slot": 20,
+    "offset": 80,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x775320",
+    "kind": "code",
+    "name": "sub_775320",
+    "class": "CX2GameUnit",
+    "slot": 21,
+    "offset": 84,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76bfd0",
+    "kind": "code",
+    "name": "sub_76BFD0",
+    "class": "CX2GameUnit",
+    "slot": 22,
+    "offset": 88,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 23,
+    "offset": 92,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 24,
+    "offset": 96,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 25,
+    "offset": 100,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 26,
+    "offset": 104,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 27,
+    "offset": 108,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 28,
+    "offset": 112,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 29,
+    "offset": 116,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f4c0",
+    "kind": "code",
+    "name": "sub_77F4C0",
+    "class": "CX2GameUnit",
+    "slot": 30,
+    "offset": 120,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 31,
+    "offset": 124,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 32,
+    "offset": 128,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 33,
+    "offset": 132,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f590",
+    "kind": "code",
+    "name": "sub_77F590",
+    "class": "CX2GameUnit",
+    "slot": 34,
+    "offset": 136,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f610",
+    "kind": "code",
+    "name": "sub_77F610",
+    "class": "CX2GameUnit",
+    "slot": 35,
+    "offset": 140,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 36,
+    "offset": 144,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 37,
+    "offset": 148,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 38,
+    "offset": 152,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 39,
+    "offset": 156,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 40,
+    "offset": 160,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 41,
+    "offset": 164,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 42,
+    "offset": 168,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 43,
+    "offset": 172,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 44,
+    "offset": 176,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f4c0",
+    "kind": "code",
+    "name": "sub_77F4C0",
+    "class": "CX2GameUnit",
+    "slot": 45,
+    "offset": 180,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 46,
+    "offset": 184,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 47,
+    "offset": 188,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 48,
+    "offset": 192,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f4e0",
+    "kind": "code",
+    "name": "sub_77F4E0",
+    "class": "CX2GameUnit",
+    "slot": 49,
+    "offset": 196,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 50,
+    "offset": 200,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 51,
+    "offset": 204,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 52,
+    "offset": 208,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 53,
+    "offset": 212,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 54,
+    "offset": 216,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 55,
+    "offset": 220,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 56,
+    "offset": 224,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 57,
+    "offset": 228,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 58,
+    "offset": 232,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 59,
+    "offset": 236,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 60,
+    "offset": 240,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f530",
+    "kind": "code",
+    "name": "sub_77F530",
+    "class": "CX2GameUnit",
+    "slot": 61,
+    "offset": 244,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 62,
+    "offset": 248,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 63,
+    "offset": 252,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 64,
+    "offset": 256,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f580",
+    "kind": "code",
+    "name": "sub_77F580",
+    "class": "CX2GameUnit",
+    "slot": 65,
+    "offset": 260,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f580",
+    "kind": "code",
+    "name": "sub_77F580",
+    "class": "CX2GameUnit",
+    "slot": 66,
+    "offset": 264,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76da90",
+    "kind": "code",
+    "name": "sub_76DA90",
+    "class": "CX2GameUnit",
+    "slot": 67,
+    "offset": 268,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f550",
+    "kind": "code",
+    "name": "sub_77F550",
+    "class": "CX2GameUnit",
+    "slot": 68,
+    "offset": 272,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f560",
+    "kind": "code",
+    "name": "sub_77F560",
+    "class": "CX2GameUnit",
+    "slot": 69,
+    "offset": 276,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 70,
+    "offset": 280,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f570",
+    "kind": "code",
+    "name": "sub_77F570",
+    "class": "CX2GameUnit",
+    "slot": 71,
+    "offset": 284,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 72,
+    "offset": 288,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f560",
+    "kind": "code",
+    "name": "sub_77F560",
+    "class": "CX2GameUnit",
+    "slot": 73,
+    "offset": 292,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f560",
+    "kind": "code",
+    "name": "sub_77F560",
+    "class": "CX2GameUnit",
+    "slot": 74,
+    "offset": 296,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 75,
+    "offset": 300,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77fb20",
+    "kind": "code",
+    "name": "sub_77FB20",
+    "class": "CX2GameUnit",
+    "slot": 76,
+    "offset": 304,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412370",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 77,
+    "offset": 308,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f560",
+    "kind": "code",
+    "name": "sub_77F560",
+    "class": "CX2GameUnit",
+    "slot": 78,
+    "offset": 312,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f690",
+    "kind": "code",
+    "name": "sub_77F690",
+    "class": "CX2GameUnit",
+    "slot": 79,
+    "offset": 316,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7766c0",
+    "kind": "code",
+    "name": "sub_7766C0",
+    "class": "CX2GameUnit",
+    "slot": 80,
+    "offset": 320,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x777c50",
+    "kind": "code",
+    "name": "sub_777C50",
+    "class": "CX2GameUnit",
+    "slot": 81,
+    "offset": 324,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774ba0",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GameUnit",
+    "slot": 82,
+    "offset": 328,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 83,
+    "offset": 332,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77d030",
+    "kind": "code",
+    "name": "sub_77D030",
+    "class": "CX2GameUnit",
+    "slot": 84,
+    "offset": 336,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 85,
+    "offset": 340,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x777f20",
+    "kind": "code",
+    "name": "sub_777F20",
+    "class": "CX2GameUnit",
+    "slot": 86,
+    "offset": 344,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77b610",
+    "kind": "code",
+    "name": "sub_77B610",
+    "class": "CX2GameUnit",
+    "slot": 87,
+    "offset": 348,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x778810",
+    "kind": "code",
+    "name": "sub_778810",
+    "class": "CX2GameUnit",
+    "slot": 88,
+    "offset": 352,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 89,
+    "offset": 356,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f580",
+    "kind": "code",
+    "name": "sub_77F580",
+    "class": "CX2GameUnit",
+    "slot": 90,
+    "offset": 360,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f580",
+    "kind": "code",
+    "name": "sub_77F580",
+    "class": "CX2GameUnit",
+    "slot": 91,
+    "offset": 364,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x49e110",
+    "kind": "code",
+    "name": "sub_49E0F0",
+    "class": "CKTDGUICheckBox",
+    "slot": 92,
+    "offset": 368,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x772eb0",
+    "kind": "code",
+    "name": "sub_772EB0",
+    "class": "CX2GameUnit",
+    "slot": 93,
+    "offset": 372,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7733b0",
+    "kind": "code",
+    "name": "sub_7733B0",
+    "class": "CX2GameUnit",
+    "slot": 94,
+    "offset": 376,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x773520",
+    "kind": "code",
+    "name": "sub_773520",
+    "class": "CX2GameUnit",
+    "slot": 95,
+    "offset": 380,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x778530",
+    "kind": "code",
+    "name": "sub_778530",
+    "class": "CX2GameUnit",
+    "slot": 96,
+    "offset": 384,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x773a40",
+    "kind": "code",
+    "name": "sub_773A40",
+    "class": "CX2GameUnit",
+    "slot": 97,
+    "offset": 388,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77b9a0",
+    "kind": "code",
+    "name": "sub_77B9A0",
+    "class": "CX2GameUnit",
+    "slot": 98,
+    "offset": 392,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76bd90",
+    "kind": "code",
+    "name": "sub_76BD90",
+    "class": "CX2GameUnit",
+    "slot": 99,
+    "offset": 396,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774f10",
+    "kind": "code",
+    "name": "sub_774F10",
+    "class": "CX2GameUnit",
+    "slot": 100,
+    "offset": 400,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76be90",
+    "kind": "code",
+    "name": "sub_76BE90",
+    "class": "CX2GameUnit",
+    "slot": 101,
+    "offset": 404,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774fa0",
+    "kind": "code",
+    "name": "sub_774FA0",
+    "class": "CX2GameUnit",
+    "slot": 102,
+    "offset": 408,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774f50",
+    "kind": "code",
+    "name": "sub_774F50",
+    "class": "CX2GameUnit",
+    "slot": 103,
+    "offset": 412,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 104,
+    "offset": 416,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 105,
+    "offset": 420,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 106,
+    "offset": 424,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x491f20",
+    "kind": "code",
+    "name": "sub_491F20",
+    "class": "CKTDGParticleSystem",
+    "slot": 107,
+    "offset": 428,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x771f10",
+    "kind": "code",
+    "name": "sub_771F10",
+    "class": "CX2GameUnit",
+    "slot": 108,
+    "offset": 432,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76cf80",
+    "kind": "code",
+    "name": "sub_76CF80",
+    "class": "CX2GameUnit",
+    "slot": 109,
+    "offset": 436,
+    "is_func_start": true
+   }
+  ]
+ },
+ "CX2GUNPC": {
+  "vftable": "0xb9aa5c",
+  "slots": [
+   {
+    "addr": "0x7ab3c0",
+    "kind": "code",
+    "name": "sub_7AB3C0",
+    "class": "CX2GUNPC",
+    "slot": 0,
+    "offset": 0,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7ab7b0",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUNPC",
+    "slot": 1,
+    "offset": 4,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x782180",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUNPC",
+    "slot": 2,
+    "offset": 8,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7811f0",
+    "kind": "code",
+    "name": "sub_7811F0",
+    "class": "CX2GUNPC",
+    "slot": 3,
+    "offset": 12,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412370",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 4,
+    "offset": 16,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x782af0",
+    "kind": "code",
+    "name": "sub_782AF0",
+    "class": "CX2GUNPC",
+    "slot": 5,
+    "offset": 20,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x782b40",
+    "kind": "code",
+    "name": "sub_782B40",
+    "class": "CX2GUNPC",
+    "slot": 6,
+    "offset": 24,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412380",
+    "kind": "code",
+    "name": "sub_412380",
+    "class": "CKTDGParticleSystem",
+    "slot": 7,
+    "offset": 28,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x786e30",
+    "kind": "code",
+    "name": "sub_786E30",
+    "class": "CX2GUNPC",
+    "slot": 8,
+    "offset": 32,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78c6c0",
+    "kind": "code",
+    "name": "sub_78C6C0",
+    "class": "CX2GUNPC",
+    "slot": 9,
+    "offset": 36,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78d740",
+    "kind": "code",
+    "name": "sub_78D740",
+    "class": "CX2GUNPC",
+    "slot": 10,
+    "offset": 40,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78d880",
+    "kind": "code",
+    "name": "sub_78D880",
+    "class": "CX2GUNPC",
+    "slot": 11,
+    "offset": 44,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7f9840",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 12,
+    "offset": 48,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77cc70",
+    "kind": "code",
+    "name": "sub_77CC70",
+    "class": "CX2GameUnit",
+    "slot": 13,
+    "offset": 52,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781160",
+    "kind": "code",
+    "name": "sub_781140",
+    "class": "CX2GUNPC",
+    "slot": 14,
+    "offset": 56,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x7811b0",
+    "kind": "code",
+    "name": "sub_7811B0",
+    "class": "CX2GUNPC",
+    "slot": 15,
+    "offset": 60,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f4b0",
+    "kind": "code",
+    "name": "sub_77F4B0",
+    "class": "CX2GameUnit",
+    "slot": 16,
+    "offset": 64,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781e00",
+    "kind": "code",
+    "name": "sub_781E00",
+    "class": "CX2GUNPC",
+    "slot": 17,
+    "offset": 68,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x79e8e0",
+    "kind": "code",
+    "name": "sub_79E8E0",
+    "class": "CX2GUNPC",
+    "slot": 18,
+    "offset": 72,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x790850",
+    "kind": "code",
+    "name": "sub_790850",
+    "class": "CX2GUNPC",
+    "slot": 19,
+    "offset": 76,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76e8c0",
+    "kind": "code",
+    "name": "sub_76E8C0",
+    "class": "CX2GameUnit",
+    "slot": 20,
+    "offset": 80,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x775320",
+    "kind": "code",
+    "name": "sub_775320",
+    "class": "CX2GameUnit",
+    "slot": 21,
+    "offset": 84,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781520",
+    "kind": "code",
+    "name": "sub_781520",
+    "class": "CX2GUNPC",
+    "slot": 22,
+    "offset": 88,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa3d0",
+    "kind": "code",
+    "name": "sub_7AA3D0",
+    "class": "CX2GUNPC",
+    "slot": 23,
+    "offset": 92,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x786df0",
+    "kind": "code",
+    "name": "sub_786DF0",
+    "class": "CX2GUNPC",
+    "slot": 24,
+    "offset": 96,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa170",
+    "kind": "code",
+    "name": "sub_7AA170",
+    "class": "CX2GUNPC",
+    "slot": 25,
+    "offset": 100,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa150",
+    "kind": "code",
+    "name": "sub_7AA150",
+    "class": "CX2GUNPC",
+    "slot": 26,
+    "offset": 104,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa170",
+    "kind": "code",
+    "name": "sub_7AA170",
+    "class": "CX2GUNPC",
+    "slot": 27,
+    "offset": 108,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa240",
+    "kind": "code",
+    "name": "sub_7AA240",
+    "class": "CX2GUNPC",
+    "slot": 28,
+    "offset": 112,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa250",
+    "kind": "code",
+    "name": "sub_7AA250",
+    "class": "CX2GUNPC",
+    "slot": 29,
+    "offset": 116,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa190",
+    "kind": "code",
+    "name": "sub_7AA190",
+    "class": "CX2GUNPC",
+    "slot": 30,
+    "offset": 120,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x784220",
+    "kind": "code",
+    "name": "sub_784220",
+    "class": "CX2GUNPC",
+    "slot": 31,
+    "offset": 124,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7842b0",
+    "kind": "code",
+    "name": "sub_7842B0",
+    "class": "CX2GUNPC",
+    "slot": 32,
+    "offset": 128,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3290",
+    "kind": "code",
+    "name": "sub_7C3290",
+    "class": "CX2GUNPC",
+    "slot": 33,
+    "offset": 132,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f590",
+    "kind": "code",
+    "name": "sub_77F590",
+    "class": "CX2GameUnit",
+    "slot": 34,
+    "offset": 136,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f610",
+    "kind": "code",
+    "name": "sub_77F610",
+    "class": "CX2GameUnit",
+    "slot": 35,
+    "offset": 140,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa420",
+    "kind": "code",
+    "name": "sub_7AA420",
+    "class": "CX2GUNPC",
+    "slot": 36,
+    "offset": 144,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa440",
+    "kind": "code",
+    "name": "sub_7AA440",
+    "class": "CX2GUNPC",
+    "slot": 37,
+    "offset": 148,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa340",
+    "kind": "code",
+    "name": "sub_7AA340",
+    "class": "CX2GUNPC",
+    "slot": 38,
+    "offset": 152,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781a70",
+    "kind": "code",
+    "name": "sub_781A70",
+    "class": "CX2GUNPC",
+    "slot": 39,
+    "offset": 156,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa350",
+    "kind": "code",
+    "name": "sub_7AA350",
+    "class": "CX2GUNPC",
+    "slot": 40,
+    "offset": 160,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa450",
+    "kind": "code",
+    "name": "sub_7AA450",
+    "class": "CX2GUNPC",
+    "slot": 41,
+    "offset": 164,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa480",
+    "kind": "code",
+    "name": "sub_7AA480",
+    "class": "CX2GUNPC",
+    "slot": 42,
+    "offset": 168,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa490",
+    "kind": "code",
+    "name": "sub_7AA490",
+    "class": "CX2GUNPC",
+    "slot": 43,
+    "offset": 172,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa4a0",
+    "kind": "code",
+    "name": "sub_7AA4A0",
+    "class": "CX2GUNPC",
+    "slot": 44,
+    "offset": 176,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa260",
+    "kind": "code",
+    "name": "sub_7AA260",
+    "class": "CX2GUNPC",
+    "slot": 45,
+    "offset": 180,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa290",
+    "kind": "code",
+    "name": "sub_7AA290",
+    "class": "CX2GUNPC",
+    "slot": 46,
+    "offset": 184,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa2a0",
+    "kind": "code",
+    "name": "sub_7AA2A0",
+    "class": "CX2GUNPC",
+    "slot": 47,
+    "offset": 188,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa2b0",
+    "kind": "code",
+    "name": "sub_7AA2B0",
+    "class": "CX2GUNPC",
+    "slot": 48,
+    "offset": 192,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f4e0",
+    "kind": "code",
+    "name": "sub_77F4E0",
+    "class": "CX2GameUnit",
+    "slot": 49,
+    "offset": 196,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa2c0",
+    "kind": "code",
+    "name": "sub_7AA2C0",
+    "class": "CX2GUNPC",
+    "slot": 50,
+    "offset": 200,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa2f0",
+    "kind": "code",
+    "name": "sub_7AA2F0",
+    "class": "CX2GUNPC",
+    "slot": 51,
+    "offset": 204,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa310",
+    "kind": "code",
+    "name": "sub_7AA310",
+    "class": "CX2GUNPC",
+    "slot": 52,
+    "offset": 208,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa320",
+    "kind": "code",
+    "name": "sub_7AA320",
+    "class": "CX2GUNPC",
+    "slot": 53,
+    "offset": 212,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa330",
+    "kind": "code",
+    "name": "sub_7AA330",
+    "class": "CX2GUNPC",
+    "slot": 54,
+    "offset": 216,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa4b0",
+    "kind": "code",
+    "name": "sub_7AA4B0",
+    "class": "CX2GUNPC",
+    "slot": 55,
+    "offset": 220,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa4d0",
+    "kind": "code",
+    "name": "sub_7AA4D0",
+    "class": "CX2GUNPC",
+    "slot": 56,
+    "offset": 224,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xad4380",
+    "kind": "code",
+    "name": "sub_AD4380",
+    "class": "CKTDGParticleSystem",
+    "slot": 57,
+    "offset": 228,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7812a0",
+    "kind": "code",
+    "name": "sub_7812A0",
+    "class": "CX2GUNPC",
+    "slot": 58,
+    "offset": 232,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xad4380",
+    "kind": "code",
+    "name": "sub_AD4380",
+    "class": "CKTDGParticleSystem",
+    "slot": 59,
+    "offset": 236,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78e9b0",
+    "kind": "code",
+    "name": "sub_78E9B0",
+    "class": "CX2GUNPC",
+    "slot": 60,
+    "offset": 240,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f530",
+    "kind": "code",
+    "name": "sub_77F530",
+    "class": "CX2GameUnit",
+    "slot": 61,
+    "offset": 244,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78ddb0",
+    "kind": "code",
+    "name": "sub_78DDB0",
+    "class": "CX2GUNPC",
+    "slot": 62,
+    "offset": 248,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa380",
+    "kind": "code",
+    "name": "sub_7AA380",
+    "class": "CX2GUNPC",
+    "slot": 63,
+    "offset": 252,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa3a0",
+    "kind": "code",
+    "name": "sub_7AA3A0",
+    "class": "CX2GUNPC",
+    "slot": 64,
+    "offset": 256,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781500",
+    "kind": "code",
+    "name": "sub_781500",
+    "class": "CX2GUNPC",
+    "slot": 65,
+    "offset": 260,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781510",
+    "kind": "code",
+    "name": "sub_781510",
+    "class": "CX2GUNPC",
+    "slot": 66,
+    "offset": 264,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76da90",
+    "kind": "code",
+    "name": "sub_76DA90",
+    "class": "CX2GameUnit",
+    "slot": 67,
+    "offset": 268,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x782ba0",
+    "kind": "code",
+    "name": "sub_782BA0",
+    "class": "CX2GUNPC",
+    "slot": 68,
+    "offset": 272,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa3c0",
+    "kind": "code",
+    "name": "sub_7AA3C0",
+    "class": "CX2GUNPC",
+    "slot": 69,
+    "offset": 276,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781fc0",
+    "kind": "code",
+    "name": "sub_781FC0",
+    "class": "CX2GUNPC",
+    "slot": 70,
+    "offset": 280,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f570",
+    "kind": "code",
+    "name": "sub_77F570",
+    "class": "CX2GameUnit",
+    "slot": 71,
+    "offset": 284,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x785d80",
+    "kind": "code",
+    "name": "sub_785D80",
+    "class": "CX2GUNPC",
+    "slot": 72,
+    "offset": 288,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f560",
+    "kind": "code",
+    "name": "sub_77F560",
+    "class": "CX2GameUnit",
+    "slot": 73,
+    "offset": 292,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f560",
+    "kind": "code",
+    "name": "sub_77F560",
+    "class": "CX2GameUnit",
+    "slot": 74,
+    "offset": 296,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781470",
+    "kind": "code",
+    "name": "sub_781470",
+    "class": "CX2GUNPC",
+    "slot": 75,
+    "offset": 300,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77fb20",
+    "kind": "code",
+    "name": "sub_77FB20",
+    "class": "CX2GameUnit",
+    "slot": 76,
+    "offset": 304,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x784680",
+    "kind": "code",
+    "name": "sub_784680",
+    "class": "CX2GUNPC",
+    "slot": 77,
+    "offset": 308,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f560",
+    "kind": "code",
+    "name": "sub_77F560",
+    "class": "CX2GameUnit",
+    "slot": 78,
+    "offset": 312,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78cf20",
+    "kind": "code",
+    "name": "sub_78CF20",
+    "class": "CX2GUNPC",
+    "slot": 79,
+    "offset": 316,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7766c0",
+    "kind": "code",
+    "name": "sub_7766C0",
+    "class": "CX2GameUnit",
+    "slot": 80,
+    "offset": 320,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c280",
+    "kind": "code",
+    "name": "sub_87C250",
+    "class": "CX2PET",
+    "slot": 81,
+    "offset": 324,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x781050",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUNPC",
+    "slot": 82,
+    "offset": 328,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 83,
+    "offset": 332,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x87c290",
+    "kind": "code",
+    "name": "sub_87C290",
+    "class": "CX2GUNPC",
+    "slot": 84,
+    "offset": 336,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x79e780",
+    "kind": "code",
+    "name": "sub_79E780",
+    "class": "CX2GUNPC",
+    "slot": 85,
+    "offset": 340,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7a0580",
+    "kind": "code",
+    "name": "sub_7A0580",
+    "class": "CX2GUNPC",
+    "slot": 86,
+    "offset": 344,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77b610",
+    "kind": "code",
+    "name": "sub_77B610",
+    "class": "CX2GameUnit",
+    "slot": 87,
+    "offset": 348,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78e200",
+    "kind": "code",
+    "name": "sub_78E200",
+    "class": "CX2GUNPC",
+    "slot": 88,
+    "offset": 352,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 89,
+    "offset": 356,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x77f580",
+    "kind": "code",
+    "name": "sub_77F580",
+    "class": "CX2GameUnit",
+    "slot": 90,
+    "offset": 360,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f580",
+    "kind": "code",
+    "name": "sub_77F580",
+    "class": "CX2GameUnit",
+    "slot": 91,
+    "offset": 364,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x49e110",
+    "kind": "code",
+    "name": "sub_49E0F0",
+    "class": "CKTDGUICheckBox",
+    "slot": 92,
+    "offset": 368,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x772eb0",
+    "kind": "code",
+    "name": "sub_772EB0",
+    "class": "CX2GameUnit",
+    "slot": 93,
+    "offset": 372,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7733b0",
+    "kind": "code",
+    "name": "sub_7733B0",
+    "class": "CX2GameUnit",
+    "slot": 94,
+    "offset": 376,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x773520",
+    "kind": "code",
+    "name": "sub_773520",
+    "class": "CX2GameUnit",
+    "slot": 95,
+    "offset": 380,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x778530",
+    "kind": "code",
+    "name": "sub_778530",
+    "class": "CX2GameUnit",
+    "slot": 96,
+    "offset": 384,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x773a40",
+    "kind": "code",
+    "name": "sub_773A40",
+    "class": "CX2GameUnit",
+    "slot": 97,
+    "offset": 388,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77b9a0",
+    "kind": "code",
+    "name": "sub_77B9A0",
+    "class": "CX2GameUnit",
+    "slot": 98,
+    "offset": 392,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76bd90",
+    "kind": "code",
+    "name": "sub_76BD90",
+    "class": "CX2GameUnit",
+    "slot": 99,
+    "offset": 396,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x782db0",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUNPC",
+    "slot": 100,
+    "offset": 400,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76be90",
+    "kind": "code",
+    "name": "sub_76BE90",
+    "class": "CX2GameUnit",
+    "slot": 101,
+    "offset": 404,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c680",
+    "kind": "code",
+    "name": "sub_87C680",
+    "class": "CX2GUNPC",
+    "slot": 102,
+    "offset": 408,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774f50",
+    "kind": "code",
+    "name": "sub_774F50",
+    "class": "CX2GameUnit",
+    "slot": 103,
+    "offset": 412,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x782b90",
+    "kind": "code",
+    "name": "sub_782B90",
+    "class": "CX2GUNPC",
+    "slot": 104,
+    "offset": 416,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78e680",
+    "kind": "code",
+    "name": "sub_78E680",
+    "class": "CX2GUNPC",
+    "slot": 105,
+    "offset": 420,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x787570",
+    "kind": "code",
+    "name": "sub_787570",
+    "class": "CX2GUNPC",
+    "slot": 106,
+    "offset": 424,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x784800",
+    "kind": "code",
+    "name": "sub_784800",
+    "class": "CX2GUNPC",
+    "slot": 107,
+    "offset": 428,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x771f10",
+    "kind": "code",
+    "name": "sub_771F10",
+    "class": "CX2GameUnit",
+    "slot": 108,
+    "offset": 432,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76cf80",
+    "kind": "code",
+    "name": "sub_76CF80",
+    "class": "CX2GameUnit",
+    "slot": 109,
+    "offset": 436,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7a7cf0",
+    "kind": "code",
+    "name": "sub_7A7CF0",
+    "class": "CX2GUNPC",
+    "slot": 110,
+    "offset": 440,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x792890",
+    "kind": "code",
+    "name": "sub_792890",
+    "class": "CX2GUNPC",
+    "slot": 111,
+    "offset": 444,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7893f0",
+    "kind": "code",
+    "name": "sub_7893F0",
+    "class": "CX2GUNPC",
+    "slot": 112,
+    "offset": 448,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781280",
+    "kind": "code",
+    "name": "sub_781280",
+    "class": "CX2GUNPC",
+    "slot": 113,
+    "offset": 452,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7888f0",
+    "kind": "code",
+    "name": "sub_7888F0",
+    "class": "CX2GUNPC",
+    "slot": 114,
+    "offset": 456,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa430",
+    "kind": "code",
+    "name": "sub_7AA430",
+    "class": "CX2GUNPC",
+    "slot": 115,
+    "offset": 460,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7aa300",
+    "kind": "code",
+    "name": "sub_7AA300",
+    "class": "CX2GUNPC",
+    "slot": 116,
+    "offset": 464,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x79e240",
+    "kind": "code",
+    "name": "sub_79E240",
+    "class": "CX2GUNPC",
+    "slot": 117,
+    "offset": 468,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x781140",
+    "kind": "code",
+    "name": "sub_781140",
+    "class": "CX2GUNPC",
+    "slot": 118,
+    "offset": 472,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78fa50",
+    "kind": "code",
+    "name": "sub_78FA50",
+    "class": "CX2GUNPC",
+    "slot": 119,
+    "offset": 476,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7902c0",
+    "kind": "code",
+    "name": "sub_7902C0",
+    "class": "CX2GUNPC",
+    "slot": 120,
+    "offset": 480,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7a6070",
+    "kind": "code",
+    "name": "sub_7A6070",
+    "class": "CX2GUNPC",
+    "slot": 121,
+    "offset": 484,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78a060",
+    "kind": "code",
+    "name": "sub_78A060",
+    "class": "CX2GUNPC",
+    "slot": 122,
+    "offset": 488,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x782040",
+    "kind": "code",
+    "name": "sub_782040",
+    "class": "CX2GUNPC",
+    "slot": 123,
+    "offset": 492,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7a23f0",
+    "kind": "code",
+    "name": "sub_7A23F0",
+    "class": "CX2GUNPC",
+    "slot": 124,
+    "offset": 496,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x78c720",
+    "kind": "code",
+    "name": "sub_78C720",
+    "class": "CX2GUNPC",
+    "slot": 125,
+    "offset": 500,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x797900",
+    "kind": "code",
+    "name": "sub_797900",
+    "class": "CX2GUNPC",
+    "slot": 126,
+    "offset": 504,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x791430",
+    "kind": "code",
+    "name": "sub_791430",
+    "class": "CX2GUNPC",
+    "slot": 127,
+    "offset": 508,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7a7d40",
+    "kind": "code",
+    "name": "sub_7A7D40",
+    "class": "CX2GUNPC",
+    "slot": 128,
+    "offset": 512,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 129,
+    "offset": 516,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x79d840",
+    "kind": "code",
+    "name": "sub_79D840",
+    "class": "CX2GUNPC",
+    "slot": 130,
+    "offset": 520,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x789f70",
+    "kind": "code",
+    "name": "sub_789F70",
+    "class": "CX2GUNPC",
+    "slot": 131,
+    "offset": 524,
+    "is_func_start": true
+   }
+  ]
+ },
+ "CX2GUUser": {
+  "vftable": "0xbb573c",
+  "slots": [
+   {
+    "addr": "0x8ad810",
+    "kind": "code",
+    "name": "sub_8AD810",
+    "class": "CX2GUUser",
+    "slot": 0,
+    "offset": 0,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a3e80",
+    "kind": "code",
+    "name": "sub_8A3E80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 1,
+    "offset": 4,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87d1c0",
+    "kind": "code",
+    "name": "sub_87D1C0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 2,
+    "offset": 8,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882c40",
+    "kind": "code",
+    "name": "sub_882C40",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 3,
+    "offset": 12,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412370",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 4,
+    "offset": 16,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882f70",
+    "kind": "code",
+    "name": "sub_882F70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 5,
+    "offset": 20,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x883050",
+    "kind": "code",
+    "name": "sub_883050",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 6,
+    "offset": 24,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412380",
+    "kind": "code",
+    "name": "sub_412380",
+    "class": "CKTDGParticleSystem",
+    "slot": 7,
+    "offset": 28,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8869f0",
+    "kind": "code",
+    "name": "sub_8869F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 8,
+    "offset": 32,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x886d80",
+    "kind": "code",
+    "name": "sub_886D80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 9,
+    "offset": 36,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89d440",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 10,
+    "offset": 40,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a07f0",
+    "kind": "code",
+    "name": "sub_8A07F0",
+    "class": "CX2GUUser",
+    "slot": 11,
+    "offset": 44,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x881fb0",
+    "kind": "code",
+    "name": "sub_881FB0",
+    "class": "CX2GUUser",
+    "slot": 12,
+    "offset": 48,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87cf60",
+    "kind": "code",
+    "name": "sub_87CF60",
+    "class": "CX2GUUser",
+    "slot": 13,
+    "offset": 52,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87cfa0",
+    "kind": "code",
+    "name": "sub_87CFA0",
+    "class": "CX2GUUser",
+    "slot": 14,
+    "offset": 56,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882010",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 15,
+    "offset": 60,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f4b0",
+    "kind": "code",
+    "name": "sub_77F4B0",
+    "class": "CX2GameUnit",
+    "slot": 16,
+    "offset": 64,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89f110",
+    "kind": "code",
+    "name": "sub_89F110",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 17,
+    "offset": 68,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8aeec0",
+    "kind": "code",
+    "name": "sub_8AEEC0",
+    "class": "CX2GUUser",
+    "slot": 18,
+    "offset": 72,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8abb40",
+    "kind": "code",
+    "name": "sub_8ABB40",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 19,
+    "offset": 76,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76e8c0",
+    "kind": "code",
+    "name": "sub_76E8C0",
+    "class": "CX2GameUnit",
+    "slot": 20,
+    "offset": 80,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x775320",
+    "kind": "code",
+    "name": "sub_775320",
+    "class": "CX2GameUnit",
+    "slot": 21,
+    "offset": 84,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c9d0",
+    "kind": "code",
+    "name": "sub_87C9D0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 22,
+    "offset": 88,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3410",
+    "kind": "code",
+    "name": "sub_7C3410",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 23,
+    "offset": 92,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x883ec0",
+    "kind": "code",
+    "name": "sub_883EC0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 24,
+    "offset": 96,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87d660",
+    "kind": "code",
+    "name": "sub_87D660",
+    "class": "CX2GUUser",
+    "slot": 25,
+    "offset": 100,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87d700",
+    "kind": "code",
+    "name": "sub_87D700",
+    "class": "CX2GUUser",
+    "slot": 26,
+    "offset": 104,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87da40",
+    "kind": "code",
+    "name": "sub_87DA40",
+    "class": "CX2GUUser",
+    "slot": 27,
+    "offset": 108,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c34b0",
+    "kind": "code",
+    "name": "sub_7C34B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 28,
+    "offset": 112,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3460",
+    "kind": "code",
+    "name": "sub_7C3460",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 29,
+    "offset": 116,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87daa0",
+    "kind": "code",
+    "name": "sub_87DAA0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 30,
+    "offset": 120,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87fe90",
+    "kind": "code",
+    "name": "sub_87FE90",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 31,
+    "offset": 124,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87ff20",
+    "kind": "code",
+    "name": "sub_87FF20",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 32,
+    "offset": 128,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c870",
+    "kind": "code",
+    "name": "sub_87C870",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 33,
+    "offset": 132,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f590",
+    "kind": "code",
+    "name": "sub_77F590",
+    "class": "CX2GameUnit",
+    "slot": 34,
+    "offset": 136,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f610",
+    "kind": "code",
+    "name": "sub_77F610",
+    "class": "CX2GameUnit",
+    "slot": 35,
+    "offset": 140,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3190",
+    "kind": "code",
+    "name": "sub_7C3190",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 36,
+    "offset": 144,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c31b0",
+    "kind": "code",
+    "name": "sub_7C31B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 37,
+    "offset": 148,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c33a0",
+    "kind": "code",
+    "name": "sub_7C33A0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 38,
+    "offset": 152,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x49e110",
+    "kind": "code",
+    "name": "sub_49E0F0",
+    "class": "CKTDGUICheckBox",
+    "slot": 39,
+    "offset": 156,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x7c33c0",
+    "kind": "code",
+    "name": "sub_7C33C0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 40,
+    "offset": 160,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c31c0",
+    "kind": "code",
+    "name": "sub_7C31C0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 41,
+    "offset": 164,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c31f0",
+    "kind": "code",
+    "name": "sub_7C31F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 42,
+    "offset": 168,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3210",
+    "kind": "code",
+    "name": "sub_7C3210",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 43,
+    "offset": 172,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3230",
+    "kind": "code",
+    "name": "sub_7C3230",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 44,
+    "offset": 176,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3250",
+    "kind": "code",
+    "name": "sub_7C3250",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 45,
+    "offset": 180,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3280",
+    "kind": "code",
+    "name": "sub_7C3280",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 46,
+    "offset": 184,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3290",
+    "kind": "code",
+    "name": "sub_7C3290",
+    "class": "CX2GUNPC",
+    "slot": 47,
+    "offset": 188,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c32a0",
+    "kind": "code",
+    "name": "sub_7C32A0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 48,
+    "offset": 192,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f4e0",
+    "kind": "code",
+    "name": "sub_77F4E0",
+    "class": "CX2GameUnit",
+    "slot": 49,
+    "offset": 196,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c32b0",
+    "kind": "code",
+    "name": "sub_7C32B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 50,
+    "offset": 200,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c32e0",
+    "kind": "code",
+    "name": "sub_7C32E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 51,
+    "offset": 204,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3470",
+    "kind": "code",
+    "name": "sub_7C3470",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 52,
+    "offset": 208,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3300",
+    "kind": "code",
+    "name": "sub_7C3300",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 53,
+    "offset": 212,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3310",
+    "kind": "code",
+    "name": "sub_7C3310",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 54,
+    "offset": 216,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3320",
+    "kind": "code",
+    "name": "sub_7C3320",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 55,
+    "offset": 220,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3340",
+    "kind": "code",
+    "name": "sub_7C3340",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 56,
+    "offset": 224,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c3e0",
+    "kind": "code",
+    "name": "sub_87C3E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 57,
+    "offset": 228,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c410",
+    "kind": "code",
+    "name": "sub_87C410",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 58,
+    "offset": 232,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c420",
+    "kind": "code",
+    "name": "sub_87C420",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 59,
+    "offset": 236,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x890780",
+    "kind": "code",
+    "name": "sub_890780",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 60,
+    "offset": 240,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f530",
+    "kind": "code",
+    "name": "sub_77F530",
+    "class": "CX2GameUnit",
+    "slot": 61,
+    "offset": 244,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89d860",
+    "kind": "code",
+    "name": "sub_89D860",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 62,
+    "offset": 248,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3360",
+    "kind": "code",
+    "name": "sub_7C3360",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 63,
+    "offset": 252,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3380",
+    "kind": "code",
+    "name": "sub_7C3380",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 64,
+    "offset": 256,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x886f30",
+    "kind": "code",
+    "name": "sub_886F30",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 65,
+    "offset": 260,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x886f80",
+    "kind": "code",
+    "name": "sub_886F80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 66,
+    "offset": 264,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76da90",
+    "kind": "code",
+    "name": "sub_76DA90",
+    "class": "CX2GameUnit",
+    "slot": 67,
+    "offset": 268,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887190",
+    "kind": "code",
+    "name": "sub_887190",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 68,
+    "offset": 272,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c610",
+    "kind": "code",
+    "name": "sub_87C610",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 69,
+    "offset": 276,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e1e0",
+    "kind": "code",
+    "name": "sub_87E1E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 70,
+    "offset": 280,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f570",
+    "kind": "code",
+    "name": "sub_77F570",
+    "class": "CX2GameUnit",
+    "slot": 71,
+    "offset": 284,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x885430",
+    "kind": "code",
+    "name": "sub_885430",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 72,
+    "offset": 288,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88aa00",
+    "kind": "code",
+    "name": "sub_88AA00",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 73,
+    "offset": 292,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88aa40",
+    "kind": "code",
+    "name": "sub_88AA40",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 74,
+    "offset": 296,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c6e0",
+    "kind": "code",
+    "name": "sub_87C6E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 75,
+    "offset": 300,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77fb20",
+    "kind": "code",
+    "name": "sub_77FB20",
+    "class": "CX2GameUnit",
+    "slot": 76,
+    "offset": 304,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3490",
+    "kind": "code",
+    "name": "sub_7C3490",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 77,
+    "offset": 308,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x886fe0",
+    "kind": "code",
+    "name": "sub_886FE0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 78,
+    "offset": 312,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c97f0",
+    "kind": "code",
+    "name": "sub_7C97F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 79,
+    "offset": 316,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x890a60",
+    "kind": "code",
+    "name": "sub_890A60",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 80,
+    "offset": 320,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c280",
+    "kind": "code",
+    "name": "sub_87C250",
+    "class": "CX2PET",
+    "slot": 81,
+    "offset": 324,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x8a4960",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 82,
+    "offset": 328,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x881f50",
+    "kind": "code",
+    "name": "sub_881F50",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 83,
+    "offset": 332,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c290",
+    "kind": "code",
+    "name": "sub_87C290",
+    "class": "CX2GUNPC",
+    "slot": 84,
+    "offset": 336,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89ecd0",
+    "kind": "code",
+    "name": "sub_89ECD0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 85,
+    "offset": 340,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88f170",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUUser",
+    "slot": 86,
+    "offset": 344,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77b610",
+    "kind": "code",
+    "name": "sub_77B610",
+    "class": "CX2GameUnit",
+    "slot": 87,
+    "offset": 348,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x892ab0",
+    "kind": "code",
+    "name": "sub_892AB0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 88,
+    "offset": 352,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 89,
+    "offset": 356,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x87e230",
+    "kind": "code",
+    "name": "sub_87E230",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 90,
+    "offset": 360,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e4f0",
+    "kind": "code",
+    "name": "sub_87E4F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 91,
+    "offset": 364,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e690",
+    "kind": "code",
+    "name": "sub_87E690",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 92,
+    "offset": 368,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x772eb0",
+    "kind": "code",
+    "name": "sub_772EB0",
+    "class": "CX2GameUnit",
+    "slot": 93,
+    "offset": 372,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7733b0",
+    "kind": "code",
+    "name": "sub_7733B0",
+    "class": "CX2GameUnit",
+    "slot": 94,
+    "offset": 376,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x773520",
+    "kind": "code",
+    "name": "sub_773520",
+    "class": "CX2GameUnit",
+    "slot": 95,
+    "offset": 380,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x778530",
+    "kind": "code",
+    "name": "sub_778530",
+    "class": "CX2GameUnit",
+    "slot": 96,
+    "offset": 384,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x773a40",
+    "kind": "code",
+    "name": "sub_773A40",
+    "class": "CX2GameUnit",
+    "slot": 97,
+    "offset": 388,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77b9a0",
+    "kind": "code",
+    "name": "sub_77B9A0",
+    "class": "CX2GameUnit",
+    "slot": 98,
+    "offset": 392,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76bd90",
+    "kind": "code",
+    "name": "sub_76BD90",
+    "class": "CX2GameUnit",
+    "slot": 99,
+    "offset": 396,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774f10",
+    "kind": "code",
+    "name": "sub_774F10",
+    "class": "CX2GameUnit",
+    "slot": 100,
+    "offset": 400,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76be90",
+    "kind": "code",
+    "name": "sub_76BE90",
+    "class": "CX2GameUnit",
+    "slot": 101,
+    "offset": 404,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c680",
+    "kind": "code",
+    "name": "sub_87C680",
+    "class": "CX2GUNPC",
+    "slot": 102,
+    "offset": 408,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774f50",
+    "kind": "code",
+    "name": "sub_774F50",
+    "class": "CX2GameUnit",
+    "slot": 103,
+    "offset": 412,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x885570",
+    "kind": "code",
+    "name": "sub_885570",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 104,
+    "offset": 416,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88bd10",
+    "kind": "code",
+    "name": "sub_88BD10",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 105,
+    "offset": 420,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8845c0",
+    "kind": "code",
+    "name": "sub_8845C0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 106,
+    "offset": 424,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8800d0",
+    "kind": "code",
+    "name": "sub_8800D0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 107,
+    "offset": 428,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8865a0",
+    "kind": "code",
+    "name": "sub_8865A0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 108,
+    "offset": 432,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x881570",
+    "kind": "code",
+    "name": "sub_881570",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 109,
+    "offset": 436,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882dc0",
+    "kind": "code",
+    "name": "sub_882DC0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 110,
+    "offset": 440,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89f330",
+    "kind": "code",
+    "name": "sub_89F330",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 111,
+    "offset": 444,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3180",
+    "kind": "code",
+    "name": "sub_7C3180",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 112,
+    "offset": 448,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x883740",
+    "kind": "code",
+    "name": "sub_883740",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 113,
+    "offset": 452,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c3b0",
+    "kind": "code",
+    "name": "sub_87C3B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 114,
+    "offset": 456,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x883d70",
+    "kind": "code",
+    "name": "sub_883D70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 115,
+    "offset": 460,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c340",
+    "kind": "code",
+    "name": "sub_87C340",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 116,
+    "offset": 464,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x888020",
+    "kind": "code",
+    "name": "sub_888020",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 117,
+    "offset": 468,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c32f0",
+    "kind": "code",
+    "name": "sub_7C32F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 118,
+    "offset": 472,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3480",
+    "kind": "code",
+    "name": "sub_7C3480",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 119,
+    "offset": 476,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a00a0",
+    "kind": "code",
+    "name": "sub_8A00A0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 120,
+    "offset": 480,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89e220",
+    "kind": "code",
+    "name": "sub_89E220",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 121,
+    "offset": 484,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89e430",
+    "kind": "code",
+    "name": "sub_89E430",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 122,
+    "offset": 488,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c2b0",
+    "kind": "code",
+    "name": "sub_87C2B0",
+    "class": "CX2GUUser",
+    "slot": 123,
+    "offset": 492,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88b510",
+    "kind": "code",
+    "name": "sub_88B510",
+    "class": "CX2GUUser",
+    "slot": 124,
+    "offset": 496,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c300",
+    "kind": "code",
+    "name": "sub_87C300",
+    "class": "CX2GUUser",
+    "slot": 125,
+    "offset": 500,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88b630",
+    "kind": "code",
+    "name": "sub_88B630",
+    "class": "CX2GUUser",
+    "slot": 126,
+    "offset": 504,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 127,
+    "offset": 508,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x87ebe0",
+    "kind": "code",
+    "name": "sub_87EBE0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 128,
+    "offset": 512,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887340",
+    "kind": "code",
+    "name": "sub_887340",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 129,
+    "offset": 516,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x889eb0",
+    "kind": "code",
+    "name": "sub_889EB0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 130,
+    "offset": 520,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8c3260",
+    "kind": "code",
+    "name": "sub_8C3260",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 131,
+    "offset": 524,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87ec20",
+    "kind": "code",
+    "name": "sub_87EC20",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 132,
+    "offset": 528,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8873e0",
+    "kind": "code",
+    "name": "sub_8873E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 133,
+    "offset": 532,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887420",
+    "kind": "code",
+    "name": "sub_887420",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 134,
+    "offset": 536,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x889ff0",
+    "kind": "code",
+    "name": "sub_889FF0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 135,
+    "offset": 540,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c6f0",
+    "kind": "code",
+    "name": "sub_87C6F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 136,
+    "offset": 544,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887420",
+    "kind": "code",
+    "name": "sub_887420",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 137,
+    "offset": 548,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88a080",
+    "kind": "code",
+    "name": "sub_88A080",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 138,
+    "offset": 552,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c750",
+    "kind": "code",
+    "name": "sub_87C750",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 139,
+    "offset": 556,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87ec80",
+    "kind": "code",
+    "name": "sub_87EC80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 140,
+    "offset": 560,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 141,
+    "offset": 564,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 142,
+    "offset": 568,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x87c810",
+    "kind": "code",
+    "name": "sub_87C810",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 143,
+    "offset": 572,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 144,
+    "offset": 576,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x8901e0",
+    "kind": "code",
+    "name": "sub_8901E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 145,
+    "offset": 580,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887ef0",
+    "kind": "code",
+    "name": "sub_887EF0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 146,
+    "offset": 584,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 147,
+    "offset": 588,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x8a4b90",
+    "kind": "code",
+    "name": "sub_8A4B90",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 148,
+    "offset": 592,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8ad840",
+    "kind": "code",
+    "name": "sub_8AD840",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 149,
+    "offset": 596,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a9340",
+    "kind": "code",
+    "name": "sub_8A9340",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 150,
+    "offset": 600,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x895260",
+    "kind": "code",
+    "name": "sub_895260",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 151,
+    "offset": 604,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88fa50",
+    "kind": "code",
+    "name": "sub_88FA50",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 152,
+    "offset": 608,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88a920",
+    "kind": "code",
+    "name": "sub_88A920",
+    "class": "CX2GUUser",
+    "slot": 153,
+    "offset": 612,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88a990",
+    "kind": "code",
+    "name": "sub_88A990",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 154,
+    "offset": 616,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88ba90",
+    "kind": "code",
+    "name": "sub_88BA90",
+    "class": "CX2GUUser",
+    "slot": 155,
+    "offset": 620,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 156,
+    "offset": 624,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 157,
+    "offset": 628,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x8953e0",
+    "kind": "code",
+    "name": "sub_8953E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 158,
+    "offset": 632,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x895770",
+    "kind": "code",
+    "name": "sub_895770",
+    "class": "CX2GUUser",
+    "slot": 159,
+    "offset": 636,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a5510",
+    "kind": "code",
+    "name": "sub_8A5510",
+    "class": "CX2GUUser",
+    "slot": 160,
+    "offset": 640,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x896b20",
+    "kind": "code",
+    "name": "sub_896B20",
+    "class": "CX2GUUser",
+    "slot": 161,
+    "offset": 644,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x897700",
+    "kind": "code",
+    "name": "sub_897700",
+    "class": "CX2GUUser",
+    "slot": 162,
+    "offset": 648,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88bf70",
+    "kind": "code",
+    "name": "sub_88BF70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 163,
+    "offset": 652,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87dcb0",
+    "kind": "code",
+    "name": "sub_87DCB0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 164,
+    "offset": 656,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c470",
+    "kind": "code",
+    "name": "sub_87C470",
+    "class": "CX2GUUser",
+    "slot": 165,
+    "offset": 660,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8901f0",
+    "kind": "code",
+    "name": "sub_8901F0",
+    "class": "CX2GUUser",
+    "slot": 166,
+    "offset": 664,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882330",
+    "kind": "code",
+    "name": "sub_882330",
+    "class": "CX2GUUser",
+    "slot": 167,
+    "offset": 668,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8815b0",
+    "kind": "code",
+    "name": "sub_8815B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 168,
+    "offset": 672,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a13f0",
+    "kind": "code",
+    "name": "sub_8A13F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 169,
+    "offset": 676,
+    "is_func_start": true
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 170,
+    "offset": 680,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 171,
+    "offset": 684,
+    "is_func_start": false
+   },
+   {
+    "addr": "0xa9a6a4",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 172,
+    "offset": 688,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x87e060",
+    "kind": "code",
+    "name": "sub_87E060",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 173,
+    "offset": 692,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88aa80",
+    "kind": "code",
+    "name": "sub_88AA80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 174,
+    "offset": 696,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e4b0",
+    "kind": "code",
+    "name": "sub_87E4B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 175,
+    "offset": 700,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88ad70",
+    "kind": "code",
+    "name": "sub_88AD70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 176,
+    "offset": 704,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x660045",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 177,
+    "offset": 708,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x650066",
+    "kind": "code",
+    "name": "sub_650010",
+    "class": "CX2LocalMapUI",
+    "slot": 178,
+    "offset": 712,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x740063",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 179,
+    "offset": 716,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x650053",
+    "kind": "code",
+    "name": "sub_650010",
+    "class": "CX2LocalMapUI",
+    "slot": 180,
+    "offset": 720,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x5f0074",
+    "kind": "code",
+    "name": "sub_5EE3C0",
+    "class": "KThreadManager",
+    "slot": 181,
+    "offset": 724,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x650052",
+    "kind": "code",
+    "name": "sub_650010",
+    "class": "CX2LocalMapUI",
+    "slot": 182,
+    "offset": 728,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x61006e",
+    "kind": "code",
+    "name": "sub_60FF10",
+    "class": "std",
+    "slot": 183,
+    "offset": 732,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x53005f",
+    "kind": "code",
+    "name": "sub_52FFE0",
+    "class": "CX2Game",
+    "slot": 184,
+    "offset": 736,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x690074",
+    "kind": "code",
+    "name": "sub_68FC60",
+    "class": "CX2NoviceGuide",
+    "slot": 185,
+    "offset": 740,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x6d0067",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 186,
+    "offset": 744,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x5f0061",
+    "kind": "code",
+    "name": "sub_5EE3C0",
+    "class": "KThreadManager",
+    "slot": 187,
+    "offset": 748,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x730055",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 188,
+    "offset": 752,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x720065",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 189,
+    "offset": 756,
+    "is_func_start": false
+   }
+  ]
+ },
+ "CX2GUElsword_SwordMan": {
+  "vftable": "0xb9cacc",
+  "slots": [
+   {
+    "addr": "0x7c3170",
+    "kind": "code",
+    "name": "sub_7C3170",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 0,
+    "offset": 0,
+    "is_func_start": true
+   }
+  ]
+ },
+ "CX2GUElsword_SwordMan2": {
+  "vftable": "0xb9cad4",
+  "slots": [
+   {
+    "addr": "0x7c9f60",
+    "kind": "code",
+    "name": "sub_7C9F60",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 0,
+    "offset": 0,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a3e80",
+    "kind": "code",
+    "name": "sub_8A3E80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 1,
+    "offset": 4,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87d1c0",
+    "kind": "code",
+    "name": "sub_87D1C0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 2,
+    "offset": 8,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882c40",
+    "kind": "code",
+    "name": "sub_882C40",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 3,
+    "offset": 12,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412370",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 4,
+    "offset": 16,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882f70",
+    "kind": "code",
+    "name": "sub_882F70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 5,
+    "offset": 20,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x883050",
+    "kind": "code",
+    "name": "sub_883050",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 6,
+    "offset": 24,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x412380",
+    "kind": "code",
+    "name": "sub_412380",
+    "class": "CKTDGParticleSystem",
+    "slot": 7,
+    "offset": 28,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8869f0",
+    "kind": "code",
+    "name": "sub_8869F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 8,
+    "offset": 32,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x886d80",
+    "kind": "code",
+    "name": "sub_886D80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 9,
+    "offset": 36,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89d440",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 10,
+    "offset": 40,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3520",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 11,
+    "offset": 44,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x83ccd0",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 12,
+    "offset": 48,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7b53e0",
+    "kind": "code",
+    "name": "sub_7B53E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 13,
+    "offset": 52,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7b5410",
+    "kind": "code",
+    "name": "sub_7B5410",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 14,
+    "offset": 56,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882010",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 15,
+    "offset": 60,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f4b0",
+    "kind": "code",
+    "name": "sub_77F4B0",
+    "class": "CX2GameUnit",
+    "slot": 16,
+    "offset": 64,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89f110",
+    "kind": "code",
+    "name": "sub_89F110",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 17,
+    "offset": 68,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7b43f0",
+    "kind": "code",
+    "name": "sub_7B43F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 18,
+    "offset": 72,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8abb40",
+    "kind": "code",
+    "name": "sub_8ABB40",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 19,
+    "offset": 76,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76e8c0",
+    "kind": "code",
+    "name": "sub_76E8C0",
+    "class": "CX2GameUnit",
+    "slot": 20,
+    "offset": 80,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x775320",
+    "kind": "code",
+    "name": "sub_775320",
+    "class": "CX2GameUnit",
+    "slot": 21,
+    "offset": 84,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c9d0",
+    "kind": "code",
+    "name": "sub_87C9D0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 22,
+    "offset": 88,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3410",
+    "kind": "code",
+    "name": "sub_7C3410",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 23,
+    "offset": 92,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x883ec0",
+    "kind": "code",
+    "name": "sub_883EC0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 24,
+    "offset": 96,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x83cca0",
+    "kind": "code",
+    "name": "sub_83CCA0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 25,
+    "offset": 100,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7b51d0",
+    "kind": "code",
+    "name": "sub_7B51D0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 26,
+    "offset": 104,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7f8ef0",
+    "kind": "code",
+    "name": "sub_7F8EF0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 27,
+    "offset": 108,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c34b0",
+    "kind": "code",
+    "name": "sub_7C34B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 28,
+    "offset": 112,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3460",
+    "kind": "code",
+    "name": "sub_7C3460",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 29,
+    "offset": 116,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87daa0",
+    "kind": "code",
+    "name": "sub_87DAA0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 30,
+    "offset": 120,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87fe90",
+    "kind": "code",
+    "name": "sub_87FE90",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 31,
+    "offset": 124,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87ff20",
+    "kind": "code",
+    "name": "sub_87FF20",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 32,
+    "offset": 128,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c870",
+    "kind": "code",
+    "name": "sub_87C870",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 33,
+    "offset": 132,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f590",
+    "kind": "code",
+    "name": "sub_77F590",
+    "class": "CX2GameUnit",
+    "slot": 34,
+    "offset": 136,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f610",
+    "kind": "code",
+    "name": "sub_77F610",
+    "class": "CX2GameUnit",
+    "slot": 35,
+    "offset": 140,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3190",
+    "kind": "code",
+    "name": "sub_7C3190",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 36,
+    "offset": 144,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c31b0",
+    "kind": "code",
+    "name": "sub_7C31B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 37,
+    "offset": 148,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c33a0",
+    "kind": "code",
+    "name": "sub_7C33A0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 38,
+    "offset": 152,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x49e110",
+    "kind": "code",
+    "name": "sub_49E0F0",
+    "class": "CKTDGUICheckBox",
+    "slot": 39,
+    "offset": 156,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x7c33c0",
+    "kind": "code",
+    "name": "sub_7C33C0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 40,
+    "offset": 160,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c31c0",
+    "kind": "code",
+    "name": "sub_7C31C0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 41,
+    "offset": 164,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c31f0",
+    "kind": "code",
+    "name": "sub_7C31F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 42,
+    "offset": 168,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3210",
+    "kind": "code",
+    "name": "sub_7C3210",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 43,
+    "offset": 172,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3230",
+    "kind": "code",
+    "name": "sub_7C3230",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 44,
+    "offset": 176,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3250",
+    "kind": "code",
+    "name": "sub_7C3250",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 45,
+    "offset": 180,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3280",
+    "kind": "code",
+    "name": "sub_7C3280",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 46,
+    "offset": 184,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3290",
+    "kind": "code",
+    "name": "sub_7C3290",
+    "class": "CX2GUNPC",
+    "slot": 47,
+    "offset": 188,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c32a0",
+    "kind": "code",
+    "name": "sub_7C32A0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 48,
+    "offset": 192,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f4e0",
+    "kind": "code",
+    "name": "sub_77F4E0",
+    "class": "CX2GameUnit",
+    "slot": 49,
+    "offset": 196,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c32b0",
+    "kind": "code",
+    "name": "sub_7C32B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 50,
+    "offset": 200,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c32e0",
+    "kind": "code",
+    "name": "sub_7C32E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 51,
+    "offset": 204,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3470",
+    "kind": "code",
+    "name": "sub_7C3470",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 52,
+    "offset": 208,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3300",
+    "kind": "code",
+    "name": "sub_7C3300",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 53,
+    "offset": 212,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3310",
+    "kind": "code",
+    "name": "sub_7C3310",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 54,
+    "offset": 216,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3320",
+    "kind": "code",
+    "name": "sub_7C3320",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 55,
+    "offset": 220,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3340",
+    "kind": "code",
+    "name": "sub_7C3340",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 56,
+    "offset": 224,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c3e0",
+    "kind": "code",
+    "name": "sub_87C3E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 57,
+    "offset": 228,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c410",
+    "kind": "code",
+    "name": "sub_87C410",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 58,
+    "offset": 232,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c420",
+    "kind": "code",
+    "name": "sub_87C420",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 59,
+    "offset": 236,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x890780",
+    "kind": "code",
+    "name": "sub_890780",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 60,
+    "offset": 240,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f530",
+    "kind": "code",
+    "name": "sub_77F530",
+    "class": "CX2GameUnit",
+    "slot": 61,
+    "offset": 244,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89d860",
+    "kind": "code",
+    "name": "sub_89D860",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 62,
+    "offset": 248,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3360",
+    "kind": "code",
+    "name": "sub_7C3360",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 63,
+    "offset": 252,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3380",
+    "kind": "code",
+    "name": "sub_7C3380",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 64,
+    "offset": 256,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x886f30",
+    "kind": "code",
+    "name": "sub_886F30",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 65,
+    "offset": 260,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x886f80",
+    "kind": "code",
+    "name": "sub_886F80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 66,
+    "offset": 264,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76da90",
+    "kind": "code",
+    "name": "sub_76DA90",
+    "class": "CX2GameUnit",
+    "slot": 67,
+    "offset": 268,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887190",
+    "kind": "code",
+    "name": "sub_887190",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 68,
+    "offset": 272,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c610",
+    "kind": "code",
+    "name": "sub_87C610",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 69,
+    "offset": 276,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e1e0",
+    "kind": "code",
+    "name": "sub_87E1E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 70,
+    "offset": 280,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77f570",
+    "kind": "code",
+    "name": "sub_77F570",
+    "class": "CX2GameUnit",
+    "slot": 71,
+    "offset": 284,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x885430",
+    "kind": "code",
+    "name": "sub_885430",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 72,
+    "offset": 288,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88aa00",
+    "kind": "code",
+    "name": "sub_88AA00",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 73,
+    "offset": 292,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88aa40",
+    "kind": "code",
+    "name": "sub_88AA40",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 74,
+    "offset": 296,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c6e0",
+    "kind": "code",
+    "name": "sub_87C6E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 75,
+    "offset": 300,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77fb20",
+    "kind": "code",
+    "name": "sub_77FB20",
+    "class": "CX2GameUnit",
+    "slot": 76,
+    "offset": 304,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3490",
+    "kind": "code",
+    "name": "sub_7C3490",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 77,
+    "offset": 308,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x886fe0",
+    "kind": "code",
+    "name": "sub_886FE0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 78,
+    "offset": 312,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c97f0",
+    "kind": "code",
+    "name": "sub_7C97F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 79,
+    "offset": 316,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x890a60",
+    "kind": "code",
+    "name": "sub_890A60",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 80,
+    "offset": 320,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c280",
+    "kind": "code",
+    "name": "sub_87C250",
+    "class": "CX2PET",
+    "slot": 81,
+    "offset": 324,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x8a4960",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 82,
+    "offset": 328,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x881f50",
+    "kind": "code",
+    "name": "sub_881F50",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 83,
+    "offset": 332,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c290",
+    "kind": "code",
+    "name": "sub_87C290",
+    "class": "CX2GUNPC",
+    "slot": 84,
+    "offset": 336,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89ecd0",
+    "kind": "code",
+    "name": "sub_89ECD0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 85,
+    "offset": 340,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7b5210",
+    "kind": "code",
+    "name": null,
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 86,
+    "offset": 344,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77b610",
+    "kind": "code",
+    "name": "sub_77B610",
+    "class": "CX2GameUnit",
+    "slot": 87,
+    "offset": 348,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x892ab0",
+    "kind": "code",
+    "name": "sub_892AB0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 88,
+    "offset": 352,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 89,
+    "offset": 356,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x87e230",
+    "kind": "code",
+    "name": "sub_87E230",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 90,
+    "offset": 360,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e4f0",
+    "kind": "code",
+    "name": "sub_87E4F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 91,
+    "offset": 364,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e690",
+    "kind": "code",
+    "name": "sub_87E690",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 92,
+    "offset": 368,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x772eb0",
+    "kind": "code",
+    "name": "sub_772EB0",
+    "class": "CX2GameUnit",
+    "slot": 93,
+    "offset": 372,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7733b0",
+    "kind": "code",
+    "name": "sub_7733B0",
+    "class": "CX2GameUnit",
+    "slot": 94,
+    "offset": 376,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x773520",
+    "kind": "code",
+    "name": "sub_773520",
+    "class": "CX2GameUnit",
+    "slot": 95,
+    "offset": 380,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x778530",
+    "kind": "code",
+    "name": "sub_778530",
+    "class": "CX2GameUnit",
+    "slot": 96,
+    "offset": 384,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x773a40",
+    "kind": "code",
+    "name": "sub_773A40",
+    "class": "CX2GameUnit",
+    "slot": 97,
+    "offset": 388,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x77b9a0",
+    "kind": "code",
+    "name": "sub_77B9A0",
+    "class": "CX2GameUnit",
+    "slot": 98,
+    "offset": 392,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76bd90",
+    "kind": "code",
+    "name": "sub_76BD90",
+    "class": "CX2GameUnit",
+    "slot": 99,
+    "offset": 396,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774f10",
+    "kind": "code",
+    "name": "sub_774F10",
+    "class": "CX2GameUnit",
+    "slot": 100,
+    "offset": 400,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x76be90",
+    "kind": "code",
+    "name": "sub_76BE90",
+    "class": "CX2GameUnit",
+    "slot": 101,
+    "offset": 404,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c680",
+    "kind": "code",
+    "name": "sub_87C680",
+    "class": "CX2GUNPC",
+    "slot": 102,
+    "offset": 408,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x774f50",
+    "kind": "code",
+    "name": "sub_774F50",
+    "class": "CX2GameUnit",
+    "slot": 103,
+    "offset": 412,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x885570",
+    "kind": "code",
+    "name": "sub_885570",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 104,
+    "offset": 416,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88bd10",
+    "kind": "code",
+    "name": "sub_88BD10",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 105,
+    "offset": 420,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8845c0",
+    "kind": "code",
+    "name": "sub_8845C0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 106,
+    "offset": 424,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8800d0",
+    "kind": "code",
+    "name": "sub_8800D0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 107,
+    "offset": 428,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8865a0",
+    "kind": "code",
+    "name": "sub_8865A0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 108,
+    "offset": 432,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x881570",
+    "kind": "code",
+    "name": "sub_881570",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 109,
+    "offset": 436,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x882dc0",
+    "kind": "code",
+    "name": "sub_882DC0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 110,
+    "offset": 440,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89f330",
+    "kind": "code",
+    "name": "sub_89F330",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 111,
+    "offset": 444,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3180",
+    "kind": "code",
+    "name": "sub_7C3180",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 112,
+    "offset": 448,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x883740",
+    "kind": "code",
+    "name": "sub_883740",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 113,
+    "offset": 452,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c3b0",
+    "kind": "code",
+    "name": "sub_87C3B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 114,
+    "offset": 456,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x883d70",
+    "kind": "code",
+    "name": "sub_883D70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 115,
+    "offset": 460,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c340",
+    "kind": "code",
+    "name": "sub_87C340",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 116,
+    "offset": 464,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x888020",
+    "kind": "code",
+    "name": "sub_888020",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 117,
+    "offset": 468,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c32f0",
+    "kind": "code",
+    "name": "sub_7C32F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 118,
+    "offset": 472,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3480",
+    "kind": "code",
+    "name": "sub_7C3480",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 119,
+    "offset": 476,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a00a0",
+    "kind": "code",
+    "name": "sub_8A00A0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 120,
+    "offset": 480,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89e220",
+    "kind": "code",
+    "name": "sub_89E220",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 121,
+    "offset": 484,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x89e430",
+    "kind": "code",
+    "name": "sub_89E430",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 122,
+    "offset": 488,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7b4410",
+    "kind": "code",
+    "name": "sub_7B4410",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 123,
+    "offset": 492,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x82c580",
+    "kind": "code",
+    "name": "sub_82C580",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 124,
+    "offset": 496,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7b4430",
+    "kind": "code",
+    "name": "sub_7B4430",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 125,
+    "offset": 500,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c39e0",
+    "kind": "code",
+    "name": "sub_7C39E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 126,
+    "offset": 504,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7b5390",
+    "kind": "code",
+    "name": "sub_7B5390",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 127,
+    "offset": 508,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87ebe0",
+    "kind": "code",
+    "name": "sub_87EBE0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 128,
+    "offset": 512,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887340",
+    "kind": "code",
+    "name": "sub_887340",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 129,
+    "offset": 516,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x889eb0",
+    "kind": "code",
+    "name": "sub_889EB0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 130,
+    "offset": 520,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8c3260",
+    "kind": "code",
+    "name": "sub_8C3260",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 131,
+    "offset": 524,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87ec20",
+    "kind": "code",
+    "name": "sub_87EC20",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 132,
+    "offset": 528,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8873e0",
+    "kind": "code",
+    "name": "sub_8873E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 133,
+    "offset": 532,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887420",
+    "kind": "code",
+    "name": "sub_887420",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 134,
+    "offset": 536,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x889ff0",
+    "kind": "code",
+    "name": "sub_889FF0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 135,
+    "offset": 540,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c6f0",
+    "kind": "code",
+    "name": "sub_87C6F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 136,
+    "offset": 544,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887420",
+    "kind": "code",
+    "name": "sub_887420",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 137,
+    "offset": 548,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88a080",
+    "kind": "code",
+    "name": "sub_88A080",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 138,
+    "offset": 552,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c750",
+    "kind": "code",
+    "name": "sub_87C750",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 139,
+    "offset": 556,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87ec80",
+    "kind": "code",
+    "name": "sub_87EC80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 140,
+    "offset": 560,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x466790",
+    "kind": "code",
+    "name": "sub_466760",
+    "class": "CKTDXDeviceXET",
+    "slot": 141,
+    "offset": 564,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x7c04e0",
+    "kind": "code",
+    "name": "sub_7C04E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 142,
+    "offset": 568,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87c810",
+    "kind": "code",
+    "name": "sub_87C810",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 143,
+    "offset": 572,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c1b70",
+    "kind": "code",
+    "name": "sub_7C1B70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 144,
+    "offset": 576,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8901e0",
+    "kind": "code",
+    "name": "sub_8901E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 145,
+    "offset": 580,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x887ef0",
+    "kind": "code",
+    "name": "sub_887EF0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 146,
+    "offset": 584,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3800",
+    "kind": "code",
+    "name": "sub_7C3800",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 147,
+    "offset": 588,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a4b90",
+    "kind": "code",
+    "name": "sub_8A4B90",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 148,
+    "offset": 592,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8ad840",
+    "kind": "code",
+    "name": "sub_8AD840",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 149,
+    "offset": 596,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a9340",
+    "kind": "code",
+    "name": "sub_8A9340",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 150,
+    "offset": 600,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x895260",
+    "kind": "code",
+    "name": "sub_895260",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 151,
+    "offset": 604,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88fa50",
+    "kind": "code",
+    "name": "sub_88FA50",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 152,
+    "offset": 608,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7cfbe0",
+    "kind": "code",
+    "name": "sub_7CFBE0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 153,
+    "offset": 612,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88a990",
+    "kind": "code",
+    "name": "sub_88A990",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 154,
+    "offset": 616,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3580",
+    "kind": "code",
+    "name": "sub_7C3580",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 155,
+    "offset": 620,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7d16d0",
+    "kind": "code",
+    "name": "sub_7D16D0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 156,
+    "offset": 624,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7d1440",
+    "kind": "code",
+    "name": "sub_7D1440",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 157,
+    "offset": 628,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8953e0",
+    "kind": "code",
+    "name": "sub_8953E0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 158,
+    "offset": 632,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7d3020",
+    "kind": "code",
+    "name": "sub_7D2FF0",
+    "class": "CX2GUArme_VioletMage",
+    "slot": 159,
+    "offset": 636,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x7b5450",
+    "kind": "code",
+    "name": "sub_7B5450",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 160,
+    "offset": 640,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x81bf10",
+    "kind": "code",
+    "name": "sub_81BF10",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 161,
+    "offset": 644,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c3b70",
+    "kind": "code",
+    "name": "sub_7C3B70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 162,
+    "offset": 648,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88bf70",
+    "kind": "code",
+    "name": "sub_88BF70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 163,
+    "offset": 652,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87dcb0",
+    "kind": "code",
+    "name": "sub_87DCB0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 164,
+    "offset": 656,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7f8f50",
+    "kind": "code",
+    "name": "sub_7F8F30",
+    "class": "CX2GULire_ElvenRanger",
+    "slot": 165,
+    "offset": 660,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x81bf90",
+    "kind": "code",
+    "name": "sub_81BF10",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 166,
+    "offset": 664,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x7b5510",
+    "kind": "code",
+    "name": "sub_7B5510",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 167,
+    "offset": 668,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8815b0",
+    "kind": "code",
+    "name": "sub_8815B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 168,
+    "offset": 672,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x8a13f0",
+    "kind": "code",
+    "name": "sub_8A13F0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 169,
+    "offset": 676,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c9a10",
+    "kind": "code",
+    "name": "sub_7C9A10",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 170,
+    "offset": 680,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c9d00",
+    "kind": "code",
+    "name": "sub_7C9D00",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 171,
+    "offset": 684,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x7c0dc0",
+    "kind": "code",
+    "name": "sub_7C0DC0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 172,
+    "offset": 688,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e060",
+    "kind": "code",
+    "name": "sub_87E060",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 173,
+    "offset": 692,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88aa80",
+    "kind": "code",
+    "name": "sub_88AA80",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 174,
+    "offset": 696,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x87e4b0",
+    "kind": "code",
+    "name": "sub_87E4B0",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 175,
+    "offset": 700,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x88ad70",
+    "kind": "code",
+    "name": "sub_88AD70",
+    "class": "CX2GUElsword_SwordMan",
+    "slot": 176,
+    "offset": 704,
+    "is_func_start": true
+   },
+   {
+    "addr": "0x4c0045",
+    "kind": "code",
+    "name": "sub_4BF170",
+    "class": "CX2EventScene",
+    "slot": 177,
+    "offset": 708,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x570053",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 178,
+    "offset": 712,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x52004f",
+    "kind": "code",
+    "name": "sub_51FBB0",
+    "class": null,
+    "slot": 179,
+    "offset": 716,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x5f0044",
+    "kind": "code",
+    "name": "sub_5EE3C0",
+    "class": "KThreadManager",
+    "slot": 180,
+    "offset": 720,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x550052",
+    "kind": "code",
+    "name": "sub_550020",
+    "class": "KUserProxy",
+    "slot": 181,
+    "offset": 724,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x45004e",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 182,
+    "offset": 728,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x53005f",
+    "kind": "code",
+    "name": "sub_52FFE0",
+    "class": "CX2Game",
+    "slot": 183,
+    "offset": 732,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x41004c",
+    "kind": "code",
+    "name": "sub_410010",
+    "class": "CX2GameOption",
+    "slot": 184,
+    "offset": 736,
+    "is_func_start": false
+   },
+   {
+    "addr": "0x450059",
+    "kind": "code",
+    "name": null,
+    "class": null,
+    "slot": 185,
+    "offset": 740,
+    "is_func_start": false
+   }
+  ]
+ }
+}

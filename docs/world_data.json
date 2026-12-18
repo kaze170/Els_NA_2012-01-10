@@ -1,0 +1,3282 @@
+{
+ "files": [
+  {
+   "file": "data040/WorldData.lua",
+   "seconds": 0.01,
+   "calls": {
+    "g_pWorldManager.AddWorldData": [
+     [
+      {
+       "worldID": 49,
+       "worldName": "WI_SQUARE",
+       "dataFileName": "square.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 27,
+       "worldName": "WI_TUTORIAL",
+       "dataFileName": "ElTutorial.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 279,
+       "worldName": "WI_EVE_TUTORIAL",
+       "dataFileName": "EveTutorial.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 84,
+       "worldName": "WI_MONSTER_TEST_WORLD",
+       "dataFileName": "MonsterTestWorld.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 155,
+       "worldName": "WI_WORLDTOOL_DEFAULT",
+       "dataFileName": "World_WorldTool_Default.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 98,
+       "worldName": "WI_TRAINING_CENTER_STAGE1",
+       "dataFileName": "TrainingCenter_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 99,
+       "worldName": "WI_TRAINING_CENTER_STAGE2",
+       "dataFileName": "TrainingCenter_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 100,
+       "worldName": "WI_TRAINING_CENTER_STAGE3",
+       "dataFileName": "TrainingCenter_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 101,
+       "worldName": "WI_TRAINING_CENTER_STAGE4",
+       "dataFileName": "TrainingCenter_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 254,
+       "worldName": "WI_TRAINING_CENTER_FREESTAGE",
+       "dataFileName": "TrainingCenter_FreeStage.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 258,
+       "worldName": "WI_VILLAGE_RUBEN",
+       "dataFileName": "ruben_village.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 263,
+       "worldName": "WI_VILLAGE_ELDER",
+       "dataFileName": "Elder_village.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 262,
+       "worldName": "WI_VILLAGE_BESMA",
+       "dataFileName": "Besma_Village.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 265,
+       "worldName": "WI_VILLAGE_ALTERA",
+       "dataFileName": "Altera_Village.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 259,
+       "worldName": "WI_DUNGEON_GATE_RUBEN",
+       "dataFileName": "Ruben_Dungeon_Gate_S.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 264,
+       "worldName": "WI_DUNGEON_GATE_ELDER",
+       "dataFileName": "Elder_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 266,
+       "worldName": "WI_DUNGEON_GATE_BESMA",
+       "dataFileName": "Besma_Altera_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 267,
+       "worldName": "WI_DUNGEON_GATE_ALTERA",
+       "dataFileName": "Altera_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 268,
+       "worldName": "WI_DUNGEON_GATE_PEITA",
+       "dataFileName": "Besma_Peita_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 326,
+       "worldName": "WI_VILLAGE_VELDER",
+       "dataFileName": "Velder_village.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 327,
+       "worldName": "WI_DUNGEON_GATE_VELDER",
+       "dataFileName": "Velder_DG.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 417,
+       "worldName": "WI_VILLAGE_HAMEL",
+       "dataFileName": "Village_Hamel.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 418,
+       "worldName": "WI_DUNGEON_GATE_HAMEL",
+       "dataFileName": "Hamel_DG.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 28,
+       "worldName": "WI_NOVICE_FOREST_STAGE1",
+       "dataFileName": "El_Forest_Gate_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 29,
+       "worldName": "WI_NOVICE_FOREST_STAGE2",
+       "dataFileName": "El_Forest_Gate_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 1,
+       "worldName": "ElTreeDown",
+       "dataFileName": "ElTreeDown.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 2,
+       "worldName": "TreeOfLightTop",
+       "dataFileName": "Ruben_El_Tree_Stage_Pvp.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 253,
+       "worldName": "WI_EL_FOREST_MAIN_STAGE1",
+       "dataFileName": "El_Forest_Main_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 3,
+       "worldName": "WI_EL_FOREST_MAIN_STAGE2",
+       "dataFileName": "El_Forest_Main_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 4,
+       "worldName": "WI_EL_FOREST_MAIN_STAGE3",
+       "dataFileName": "El_Forest_Main_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 5,
+       "worldName": "WI_EL_FOREST_MAIN_STAGE4",
+       "dataFileName": "El_Forest_Main_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 12,
+       "worldName": "WI_EL_FOREST_WEST_STAGE1",
+       "dataFileName": "El_Forest_West_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 15,
+       "worldName": "WI_EL_FOREST_WEST_STAGE1_1",
+       "dataFileName": "El_Forest_West_Stage1-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 13,
+       "worldName": "WI_EL_FOREST_WEST_STAGE2",
+       "dataFileName": "El_Forest_West_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 16,
+       "worldName": "WI_EL_FOREST_WEST_STAGE2_1",
+       "dataFileName": "El_Forest_West_Stage2-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 14,
+       "worldName": "WI_EL_FOREST_WEST_STAGE3",
+       "dataFileName": "El_Forest_West_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 17,
+       "worldName": "WI_EL_FOREST_MAIN_STAGE2_1",
+       "dataFileName": "El_Forest_Main_Stage2-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 18,
+       "worldName": "WI_EL_FOREST_MAIN_STAGE3_1",
+       "dataFileName": "El_Forest_Main_Stage3-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 40,
+       "worldName": "WI_EL_FOREST_EXTRA_STAGE1",
+       "dataFileName": "El_Forest_Extra_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 41,
+       "worldName": "WI_EL_FOREST_EXTRA_STAGE2",
+       "dataFileName": "El_Forest_Extra_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 42,
+       "worldName": "WI_EL_FOREST_EXTRA_STAGE3",
+       "dataFileName": "El_Forest_Extra_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 43,
+       "worldName": "WI_EL_FOREST_EXTRA_STAGE4",
+       "dataFileName": "El_Forest_Extra_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 44,
+       "worldName": "WI_EL_FOREST_EXTRA_CAVE_STAGE1",
+       "dataFileName": "El_Forest_Extra_Cave_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 45,
+       "worldName": "WI_EL_FOREST_EXTRA_CAVE_STAGE2",
+       "dataFileName": "El_Forest_Extra_Cave_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 46,
+       "worldName": "WI_EL_FOREST_EXTRA_CAVE_STAGE3",
+       "dataFileName": "El_Forest_Extra_Cave_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 47,
+       "worldName": "WI_EL_FOREST_EXTRA_CAVE_STAGE4",
+       "dataFileName": "El_Forest_Extra_Cave_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 48,
+       "worldName": "WI_EL_FOREST_EXTRA_CAVE_STAGE5",
+       "dataFileName": "El_Forest_Extra_Cave_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 19,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE1",
+       "dataFileName": "El_Forest_North_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 20,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE1_1",
+       "dataFileName": "El_Forest_North_Stage1-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 21,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE1_1B",
+       "dataFileName": "El_Forest_North_Stage1-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 22,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE2",
+       "dataFileName": "El_Forest_North_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 23,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE2B",
+       "dataFileName": "El_Forest_North_Stage2B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 24,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE2_1",
+       "dataFileName": "El_Forest_North_Stage2-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 25,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE2_1B",
+       "dataFileName": "El_Forest_North_Stage2-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 26,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE3",
+       "dataFileName": "El_Forest_North_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 60,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE1_1B_MIRROR",
+       "dataFileName": "El_Forest_North_Stage1-1B_Mirror.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 61,
+       "worldName": "WI_EL_FOREST_NORTH_STAGE2_1_MIRROR",
+       "dataFileName": "El_Forest_North_Stage2-1_Mirror.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 30,
+       "worldName": "WI_ELDER_BENDERS_CAVE_STAGE1",
+       "dataFileName": "Elder_Benders_Cave_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 31,
+       "worldName": "WI_ELDER_BENDERS_CAVE_STAGE1_1",
+       "dataFileName": "Elder_Benders_Cave_Stage1-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 32,
+       "worldName": "WI_ELDER_BENDERS_CAVE_STAGE2",
+       "dataFileName": "Elder_Benders_Cave_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 33,
+       "worldName": "WI_ELDER_BENDERS_CAVE_STAGE2_1",
+       "dataFileName": "Elder_Benders_Cave_Stage2-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 34,
+       "worldName": "WI_ELDER_BENDERS_CAVE_STAGE3",
+       "dataFileName": "Elder_Benders_Cave_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 35,
+       "worldName": "WI_ELDER_NATURE_CAVE_STAGE1",
+       "dataFileName": "Elder_Nature_Cave_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 36,
+       "worldName": "WI_ELDER_NATURE_CAVE_STAGE1_1",
+       "dataFileName": "Elder_Nature_Cave_Stage1-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 37,
+       "worldName": "WI_ELDER_NATURE_CAVE_STAGE2",
+       "dataFileName": "Elder_Nature_Cave_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 38,
+       "worldName": "WI_ELDER_NATURE_CAVE_STAGE2_1",
+       "dataFileName": "Elder_Nature_Cave_Stage2-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 39,
+       "worldName": "WI_ELDER_NATURE_CAVE_STAGE3",
+       "dataFileName": "Elder_Nature_Cave_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 50,
+       "worldName": "WI_ELDER_DRUID_FOREST_STAGE1",
+       "dataFileName": "Elder_Druid_Forest_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 51,
+       "worldName": "WI_ELDER_DRUID_FOREST_STAGE1_1A",
+       "dataFileName": "Elder_Druid_Forest_Stage1-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 52,
+       "worldName": "WI_ELDER_DRUID_FOREST_STAGE1_1B",
+       "dataFileName": "Elder_Druid_Forest_Stage1-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 53,
+       "worldName": "WI_ELDER_DRUID_FOREST_STAGE2A",
+       "dataFileName": "Elder_Druid_Forest_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 54,
+       "worldName": "WI_ELDER_DRUID_FOREST_STAGE2B",
+       "dataFileName": "Elder_Druid_Forest_Stage2B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 55,
+       "worldName": "WI_ELDER_DRUID_FOREST_STAGE2_1A",
+       "dataFileName": "Elder_Druid_Forest_Stage2-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 56,
+       "worldName": "WI_ELDER_DRUID_FOREST_STAGE2_1B",
+       "dataFileName": "Elder_Druid_Forest_Stage2-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 57,
+       "worldName": "WI_ELDER_DRUID_FOREST_STAGE3",
+       "dataFileName": "Elder_Druid_Forest_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 62,
+       "worldName": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE1",
+       "dataFileName": "Elder_Wally_Castle_Roof_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 63,
+       "worldName": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE1_1",
+       "dataFileName": "Elder_Wally_Castle_Roof_Stage1_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 64,
+       "worldName": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE2",
+       "dataFileName": "Elder_Wally_Castle_Roof_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 65,
+       "worldName": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE2_1",
+       "dataFileName": "Elder_Wally_Castle_Roof_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 66,
+       "worldName": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE3",
+       "dataFileName": "Elder_Wally_Castle_Roof_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 67,
+       "worldName": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE4",
+       "dataFileName": "Elder_Wally_Castle_Roof_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 68,
+       "worldName": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE1",
+       "dataFileName": "Elder_Wally_Castle_Center_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 69,
+       "worldName": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE1_1",
+       "dataFileName": "Elder_Wally_Castle_Center_Stage1_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 70,
+       "worldName": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE2",
+       "dataFileName": "Elder_Wally_Castle_Center_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 71,
+       "worldName": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE2_1",
+       "dataFileName": "Elder_Wally_Castle_Center_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 72,
+       "worldName": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE3",
+       "dataFileName": "Elder_Wally_Castle_Center_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 73,
+       "worldName": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE4",
+       "dataFileName": "Elder_Wally_Castle_Center_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 58,
+       "worldName": "WI_ELDER_EXTRA_CAVE_STAGE1",
+       "dataFileName": "Elder_Extra_Cave_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 59,
+       "worldName": "WI_ELDER_EXTRA_CAVE_STAGE2",
+       "dataFileName": "Elder_Extra_Cave_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 74,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE1",
+       "dataFileName": "Elder_Below_Passage_stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 75,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE2A",
+       "dataFileName": "Elder_below_passage_stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 76,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE2B",
+       "dataFileName": "Elder_below_passage_stage2B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 77,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE3A",
+       "dataFileName": "Elder_Below_Passage_stage3A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 78,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE3B",
+       "dataFileName": "Elder_Below_Passage_stage3B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 79,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE4",
+       "dataFileName": "Elder_Below_Passage_stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 80,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE2_1A",
+       "dataFileName": "Elder_below_passage_stage2_1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 81,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE2_1B",
+       "dataFileName": "Elder_below_passage_stage2_1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 82,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE3_1A",
+       "dataFileName": "Elder_Below_Passage_stage3_1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 83,
+       "worldName": "WI_ELDER_BELOW_PASSAGE_STAGE3_1B",
+       "dataFileName": "Elder_Below_Passage_stage3_1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 329,
+       "worldName": "WI_NEW_ELDER_BELOW_PASSAGE_STAGE3_1B",
+       "dataFileName": "New_Elder_Below_Passage_Stage3_1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 331,
+       "worldName": "WI_NEW_ELDER_WALLY_CASTLE_ROOF_STAGE2",
+       "dataFileName": "New_Elder_Wally_Castle_Roof_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 332,
+       "worldName": "WI_NEW_ELDER_WALLY_CASTLE_ROOF_STAGE2_1",
+       "dataFileName": "New_Elder_Wally_Castle_Roof_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 330,
+       "worldName": "WI_NEW_ELDER_WALLY_CASTLE_ROOF_STAGE1_1",
+       "dataFileName": "New_Elder_Wally_Castle_Roof_Stage1_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 333,
+       "worldName": "WI_NEW_ELDER_WALLY_CASTLE_ROOF_STAGE3",
+       "dataFileName": "New_Elder_Wally_Castle_Roof_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 334,
+       "worldName": "WI_NEW_ELDER_WALLY_CASTLE_CENTER_STAGE2_1",
+       "dataFileName": "New_Elder_Wally_Castle_Center_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 335,
+       "worldName": "WI_NEW_ELDER_WALLY_CASTLE_CENTER_STAGE1_1",
+       "dataFileName": "New_Elder_Wally_Castle_Center_Stage1_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 164,
+       "worldName": "WI_ELDER_WALLY_CASTLE_LAB_STAGE1",
+       "dataFileName": "Elder_Wally_Castle_Lab_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 165,
+       "worldName": "WI_ELDER_WALLY_CASTLE_LAB_STAGE2",
+       "dataFileName": "Elder_Wally_Castle_Lab_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 166,
+       "worldName": "WI_ELDER_WALLY_CASTLE_LAB_STAGE3",
+       "dataFileName": "Elder_Wally_Castle_Lab_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 167,
+       "worldName": "WI_ELDER_WALLY_CASTLE_LAB_STAGE4",
+       "dataFileName": "Elder_Wally_Castle_Lab_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 168,
+       "worldName": "WI_ELDER_WALLY_CASTLE_LAB_STAGE5",
+       "dataFileName": "Elder_Wally_Castle_Lab_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 359,
+       "worldName": "WI_ELDER_SECRET_STAGE4",
+       "dataFileName": "Elder_Secret_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 360,
+       "worldName": "WI_ELDER_SECRET_BOSS",
+       "dataFileName": "Elder_Secret_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 370,
+       "worldName": "WI_ELDER_HELL_EXTRA_STAGE1",
+       "dataFileName": "Elder_Hell_Extra_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 371,
+       "worldName": "WI_ELDER_HELL_EXTRA_STAGE2",
+       "dataFileName": "Elder_Hell_Extra_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 372,
+       "worldName": "WI_ELDER_HELL_EXTRA_STAGE3",
+       "dataFileName": "Elder_Hell_Extra_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 373,
+       "worldName": "WI_ELDER_HELL_EXTRA_STAGE4",
+       "dataFileName": "Elder_Hell_Extra_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 374,
+       "worldName": "WI_ELDER_HELL_EXTRA_STAGE5",
+       "dataFileName": "Elder_hell_Extra_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 85,
+       "worldName": "WI_BESMA_DRAGON_ROAD_STAGE1",
+       "dataFileName": "Besma_Dragon_Road_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 86,
+       "worldName": "WI_BESMA_DRAGON_ROAD_STAGE2A",
+       "dataFileName": "Besma_Dragon_Road_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 87,
+       "worldName": "WI_BESMA_DRAGON_ROAD_STAGE2B",
+       "dataFileName": "Besma_Dragon_Road_Stage2B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 88,
+       "worldName": "WI_BESMA_DRAGON_ROAD_STAGE2_1A",
+       "dataFileName": "Besma_Dragon_Road_Stage2-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 89,
+       "worldName": "WI_BESMA_DRAGON_ROAD_STAGE2_1B",
+       "dataFileName": "Besma_Dragon_Road_Stage2-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 90,
+       "worldName": "WI_BESMA_DRAGON_ROAD_STAGE3",
+       "dataFileName": "Besma_Dragon_Road_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 91,
+       "worldName": "WI_BESMA_DRAGON_ROAD_STAGE4",
+       "dataFileName": "Besma_Dragon_Road_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 336,
+       "worldName": "WI_NEW_BESMA_DRAGON_ROAD_STAGE1",
+       "dataFileName": "New_Besma_Dragon_Road_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 337,
+       "worldName": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2A",
+       "dataFileName": "New_Besma_Dragon_Road_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 338,
+       "worldName": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2_1B",
+       "dataFileName": "New_Besma_Dragon_Road_Stage2_1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 339,
+       "worldName": "WI_NEW_BESMA_DRAGON_ROAD_STAGE4",
+       "dataFileName": "New_Besma_Dragon_Road_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 340,
+       "worldName": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2B",
+       "dataFileName": "New_Besma_Dragon_Road_Stage2B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 341,
+       "worldName": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2_1A",
+       "dataFileName": "New_Besma_Dragon_Road_Stage2_1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 342,
+       "worldName": "WI_NEW_BESMA_LAKE_STAGE1",
+       "dataFileName": "New_Besma_Besma_Lake_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 343,
+       "worldName": "WI_NEW_BESMA_LAKE_STAGE2A",
+       "dataFileName": "New_Besma_Besma_Lake_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 348,
+       "worldName": "WI_NEW_BESMA_LAKE_NIGHT_STAGE1",
+       "dataFileName": "New_Besma_Besma_Lake_Night_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 349,
+       "worldName": "WI_NEW_BESMA_LAKE_NIGHT_STAGE2A",
+       "dataFileName": "New_Besma_Besma_Lake_Night_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 344,
+       "worldName": "WI_NEW_BESMA_DRAGON_NEST_STAGE1",
+       "dataFileName": "New_Besma_Dragon_Nest_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 345,
+       "worldName": "WI_NEW_BESMA_DRAGON_NEST_STAGE2_1B",
+       "dataFileName": "New_Besma_Dragon_Nest_Stage2_1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 352,
+       "worldName": "WI_NEW_BESMA_MINE_STAGE2A",
+       "dataFileName": "New_Besma_Besma_Mine_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 351,
+       "worldName": "WI_NEW_BESMA_MINE_STAGE2_2A",
+       "dataFileName": "New_Besma_Besma_Mine_Stage2_2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 353,
+       "worldName": "WI_NEW_BESMA_AIRSHIP_STAGE1",
+       "dataFileName": "New_Besma_Air_Ship_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 92,
+       "worldName": "WI_BESMA_MINE_STAGE1",
+       "dataFileName": "Besma_besma_mine_s1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 93,
+       "worldName": "WI_BESMA_MINE_STAGE2A",
+       "dataFileName": "Besma_besma_mine_s2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 94,
+       "worldName": "WI_BESMA_MINE_STAGE2_1A",
+       "dataFileName": "Besma_besma_Mine_s2_1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 95,
+       "worldName": "WI_BESMA_MINE_STAGE2_2A",
+       "dataFileName": "Besma_besma_mine_s2_2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 96,
+       "worldName": "WI_BESMA_MINE_STAGE3A",
+       "dataFileName": "Besma_besma_mine_s3A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 97,
+       "worldName": "WI_BESMA_MINE_STAGE4",
+       "dataFileName": "besma_Besma_Mine_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 102,
+       "worldName": "WI_BESMA_LAKE_STAGE1",
+       "dataFileName": "Besma_Besma_Lake_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 103,
+       "worldName": "WI_BESMA_LAKE_STAGE2A",
+       "dataFileName": "Besma_Besma_Lake_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 104,
+       "worldName": "WI_BESMA_LAKE_STAGE2_1A",
+       "dataFileName": "Besma_Besma_Lake_Stage2-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 105,
+       "worldName": "WI_BESMA_LAKE_STAGE3A",
+       "dataFileName": "Besma_Besma_Lake_Stage3A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 106,
+       "worldName": "WI_BESMA_LAKE_STAGE3_1A",
+       "dataFileName": "Besma_Besma_Lake_Stage3-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 107,
+       "worldName": "WI_BESMA_LAKE_STAGE4",
+       "dataFileName": "Besma_Besma_Lake_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 108,
+       "worldName": "WI_BESMA_LAKE_NIGHT_STAGE1",
+       "dataFileName": "Besma_Besma_LAKE_NIGHT_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 109,
+       "worldName": "WI_BESMA_LAKE_NIGHT_STAGE2A",
+       "dataFileName": "Besma_Besma_LAKE_NIGHT_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 110,
+       "worldName": "WI_BESMA_LAKE_NIGHT_STAGE2_1A",
+       "dataFileName": "Besma_Besma_LAKE_NIGHT_Stage2-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 111,
+       "worldName": "WI_BESMA_LAKE_NIGHT_STAGE3A",
+       "dataFileName": "Besma_Besma_LAKE_NIGHT_Stage3A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 112,
+       "worldName": "WI_BESMA_LAKE_NIGHT_STAGE3_1A",
+       "dataFileName": "Besma_Besma_LAKE_NIGHT_Stage3-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 113,
+       "worldName": "WI_BESMA_LAKE_NIGHT_STAGE4",
+       "dataFileName": "Besma_Besma_LAKE_NIGHT_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 114,
+       "worldName": "WI_BESMA_DRAGON_NEST_STAGE1",
+       "dataFileName": "Besma_Dragon_Nest_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 115,
+       "worldName": "WI_BESMA_DRAGON_NEST_STAGE2",
+       "dataFileName": "Besma_Dragon_Nest_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 116,
+       "worldName": "WI_BESMA_DRAGON_NEST_STAGE2_1",
+       "dataFileName": "Besma_Dragon_Nest_Stage2-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 117,
+       "worldName": "WI_BESMA_DRAGON_NEST_STAGE2_1B",
+       "dataFileName": "Besma_Dragon_Nest_Stage2-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 118,
+       "worldName": "WI_BESMA_DRAGON_NEST_STAGE3",
+       "dataFileName": "Besma_Dragon_Nest_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 119,
+       "worldName": "WI_BESMA_DRAGON_NEST_STAGE4",
+       "dataFileName": "Besma_Dragon_Nest_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 120,
+       "worldName": "WI_BESMA_AIRSHIP_STAGE1",
+       "dataFileName": "Besma_Air_Ship_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 121,
+       "worldName": "WI_BESMA_AIRSHIP_STAGE2A",
+       "dataFileName": "Besma_Air_Ship_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 122,
+       "worldName": "WI_BESMA_AIRSHIP_STAGE2B",
+       "dataFileName": "Besma_Air_Ship_Stage2B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 123,
+       "worldName": "WI_BESMA_AIRSHIP_STAGE2_1A",
+       "dataFileName": "Besma_Air_Ship_Stage2_1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 124,
+       "worldName": "WI_BESMA_AIRSHIP_STAGE2_1B",
+       "dataFileName": "Besma_Air_Ship_Stage2_1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 125,
+       "worldName": "WI_BESMA_AIRSHIP_STAGE3A",
+       "dataFileName": "Besma_Air_Ship_Stage3A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 126,
+       "worldName": "WI_BESMA_AIRSHIP_STAGE4",
+       "dataFileName": "Besma_Air_Ship_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 127,
+       "worldName": "WI_BESMA_AIRSHIP_STAGE5",
+       "dataFileName": "Besma_Air_Ship_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 128,
+       "worldName": "WI_BESMA_MINE2_STAGE1",
+       "dataFileName": "Besma_besma_MINE2_s1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 129,
+       "worldName": "WI_BESMA_MINE2_STAGE2A",
+       "dataFileName": "Besma_besma_MINE2_s2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 130,
+       "worldName": "WI_BESMA_MINE2_STAGE2_1A",
+       "dataFileName": "Besma_besma_MINE2_s2_1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 131,
+       "worldName": "WI_BESMA_MINE2_STAGE2_2A",
+       "dataFileName": "Besma_besma_MINE2_s2_2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 132,
+       "worldName": "WI_BESMA_MINE2_STAGE3A",
+       "dataFileName": "Besma_besma_MINE2_s3A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 133,
+       "worldName": "WI_BESMA_MINE2_STAGE4",
+       "dataFileName": "besma_Besma_MINE2_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 134,
+       "worldName": "WI_BESMA_LAKE_CANYON_STAGE3_1A",
+       "dataFileName": "Besma_Besma_Lake_Canyon_Stage3-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 135,
+       "worldName": "WI_BESMA_LAKE_CANYON_STAGE3A",
+       "dataFileName": "Besma_Besma_Lake_Canyon_Stage3A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 136,
+       "worldName": "WI_BESMA_LAKE_CANYON_STAGE4",
+       "dataFileName": "Besma_Besma_Lake_Canyon_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 137,
+       "worldName": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE2_1A",
+       "dataFileName": "Besma_Dragon_Road_Canyon_Stage2-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 138,
+       "worldName": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE2_1B",
+       "dataFileName": "Besma_Dragon_Road_Canyon_Stage2-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 139,
+       "worldName": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE2B",
+       "dataFileName": "Besma_Dragon_Road_Canyon_Stage2B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 140,
+       "worldName": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE3",
+       "dataFileName": "Besma_Dragon_Road_Canyon_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 141,
+       "worldName": "WI_BESMA_DRAGON_ROAD_CANYON_STAGE4",
+       "dataFileName": "Besma_Dragon_Road_Canyon_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 149,
+       "worldName": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE1",
+       "dataFileName": "Altera_Battle_Air_Ship_s1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 150,
+       "worldName": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE2",
+       "dataFileName": "Altera_Battle_Air_Ship_s2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 151,
+       "worldName": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE3",
+       "dataFileName": "Altera_Battle_Air_Ship_s3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 152,
+       "worldName": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE4",
+       "dataFileName": "Altera_Battle_Air_Ship_s4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 153,
+       "worldName": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE5",
+       "dataFileName": "Altera_Battle_Air_Ship_s5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 154,
+       "worldName": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE6",
+       "dataFileName": "Altera_Battle_Air_Ship_s6.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 156,
+       "worldName": "WI_ALTERA_BELOW_TUNNEL_STAGE1",
+       "dataFileName": "Altera_Below_Tunnel_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 157,
+       "worldName": "WI_ALTERA_BELOW_TUNNEL_STAGE2A",
+       "dataFileName": "Altera_Below_Tunnel_Stage2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 158,
+       "worldName": "WI_ALTERA_BELOW_TUNNEL_STAGE2_1A",
+       "dataFileName": "Altera_Below_Tunnel_Stage2_1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 159,
+       "worldName": "WI_ALTERA_BELOW_TUNNEL_STAGE2_2A",
+       "dataFileName": "Altera_Below_Tunnel_Stage2_2A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 160,
+       "worldName": "WI_ALTERA_BELOW_TUNNEL_STAGE3A",
+       "dataFileName": "Altera_Below_Tunnel_Stage3A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 161,
+       "worldName": "WI_ALTERA_BELOW_TUNNEL_STAGE4",
+       "dataFileName": "Altera_Below_Tunnel_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 162,
+       "worldName": "WI_BESMA_BESMA_LAKE_PVPMAP",
+       "dataFileName": "Besma_Besma_Lake_PvpMap.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 169,
+       "worldName": "WI_BESMA_AIR_SHIP_PVPMAP",
+       "dataFileName": "Besma_Air_Ship_Pvpmap.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 163,
+       "worldName": "WI_SQUARE_MARKET",
+       "dataFileName": "Square_Market.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 170,
+       "worldName": "WI_EL_TREE_MAIN_TEST_DUNGEON",
+       "dataFileName": "El_Tree_Main_Test_Dungeon.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 171,
+       "worldName": "WI_ALTERA_PLAIN_RECYCLE_STAGE1",
+       "dataFileName": "altera_plain_recycle_stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 172,
+       "worldName": "WI_ALTERA_PLAIN_RECYCLE_STAGE2",
+       "dataFileName": "altera_plain_recycle_stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 173,
+       "worldName": "WI_ALTERA_PLAIN_RECYCLE_STAGE2B",
+       "dataFileName": "altera_plain_recycle_stage2b.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 174,
+       "worldName": "WI_ALTERA_PLAIN_RECYCLE_STAGE2_1A",
+       "dataFileName": "altera_plain_recycle_stage2-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 175,
+       "worldName": "WI_ALTERA_PLAIN_RECYCLE_STAGE2_1B",
+       "dataFileName": "altera_plain_recycle_stage2-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 176,
+       "worldName": "WI_ALTERA_PLAIN_RECYCLE_STAGE3",
+       "dataFileName": "altera_plain_recycle_stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 177,
+       "worldName": "WI_ALTERA_PLAIN_RECYCLE_STAGE4",
+       "dataFileName": "altera_plain_recycle_stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 142,
+       "worldName": "WI_ALTERA_PLAIN_STAGE1",
+       "dataFileName": "Altera_Plain_stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 143,
+       "worldName": "WI_ALTERA_PLAIN_STAGE2",
+       "dataFileName": "Altera_Plain_stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 144,
+       "worldName": "WI_ALTERA_PLAIN_STAGE2B",
+       "dataFileName": "Altera_Plain_Stage2B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 145,
+       "worldName": "WI_ALTERA_PLAIN_STAGE2_1A",
+       "dataFileName": "Altera_Plain_Stage2-1A.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 146,
+       "worldName": "WI_ALTERA_PLAIN_STAGE2_1B",
+       "dataFileName": "Altera_Plain_Stage2-1B.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 147,
+       "worldName": "WI_ALTERA_PLAIN_STAGE3",
+       "dataFileName": "Altera_Plain_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 178,
+       "worldName": "WI_ALTERA_NASOD_FACTORY_STAGE1",
+       "dataFileName": "Altera_Nasod_Factory_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 179,
+       "worldName": "WI_ALTERA_NASOD_FACTORY_STAGE2",
+       "dataFileName": "Altera_Nasod_Factory_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 180,
+       "worldName": "WI_ALTERA_NASOD_FACTORY_STAGE3",
+       "dataFileName": "Altera_Nasod_Factory_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 181,
+       "worldName": "WI_ALTERA_NASOD_FACTORY_STAGE4",
+       "dataFileName": "Altera_Nasod_Factory_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 182,
+       "worldName": "WI_ALTERA_NASOD_FACTORY_STAGE5",
+       "dataFileName": "Altera_Nasod_Factory_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 183,
+       "worldName": "WI_ALTERA_NASOD_FACTORY_BOSS",
+       "dataFileName": "Altera_Nasod_Factory_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 184,
+       "worldName": "WI_BESMA_SECRET_STAGE1",
+       "dataFileName": "Besma_Secret_S1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 185,
+       "worldName": "WI_BESMA_SECRET_STAGE2",
+       "dataFileName": "Besma_Secret_S2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 186,
+       "worldName": "WI_BESMA_SECRET_STAGE2_1",
+       "dataFileName": "Besma_Secret_S2-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 187,
+       "worldName": "WI_BESMA_SECRET_STAGE3",
+       "dataFileName": "Besma_Secret_S3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 188,
+       "worldName": "WI_BESMA_SECRET_STAGE3_1",
+       "dataFileName": "Besma_Secret_S3-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 189,
+       "worldName": "WI_BESMA_SECRET_STAGE4",
+       "dataFileName": "Besma_Secret_S4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 190,
+       "worldName": "WI_BESMA_SECRET_STAGE5",
+       "dataFileName": "Besma_Secret_S5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 191,
+       "worldName": "WI_BESMA_SECRET_STAGE6",
+       "dataFileName": "Besma_Secret_S6.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 192,
+       "worldName": "WI_BESMA_SECRET_STAGE7",
+       "dataFileName": "Besma_Secret_S7.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 193,
+       "worldName": "WI_BESMA_SECRET_BOSS",
+       "dataFileName": "Besma_Secret_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 358,
+       "worldName": "WI_BESMA_HELL_EXTRA_BOSS",
+       "dataFileName": "Besma_Hell_Boss_Extra.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 361,
+       "worldName": "WI_BESMA_HELL_STAGE1",
+       "dataFileName": "Besma_Hell_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 362,
+       "worldName": "WI_BESMA_HELL_STAGE2",
+       "dataFileName": "Besma_Hell_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 363,
+       "worldName": "WI_BESMA_HELL_STAGE3_1",
+       "dataFileName": "Besma_Hell_Stage3-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 364,
+       "worldName": "WI_BESMA_HELL_BOSS",
+       "dataFileName": "Besma_Hell_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 365,
+       "worldName": "WI_BESMA_HELL_EXTRA_STAGE1",
+       "dataFileName": "Besma_Hell_Extra_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 366,
+       "worldName": "WI_BESMA_HELL_EXTRA_STAGE2",
+       "dataFileName": "Besma_Hell_Extra_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 367,
+       "worldName": "WI_BESMA_HELL_EXTRA_STAGE3",
+       "dataFileName": "Besma_Secret_Hell_Extral_S3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 368,
+       "worldName": "WI_BESMA_HELL_EXTRA_STAGE4",
+       "dataFileName": "Besma_Hell_Extra_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 369,
+       "worldName": "WI_BESMA_HELL_EXTRA_STAGE5",
+       "dataFileName": "Besma_Secret_Hell_Extral_S5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 244,
+       "worldName": "WI_ALTERA_CORE_STAGE1",
+       "dataFileName": "Altera_core_S1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 245,
+       "worldName": "WI_ALTERA_CORE_STAGE1_MIDDLE",
+       "dataFileName": "Altera_core_S1_Middle.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 246,
+       "worldName": "WI_ALTERA_CORE_STAGE2",
+       "dataFileName": "Altera_core_S2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 247,
+       "worldName": "WI_ALTERA_CORE_STAGE2_MIDDLE",
+       "dataFileName": "Altera_core_S2_Middle.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 248,
+       "worldName": "WI_ALTERA_CORE_STAGE3",
+       "dataFileName": "Altera_core_S3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 249,
+       "worldName": "WI_ALTERA_CORE_STAGE3_MIDDLE",
+       "dataFileName": "Altera_core_S3_Middle.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 250,
+       "worldName": "WI_ALTERA_CORE_STAGE4",
+       "dataFileName": "Altera_core_S4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 251,
+       "worldName": "WI_ALTERA_CORE_STAGE4_MIDDLE",
+       "dataFileName": "Altera_core_S4_Middle.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 252,
+       "worldName": "WI_ALTERA_CORE_BOSS_STAGE",
+       "dataFileName": "Altera_core_Boss_Stage.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 375,
+       "worldName": "WI_ALTERA_HELL_EXTRA_STAGE1",
+       "dataFileName": "Altera_Hell_Extra_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 376,
+       "worldName": "WI_ALTERA_HELL_EXTRA_STAGE2",
+       "dataFileName": "Altera_Hell_Extra_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 377,
+       "worldName": "WI_ALTERA_HELL_EXTRA_STAGE3",
+       "dataFileName": "Altera_Hell_Extra_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 378,
+       "worldName": "WI_ALTERA_HELL_EXTRA_STAGE4",
+       "dataFileName": "Altera_Hell_Extra_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 379,
+       "worldName": "WI_ALTERA_HELL_EXTRA_STAGE5",
+       "dataFileName": "Altera_Hell_Extra_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 194,
+       "worldName": "WI_ARCADE_RUBEN_STAGE1",
+       "dataFileName": "Arcade_Ruben_Stage01.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 195,
+       "worldName": "WI_ARCADE_RUBEN_STAGE1_1",
+       "dataFileName": "Arcade_Ruben_Stage01_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 196,
+       "worldName": "WI_ARCADE_RUBEN_STAGE1_2",
+       "dataFileName": "Arcade_Ruben_Stage01_2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 197,
+       "worldName": "WI_ARCADE_RUBEN_STAGE2",
+       "dataFileName": "Arcade_Ruben_Stage02.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 198,
+       "worldName": "WI_ARCADE_RUBEN_STAGE3",
+       "dataFileName": "Arcade_Ruben_Stage03.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 199,
+       "worldName": "WI_ARCADE_RUBEN_STAGE4",
+       "dataFileName": "Arcade_Ruben_Stage04.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 200,
+       "worldName": "WI_ARCADE_RUBEN_STAGE5",
+       "dataFileName": "Arcade_Ruben_Stage05.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 201,
+       "worldName": "WI_ARCADE_RUBEN_STAGE6",
+       "dataFileName": "Arcade_Ruben_Stage06.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 202,
+       "worldName": "WI_ARCADE_RUBEN_STAGE7",
+       "dataFileName": "Arcade_Ruben_Stage07.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 203,
+       "worldName": "WI_ARCADE_RUBEN_STAGE8",
+       "dataFileName": "Arcade_Ruben_Stage08.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 204,
+       "worldName": "WI_ARCADE_RUBEN_STAGE8_1",
+       "dataFileName": "Arcade_Ruben_Stage08-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 205,
+       "worldName": "WI_ARCADE_RUBEN_STAGE9",
+       "dataFileName": "Arcade_Ruben_Stage09.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 206,
+       "worldName": "WI_ARCADE_RUBEN_STAGE10",
+       "dataFileName": "Arcade_Ruben_Stage10.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 207,
+       "worldName": "WI_ARCADE_RUBEN_STAGE11",
+       "dataFileName": "Arcade_Ruben_Stage11.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 208,
+       "worldName": "WI_ARCADE_RUBEN_STAGE12",
+       "dataFileName": "Arcade_Ruben_Stage12.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 209,
+       "worldName": "WI_ARCADE_RUBEN_STAGE13",
+       "dataFileName": "Arcade_Ruben_Stage13.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 210,
+       "worldName": "WI_ARCADE_RUBEN_STAGE14",
+       "dataFileName": "Arcade_Ruben_Stage14.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 211,
+       "worldName": "WI_ARCADE_RUBEN_STAGE15",
+       "dataFileName": "Arcade_Ruben_Stage15.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 212,
+       "worldName": "WI_ARCADE_RUBEN_STAGE16",
+       "dataFileName": "Arcade_Ruben_Stage16.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 213,
+       "worldName": "WI_ARCADE_RUBEN_STAGE17",
+       "dataFileName": "Arcade_Ruben_Stage17.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 214,
+       "worldName": "WI_ARCADE_RUBEN_STAGE18",
+       "dataFileName": "Arcade_Ruben_Stage18.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 215,
+       "worldName": "WI_ARCADE_RUBEN_STAGE19",
+       "dataFileName": "Arcade_Ruben_Stage19.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 216,
+       "worldName": "WI_ARCADE_RUBEN_STAGE20",
+       "dataFileName": "Arcade_Ruben_Stage20.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 217,
+       "worldName": "WI_ARCADE_RUBEN_STAGE21",
+       "dataFileName": "Arcade_Ruben_Stage21.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 218,
+       "worldName": "WI_ARCADE_RUBEN_STAGE22",
+       "dataFileName": "Arcade_Ruben_Stage22.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 219,
+       "worldName": "WI_ARCADE_RUBEN_STAGE23",
+       "dataFileName": "Arcade_Ruben_Stage23.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 220,
+       "worldName": "WI_ARCADE_ELDER_STAGE1",
+       "dataFileName": "Arcade_ELDER_Stage01.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 221,
+       "worldName": "WI_ARCADE_ELDER_STAGE2",
+       "dataFileName": "Arcade_ELDER_Stage02.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 222,
+       "worldName": "WI_ARCADE_ELDER_STAGE3",
+       "dataFileName": "Arcade_ELDER_Stage03.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 223,
+       "worldName": "WI_ARCADE_ELDER_STAGE3_1",
+       "dataFileName": "Arcade_ELDER_Stage03-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 224,
+       "worldName": "WI_ARCADE_ELDER_STAGE4",
+       "dataFileName": "Arcade_ELDER_Stage04.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 225,
+       "worldName": "WI_ARCADE_ELDER_STAGE5",
+       "dataFileName": "Arcade_ELDER_Stage05.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 226,
+       "worldName": "WI_ARCADE_ELDER_STAGE5_1",
+       "dataFileName": "Arcade_ELDER_Stage05-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 227,
+       "worldName": "WI_ARCADE_ELDER_STAGE6",
+       "dataFileName": "Arcade_ELDER_Stage06.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 228,
+       "worldName": "WI_ARCADE_ELDER_STAGE7",
+       "dataFileName": "Arcade_ELDER_Stage07.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 229,
+       "worldName": "WI_ARCADE_ELDER_STAGE8",
+       "dataFileName": "Arcade_ELDER_Stage08.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 230,
+       "worldName": "WI_ARCADE_ELDER_STAGE9",
+       "dataFileName": "Arcade_ELDER_Stage09.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 231,
+       "worldName": "WI_ARCADE_ELDER_STAGE10",
+       "dataFileName": "Arcade_ELDER_Stage10.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 232,
+       "worldName": "WI_ARCADE_ELDER_STAGE11",
+       "dataFileName": "Arcade_ELDER_Stage11.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 233,
+       "worldName": "WI_ARCADE_ELDER_STAGE12",
+       "dataFileName": "Arcade_ELDER_Stage12.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 234,
+       "worldName": "WI_ARCADE_ELDER_STAGE13",
+       "dataFileName": "Arcade_ELDER_Stage13.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 235,
+       "worldName": "WI_ARCADE_ELDER_STAGE14",
+       "dataFileName": "Arcade_ELDER_Stage14.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 236,
+       "worldName": "WI_ARCADE_ELDER_STAGE15",
+       "dataFileName": "Arcade_ELDER_Stage15.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 237,
+       "worldName": "WI_ARCADE_ELDER_STAGE30",
+       "dataFileName": "Arcade_ELDER_Stage30.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 238,
+       "worldName": "WI_ARCADE_ELDER_STAGE31",
+       "dataFileName": "Arcade_ELDER_Stage31.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 239,
+       "worldName": "WI_ARCADE_ELDER_STAGE32",
+       "dataFileName": "Arcade_ELDER_Stage32.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 240,
+       "worldName": "WI_ARCADE_ELDER_STAGE33",
+       "dataFileName": "Arcade_ELDER_Stage33.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 241,
+       "worldName": "WI_ARCADE_ELDER_STAGE34",
+       "dataFileName": "Arcade_ELDER_Stage34.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 242,
+       "worldName": "WI_ARCADE_ELDER_STAGE35",
+       "dataFileName": "Arcade_ELDER_Stage35.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 243,
+       "worldName": "WI_SUMMER_2008_PVP",
+       "dataFileName": "SUMMER_2008_PVP.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 255,
+       "worldName": "WI_EL_FOREST_MONKEY_STAGE1",
+       "dataFileName": "El_Forest_Monkey_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 256,
+       "worldName": "WI_EL_FOREST_MONKEY_STAGE2",
+       "dataFileName": "El_Forest_Monkey_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 257,
+       "worldName": "WI_EL_FOREST_MONKEY_STAGE3",
+       "dataFileName": "El_Forest_Monkey_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 260,
+       "worldName": "WI_ELDER_HALLOWEEN_CARNIVAL_STAGE1",
+       "dataFileName": "Elder_Halloween_Carnival_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 261,
+       "worldName": "WI_ELDER_HALLOWEEN_CARNIVAL_STAGE2",
+       "dataFileName": "Elder_Halloween_Carnival_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 269,
+       "worldName": "WI_PEITA_OFFERINGS_STAGE1",
+       "dataFileName": "Peita_Offerings_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 270,
+       "worldName": "WI_PEITA_OFFERINGS_STAGE2",
+       "dataFileName": "Peita_Offerings_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 271,
+       "worldName": "WI_PEITA_OFFERINGS_STAGE3",
+       "dataFileName": "Peita_Offerings_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 272,
+       "worldName": "WI_PEITA_OFFERINGS_STAGE4",
+       "dataFileName": "Peita_Offerings_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 273,
+       "worldName": "WI_PEITA_OFFERINGS_STAGE1_BOSS",
+       "dataFileName": "Peita_Offerings_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 274,
+       "worldName": "WI_PEITA_SPIRAL_CORRIDOR_STAGE1",
+       "dataFileName": "Peita_Spiral_Corridor_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 275,
+       "worldName": "WI_PEITA_SPIRAL_CORRIDOR_STAGE2",
+       "dataFileName": "Peita_Spiral_Corridor_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 276,
+       "worldName": "WI_PEITA_SPIRAL_CORRIDOR_STAGE3",
+       "dataFileName": "Peita_Spiral_Corridor_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 277,
+       "worldName": "WI_PEITA_SPIRAL_CORRIDOR_STAGE4",
+       "dataFileName": "Peita_Spiral_Corridor_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 278,
+       "worldName": "WI_PEITA_SPIRAL_CORRIDOR_STAGE_BOSS",
+       "dataFileName": "Peita_Spiral_Corridor_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 294,
+       "worldName": "WI_PEITA_CHAPEL_STAGE1",
+       "dataFileName": "Peita_Chapel_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 295,
+       "worldName": "WI_PEITA_CHAPEL_STAGE2_1",
+       "dataFileName": "Peita_Chapel_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 296,
+       "worldName": "WI_PEITA_CHAPEL_STAGE2_2",
+       "dataFileName": "Peita_Chapel_Stage2_2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 297,
+       "worldName": "WI_PEITA_CHAPEL_STAGE2_3",
+       "dataFileName": "Peita_Chapel_Stage2_3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 298,
+       "worldName": "WI_PEITA_CHAPEL_STAGE3",
+       "dataFileName": "Peita_Chapel_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 299,
+       "worldName": "WI_PEITA_CHAPEL_STAGE4",
+       "dataFileName": "Peita_Chapel_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 300,
+       "worldName": "WI_PEITA_CHAPEL_STAGE5",
+       "dataFileName": "Peita_Chapel_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 301,
+       "worldName": "WI_PEITA_CHAPEL_STAGE_BOSS",
+       "dataFileName": "Peita_Chapel_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 302,
+       "worldName": "WI_PEITA_UNDER_GARDEN_STAGE1",
+       "dataFileName": "Peita_Under_Garden_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 303,
+       "worldName": "WI_PEITA_UNDER_GARDEN_STAGE2",
+       "dataFileName": "Peita_Under_Garden_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 304,
+       "worldName": "WI_PEITA_UNDER_GARDEN_STAGE_BOSS",
+       "dataFileName": "Peita_Under_Garden_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 305,
+       "worldName": "WI_PEITA_TOWER_HEART_STAGE1",
+       "dataFileName": "Peita_Tower_Heart_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 306,
+       "worldName": "WI_PEITA_TOWER_HEART_STAGE2",
+       "dataFileName": "Peita_Tower_Heart_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 307,
+       "worldName": "WI_PEITA_TOWER_HEART_STAGE3",
+       "dataFileName": "Peita_Tower_Heart_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 308,
+       "worldName": "WI_PEITA_TOWER_HEART_STAGE_BOSS",
+       "dataFileName": "Peita_Tower_Heart_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 309,
+       "worldName": "WI_PEITA_OFFERINGS_ALTER_STAGE1",
+       "dataFileName": "Peita_Offerings_Alter_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 310,
+       "worldName": "WI_PEITA_OFFERINGS_ALTER_STAGE2",
+       "dataFileName": "Peita_Offerings_Alter_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 311,
+       "worldName": "WI_PEITA_OFFERINGS_ALTER_STAGE3",
+       "dataFileName": "Peita_Offerings_Alter_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 312,
+       "worldName": "WI_PEITA_OFFERINGS_ALTER_STAGE4",
+       "dataFileName": "Peita_Offerings_Alter_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 313,
+       "worldName": "WI_PEITA_OFFERINGS_ALTER_STAGE_BOSS",
+       "dataFileName": "Peita_Offerings_Alter_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 315,
+       "worldName": "WI_VELDER_THIRD_DWELLING_STAGE1",
+       "dataFileName": "Velder_Third_Dwelling_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 316,
+       "worldName": "WI_VELDER_THIRD_DWELLING_STAGE2",
+       "dataFileName": "Velder_Third_Dwelling_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 317,
+       "worldName": "WI_VELDER_THIRD_DWELLING_STAGE3",
+       "dataFileName": "Velder_Third_Dwelling_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 318,
+       "worldName": "WI_VELDER_THIRD_DWELLING_STAGE_BOSS",
+       "dataFileName": "Velder_Third_Dwelling_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 319,
+       "worldName": "WI_VELDER_BRIDGE_HOPE_STAGE1",
+       "dataFileName": "Velder_Bridge_Hope_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 320,
+       "worldName": "WI_VELDER_BRIDGE_HOPE_STAGE2",
+       "dataFileName": "Velder_Bridge_Hope_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 321,
+       "worldName": "WI_VELDER_BRIDGE_HOPE_STAGE2_1",
+       "dataFileName": "Velder_Bridge_Hope_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 322,
+       "worldName": "WI_VELDER_BRIDGE_HOPE_STAGE3",
+       "dataFileName": "Velder_Bridge_Hope_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 323,
+       "worldName": "WI_VELDER_BRIDGE_HOPE_STAGE3_1",
+       "dataFileName": "Velder_Bridge_Hope_Stage3_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 324,
+       "worldName": "WI_VELDER_BRIDGE_HOPE_STAGE4",
+       "dataFileName": "Velder_Bridge_Hope_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 325,
+       "worldName": "WI_VELDER_BRIDGE_HOPE_STAGE_BOSS",
+       "dataFileName": "Velder_Bridge_Hope_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 391,
+       "worldName": "WI_VELDER_PALACE_ENTRANCE_STAGE1",
+       "dataFileName": "Velder_Palace_Entrance_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 392,
+       "worldName": "WI_VELDER_PALACE_ENTRANCE_STAGE2",
+       "dataFileName": "Velder_Palace_Entrance_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 393,
+       "worldName": "WI_VELDER_PALACE_ENTRANCE_STAGE3",
+       "dataFileName": "Velder_Palace_Entrance_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 394,
+       "worldName": "WI_VELDER_PALACE_ENTRANCE_STAGE_BOSS",
+       "dataFileName": "Velder_Palace_Entrance_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 395,
+       "worldName": "WI_VELDER_BRIDGE_BURNING_STAGE1",
+       "dataFileName": "Velder_Bridge_Burning_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 396,
+       "worldName": "WI_VELDER_BRIDGE_BURNING_STAGE2",
+       "dataFileName": "Velder_Bridge_Burning_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 397,
+       "worldName": "WI_VELDER_BRIDGE_BURNING_STAGE2_1",
+       "dataFileName": "Velder_Bridge_Burning_Stage2-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 398,
+       "worldName": "WI_VELDER_BRIDGE_BURNING_STAGE3",
+       "dataFileName": "Velder_Bridge_Burning_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 399,
+       "worldName": "WI_VELDER_BRIDGE_BURNING_BOSS_STAGE",
+       "dataFileName": "Velder_Bridge_Burning_Stage_boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 400,
+       "worldName": "WI_VELDER_MARKET_STAGE1",
+       "dataFileName": "Velder_Market_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 401,
+       "worldName": "WI_VELDER_MARKET_STAGE2",
+       "dataFileName": "Velder_Market_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 402,
+       "worldName": "WI_VELDER_MARKET_STAGE3",
+       "dataFileName": "Velder_Market_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 403,
+       "worldName": "WI_VELDER_MARKET_BOSS_STAGE",
+       "dataFileName": "Velder_Market_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 404,
+       "worldName": "WI_VELDER_MARKET_STAGE2_1",
+       "dataFileName": "Velder_Market_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 405,
+       "worldName": "WI_VELDER_GATE_STAGE1",
+       "dataFileName": "Velder_Gate_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 406,
+       "worldName": "WI_VELDER_GATE_STAGE2",
+       "dataFileName": "Velder_Gate_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 407,
+       "worldName": "WI_VELDER_GATE_STAGE3",
+       "dataFileName": "Velder_Gate_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 408,
+       "worldName": "WI_VELDER_GATE_BOSS_STAGE",
+       "dataFileName": "Velder_Gate_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 409,
+       "worldName": "WI_VELDER_GATE_STAGE2_1",
+       "dataFileName": "Velder_Gate_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 410,
+       "worldName": "WI_VELDER_GATE_LOUNGE",
+       "dataFileName": "Velder_Gate_Stage_Boss_Loung.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 285,
+       "worldName": "WI_ALTERA_SECRET_STAGE1",
+       "dataFileName": "Altera_Secret_S1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 286,
+       "worldName": "WI_ALTERA_SECRET_STAGE2",
+       "dataFileName": "Altera_Secret_S2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 287,
+       "worldName": "WI_ALTERA_SECRET_STAGE3",
+       "dataFileName": "Altera_Secret_S3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 288,
+       "worldName": "WI_ALTERA_SECRET_STAGE4",
+       "dataFileName": "Altera_Secret_S4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 289,
+       "worldName": "WI_ALTERA_SECRET_BOSS",
+       "dataFileName": "Altera_Secret_S5_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 290,
+       "worldName": "WI_2009_NEW_YEAR_EVENT_STAGE1",
+       "dataFileName": "Elder_Wally_Castle_Event_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 291,
+       "worldName": "WI_2009_NEW_YEAR_EVENT_BOSS",
+       "dataFileName": "Elder_Wally_Castle_Event_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 292,
+       "worldName": "WI_PEITA_OFFERING_PVP_STAGE",
+       "dataFileName": "Peita_Offerings_Stage_Pvp.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 293,
+       "worldName": "WI_PEITA_SPIRAL_CORRIDOR_PVP_STAGE",
+       "dataFileName": "Peita_Spiral_Corridor_Pvp.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 314,
+       "worldName": "WI_ARCADE_NEW_STAGE_REST",
+       "dataFileName": "ARCADE_NEW_STAGE_REST.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 280,
+       "worldName": "WI_DUNGEON_LOUNGE_RUBEN",
+       "dataFileName": "Elder_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 281,
+       "worldName": "WI_DUNGEON_LOUNGE_ELDER",
+       "dataFileName": "Elder_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 282,
+       "worldName": "WI_DUNGEON_LOUNGE_BESMA",
+       "dataFileName": "Elder_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 283,
+       "worldName": "WI_DUNGEON_LOUNGE_ALTERA",
+       "dataFileName": "Elder_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 284,
+       "worldName": "WI_DUNGEON_LOUNGE_PEITA",
+       "dataFileName": "Elder_Dungeon_Gate.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 328,
+       "worldName": "WI_DUNGEON_LOUNGE_VELDER",
+       "dataFileName": "Velder_DG.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 346,
+       "worldName": "WI_ELDER_BRIDGE_HOPE_PVPMAP",
+       "dataFileName": "Velder_Bridge_Hope_Stage_Pvp.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 347,
+       "worldName": "WI_WINTER_PVPMAP",
+       "dataFileName": "pvp_winter_Velder.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 354,
+       "worldName": "WI_EVENT_TREE_DAY_STAGE1",
+       "dataFileName": "Event_Tree_Day_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 355,
+       "worldName": "WI_EVENT_TREE_DAY_STAGE2",
+       "dataFileName": "Event_Tree_Day_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 356,
+       "worldName": "WI_EVENT_TREE_DAY_STAGE3",
+       "dataFileName": "Event_Tree_Day_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 357,
+       "worldName": "WI_EVENT_TREE_DAY_STAGE_BOSS",
+       "dataFileName": "Event_Tree_Day_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 380,
+       "worldName": "WI_RUBEN_EL_TREE_STAGE1",
+       "dataFileName": "Ruben_El_Tree_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 381,
+       "worldName": "WI_RUBEN_EL_TREE_STAGE2",
+       "dataFileName": "Ruben_El_Tree_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 382,
+       "worldName": "WI_RUBEN_EL_TREE_BOSS_STAGE",
+       "dataFileName": "Ruben_El_Tree_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 383,
+       "worldName": "WI_RUBEN_RUIN_OF_ELF_STAGE1",
+       "dataFileName": "Ruben_Ruin_Of_Elf_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 384,
+       "worldName": "WI_RUBEN_RUIN_OF_ELF_STAGE2",
+       "dataFileName": "Ruben_Ruin_Of_Elf_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 385,
+       "worldName": "WI_RUBEN_RUIN_OF_ELF_BOSS_STAGE",
+       "dataFileName": "Ruben_Ruin_Of_Elf_StageBoss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 386,
+       "worldName": "WI_RUBEN_SWAMP_STAGE1",
+       "dataFileName": "RUBEN_SWAMP_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 387,
+       "worldName": "WI_RUBEN_SWAMP_STAGE2",
+       "dataFileName": "RUBEN_SWAMP_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 388,
+       "worldName": "WI_RUBEN_SWAMP_STAGE3",
+       "dataFileName": "RUBEN_SWAMP_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 389,
+       "worldName": "WI_RUBEN_SWAMP_STAGE3_1",
+       "dataFileName": "RUBEN_SWAMP_Stage3-1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 390,
+       "worldName": "WI_RUBEN_SWAMP_BOSS_STAGE",
+       "dataFileName": "RUBEN_SWAMP_StageBoss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 411,
+       "worldName": "WI_EVENT_HALLOWEEN_STAGE1",
+       "dataFileName": "Event_Halloween_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 412,
+       "worldName": "WI_EVENT_HALLOWEEN_STAGE2",
+       "dataFileName": "Event_Halloween_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 413,
+       "worldName": "WI_EVENT_HALLOWEEN_STAGE3",
+       "dataFileName": "Event_Halloween_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 414,
+       "worldName": "WI_EVENT_HALLOWEEN_STAGE4",
+       "dataFileName": "Event_Halloween_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 415,
+       "worldName": "WI_EVENT_HALLOWEEN_STAGE5",
+       "dataFileName": "Event_Halloween_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 416,
+       "worldName": "WI_EVENT_HALLOWEEN_STAGE_BOSS",
+       "dataFileName": "Event_Halloween_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 420,
+       "worldName": "WI_VELDER_BATTLE_SHIP_STAGE",
+       "dataFileName": "Velder_Battle_Ship_Stage.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 421,
+       "worldName": "WI_HAMEL_BATTLE_SHIP_STAGE",
+       "dataFileName": "Hamel_Battle_Ship_Stage.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 422,
+       "worldName": "WI_HAMEL_RESIAM_STAGE1",
+       "dataFileName": "Hamel_Resiam_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 423,
+       "worldName": "WI_HAMEL_RESIAM_STAGE2",
+       "dataFileName": "Hamel_Resiam_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 424,
+       "worldName": "WI_HAMEL_RESIAM_STAGE3",
+       "dataFileName": "Hamel_Resiam_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 425,
+       "worldName": "WI_HAMEL_RESIAM_BOSS_STAGE",
+       "dataFileName": "Hamel_Resiam_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 426,
+       "worldName": "WI_HAMEL_WATERWAY_STAGE1",
+       "dataFileName": "Hamel_Waterway_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 427,
+       "worldName": "WI_HAMEL_WATERWAY_STAGE2",
+       "dataFileName": "Hamel_Waterway_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 428,
+       "worldName": "WI_HAMEL_WATERWAY_STAGE3",
+       "dataFileName": "Hamel_Waterway_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 429,
+       "worldName": "WI_HAMEL_WATERWAY_STAGE4",
+       "dataFileName": "Hamel_Waterway_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 430,
+       "worldName": "WI_HAMEL_WATERWAY_BOSS_STAGE",
+       "dataFileName": "Hamel_Waterway_BossStage.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 431,
+       "worldName": "WI_HAMEL_RESIAM_UNDERWATER_STAGE1",
+       "dataFileName": "Hamel_Resiam_Underwater_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 432,
+       "worldName": "WI_HAMEL_RESIAM_UNDERWATER_STAGE2",
+       "dataFileName": "Hamel_Resiam_Underwater_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 433,
+       "worldName": "WI_HAMEL_RESIAM_UNDERWATER_STAGE3",
+       "dataFileName": "Hamel_Resiam_Underwater_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 434,
+       "worldName": "WI_HAMEL_RESIAM_UNDERWATER_STAGE4",
+       "dataFileName": "Hamel_Resiam_Underwater_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 435,
+       "worldName": "WI_HAMEL_RESIAM_UNDERWATER_BOSS_STAGE",
+       "dataFileName": "Hamel_Resiam_Underwater_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 436,
+       "worldName": "WI_HAMEL_WATERWAY_CORE_STAGE1",
+       "dataFileName": "Hamel_WATERWAY_CORE_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 437,
+       "worldName": "WI_HAMEL_WATERWAY_CORE_STAGE2",
+       "dataFileName": "Hamel_WATERWAY_CORE_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 438,
+       "worldName": "WI_HAMEL_WATERWAY_CORE_STAGE3",
+       "dataFileName": "Hamel_WATERWAY_CORE_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 439,
+       "worldName": "WI_HAMEL_WATERWAY_CORE_STAGE4",
+       "dataFileName": "Hamel_WATERWAY_CORE_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 441,
+       "worldName": "WI_HAMEL_WATERWAY_CORE_STAGE5",
+       "dataFileName": "Hamel_WATERWAY_CORE_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 442,
+       "worldName": "WI_HAMEL_WATERWAY_CORE_BOSS_STAGE",
+       "dataFileName": "Hamel_WATERWAY_CORE_Stage_Boss.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 443,
+       "worldName": "WI_HAMEL_RESIAM_STAGE3_1",
+       "dataFileName": "Hamel_Resiam_Stage3_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 447,
+       "worldName": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE1",
+       "dataFileName": "Hamel_Cave_Of_Magmanta_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 448,
+       "worldName": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE2",
+       "dataFileName": "Hamel_Cave_Of_Magmanta_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 449,
+       "worldName": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE3",
+       "dataFileName": "Hamel_Cave_Of_Magmanta_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 452,
+       "worldName": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE3_1",
+       "dataFileName": "Hamel_Cave_Of_Magmanta_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 450,
+       "worldName": "WI_HAMEL_CAVE_OF_MAGMANTA_STAGE4",
+       "dataFileName": "Hamel_Cave_Of_Magmanta_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 451,
+       "worldName": "WI_HAMEL_CAVE_OF_MAGMANTA_BOSS_STAGE",
+       "dataFileName": "Hamel_Cave_Of_Magmanta_Boss_Stage.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 453,
+       "worldName": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE1",
+       "dataFileName": "Hamel_Frozen_Water_Temple_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 454,
+       "worldName": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE2",
+       "dataFileName": "Hamel_Frozen_Water_Temple_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 455,
+       "worldName": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE2_1",
+       "dataFileName": "Hamel_Frozen_Water_Temple_Stage2_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 456,
+       "worldName": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE3",
+       "dataFileName": "Hamel_Frozen_Water_Temple_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 457,
+       "worldName": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE3_1",
+       "dataFileName": "Hamel_Frozen_Water_Temple_Stage3_1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 458,
+       "worldName": "WI_HAMEL_FROZEN_WATER_TEMPLE_STAGE4",
+       "dataFileName": "Hamel_Frozen_Water_Temple_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 459,
+       "worldName": "WI_HAMEL_FROZEN_WATER_TEMPLE_B0SS_STAGE",
+       "dataFileName": "Hamel_Frozen_Water_Temple_Boss_Stage.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 460,
+       "worldName": "WI_HAMEL_FROZEN_WATER_HALL_STAGE1",
+       "dataFileName": "Hamel_Frozen_Water_Hall_Stage1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 461,
+       "worldName": "WI_HAMEL_FROZEN_WATER_HALL_STAGE2",
+       "dataFileName": "Hamel_Frozen_Water_Hall_Stage2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 462,
+       "worldName": "WI_HAMEL_FROZEN_WATER_HALL_STAGE3",
+       "dataFileName": "Hamel_Frozen_Water_Hall_Stage3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 463,
+       "worldName": "WI_HAMEL_FROZEN_WATER_HALL_STAGE4",
+       "dataFileName": "Hamel_Frozen_Water_Hall_Stage4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 464,
+       "worldName": "WI_HAMEL_FROZEN_WATER_HALL_STAGE5",
+       "dataFileName": "Hamel_Frozen_Water_Hall_Stage5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 465,
+       "worldName": "WI_HAMEL_FROZEN_WATER_HALL_BOSS_STAGE",
+       "dataFileName": "Hamel_Frozen_Water_Hall_Boss_Stage.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 444,
+       "worldName": "WI_DEFENCE_DUNGEON_NORMAL_STAGE",
+       "dataFileName": "Deffence_Normal.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 445,
+       "worldName": "WI_DEFENCE_DUNGEON_HARD_STAGE",
+       "dataFileName": "Deffence_Hard.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 446,
+       "worldName": "WI_DEFENCE_DUNGEON_EXPERT_STAGE",
+       "dataFileName": "Deffence_Expert.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 466,
+       "worldName": "WI_VELDER_SECRET_STAGE1",
+       "dataFileName": "VELDER_SECRET_STAGE1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 467,
+       "worldName": "WI_VELDER_SECRET_STAGE2",
+       "dataFileName": "VELDER_SECRET_STAGE2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 468,
+       "worldName": "WI_VELDER_SECRET_STAGE3",
+       "dataFileName": "VELDER_SECRET_STAGE3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 469,
+       "worldName": "WI_VELDER_SECRET_STAGE4",
+       "dataFileName": "VELDER_SECRET_STAGE4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 470,
+       "worldName": "WI_VELDER_SECRET_STAGE5",
+       "dataFileName": "VELDER_SECRET_STAGE5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 471,
+       "worldName": "WI_VELDER_SECRET_BOSS_STAGE",
+       "dataFileName": "VELDER_SECRET_BOSS_STAGE.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 472,
+       "worldName": "WI_VELDER_SECRET_EXTRA_STAGE1",
+       "dataFileName": "VELDER_SECRET_Extra_STAGE1.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 473,
+       "worldName": "WI_VELDER_SECRET_EXTRA_STAGE2",
+       "dataFileName": "VELDER_SECRET_Extra_STAGE2.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 474,
+       "worldName": "WI_VELDER_SECRET_EXTRA_STAGE3",
+       "dataFileName": "VELDER_SECRET_Extra_STAGE3.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 475,
+       "worldName": "WI_VELDER_SECRET_EXTRA_STAGE4",
+       "dataFileName": "VELDER_SECRET_Extra_STAGE4.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 476,
+       "worldName": "WI_VELDER_SECRET_EXTRA_STAGE5",
+       "dataFileName": "VELDER_SECRET_Extra_STAGE5.lua"
+      }
+     ],
+     [
+      {
+       "worldID": 477,
+       "worldName": "WI_VELDER_SECRET_BOSS_STAGE",
+       "dataFileName": "VELDER_SECRET_EXTRA_BOSS_STAGE.lua"
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,4823 @@
+{
+ "classes": [
+  {
+   "line": 50998,
+   "helper": "sub_42F3F0",
+   "name": "D3DXVECTOR2"
+  },
+  {
+   "line": 51002,
+   "helper": "sub_42F4C0",
+   "name": "D3DXVECTOR3"
+  },
+  {
+   "line": 51007,
+   "helper": "sub_42F590",
+   "name": "D3DXCOLOR"
+  },
+  {
+   "line": 51013,
+   "helper": "sub_42F660",
+   "name": "RenderParam"
+  },
+  {
+   "line": 51053,
+   "helper": "sub_42F730",
+   "name": "UIStringData"
+  },
+  {
+   "line": 51054,
+   "helper": "sub_438D40",
+   "name": "SetMsg"
+  },
+  {
+   "line": 51070,
+   "helper": "sub_42F800",
+   "name": "CKTDXTimer"
+  },
+  {
+   "line": 51071,
+   "helper": "sub_438DB0",
+   "name": "restart"
+  },
+  {
+   "line": 51072,
+   "helper": "sub_438E20",
+   "name": "elapsed"
+  },
+  {
+   "line": 51073,
+   "helper": "sub_42F8D0",
+   "name": "CKTDGMatrix"
+  },
+  {
+   "line": 51195,
+   "helper": "sub_42F9A0",
+   "name": "CKTDXCollision"
+  },
+  {
+   "line": 51196,
+   "helper": "sub_42FA70",
+   "name": "CollisionData"
+  },
+  {
+   "line": 51197,
+   "helper": "sub_438E90",
+   "name": "SetPoint1"
+  },
+  {
+   "line": 51198,
+   "helper": "sub_438E90",
+   "name": "SetPoint2"
+  },
+  {
+   "line": 51199,
+   "helper": "sub_42FB40",
+   "name": "CKTDXDeviceTexture"
+  },
+  {
+   "line": 51200,
+   "helper": "sub_438F00",
+   "name": "AddRect"
+  },
+  {
+   "line": 51201,
+   "helper": "sub_438F70",
+   "name": "RotateRect"
+  },
+  {
+   "line": 51202,
+   "helper": "sub_42FC10",
+   "name": "CKTDXDeviceXET"
+  },
+  {
+   "line": 51203,
+   "helper": "sub_438FE0",
+   "name": "AddChangeTexture"
+  },
+  {
+   "line": 51204,
+   "helper": "sub_439050",
+   "name": "SetMultiTexStage1"
+  },
+  {
+   "line": 51205,
+   "helper": "sub_439050",
+   "name": "SetMultiTexStage2"
+  },
+  {
+   "line": 51206,
+   "helper": "sub_43DB70",
+   "name": "AddAniData"
+  },
+  {
+   "line": 51207,
+   "helper": "sub_43DBE0",
+   "name": "AddAniDataByFrame"
+  },
+  {
+   "line": 51208,
+   "helper": "sub_43DC50",
+   "name": "CreateCollisionData"
+  },
+  {
+   "line": 51209,
+   "helper": "sub_42FCE0",
+   "name": "AniData"
+  },
+  {
+   "line": 51210,
+   "helper": "sub_4390C0",
+   "name": "SetTexChangeEvent"
+  },
+  {
+   "line": 51211,
+   "helper": "sub_42FDB0",
+   "name": "CKTDGObject"
+  },
+  {
+   "line": 51212,
+   "helper": "sub_439130",
+   "name": "SetLayer"
+  },
+  {
+   "line": 51213,
+   "helper": "sub_4391A0",
+   "name": "SetForceLayer"
+  },
+  {
+   "line": 51214,
+   "helper": "sub_4391A0",
+   "name": "SetAlphaObject"
+  },
+  {
+   "line": 51215,
+   "helper": "sub_439210",
+   "name": "SetScale"
+  },
+  {
+   "line": 51216,
+   "helper": "sub_4391A0",
+   "name": "SetOverUI"
+  },
+  {
+   "line": 51217,
+   "helper": "sub_42FE80",
+   "name": "CKTDGSkyDome"
+  },
+  {
+   "line": 51219,
+   "helper": "sub_43DCC0",
+   "name": "GetRenderParam"
+  },
+  {
+   "line": 51220,
+   "helper": "sub_439280",
+   "name": "SetTex0UVSpeed"
+  },
+  {
+   "line": 51221,
+   "helper": "sub_439280",
+   "name": "SetTex1UVSpeed"
+  },
+  {
+   "line": 51222,
+   "helper": "sub_439280",
+   "name": "SetTex2UVSpeed"
+  },
+  {
+   "line": 51223,
+   "helper": "sub_4392F0",
+   "name": "SetRotationSpeed"
+  },
+  {
+   "line": 51224,
+   "helper": "sub_439360",
+   "name": "SetDomeMesh"
+  },
+  {
+   "line": 51225,
+   "helper": "sub_439360",
+   "name": "SetMultiTexXET"
+  },
+  {
+   "line": 51226,
+   "helper": "sub_439360",
+   "name": "SetChangeTexXET"
+  },
+  {
+   "line": 51227,
+   "helper": "sub_4393D0",
+   "name": "SetViewTrace"
+  },
+  {
+   "line": 51228,
+   "helper": "sub_4393D0",
+   "name": "SetViewTraceXZ"
+  },
+  {
+   "line": 51229,
+   "helper": "sub_4393D0",
+   "name": "SetViewRotation"
+  },
+  {
+   "line": 51230,
+   "helper": "sub_439440",
+   "name": "SetPos"
+  },
+  {
+   "line": 51231,
+   "helper": "sub_4394B0",
+   "name": "SetFog"
+  },
+  {
+   "line": 51232,
+   "helper": "sub_42FFB0",
+   "name": "CKTDGLensFlare"
+  },
+  {
+   "line": 51234,
+   "helper": "sub_439520",
+   "name": "SetLightPosition"
+  },
+  {
+   "line": 51235,
+   "helper": "sub_4300E0",
+   "name": "CKTDGLineMap"
+  },
+  {
+   "line": 51236,
+   "helper": "sub_439590",
+   "name": "SetLandHeight"
+  },
+  {
+   "line": 51237,
+   "helper": "sub_439600",
+   "name": "SetTeamStartPos"
+  },
+  {
+   "line": 51238,
+   "helper": "sub_439670",
+   "name": "AddStartPos"
+  },
+  {
+   "line": 51239,
+   "helper": "sub_4396E0",
+   "name": "AddCameraData_LUA"
+  },
+  {
+   "line": 51240,
+   "helper": "sub_4396E0",
+   "name": "AddLine_LUA"
+  },
+  {
+   "line": 51241,
+   "helper": "sub_4396E0",
+   "name": "AddLineAnim_LUA"
+  },
+  {
+   "line": 51242,
+   "helper": "sub_439750",
+   "name": "GetRandomPosition_LUA"
+  },
+  {
+   "line": 51243,
+   "helper": "sub_4397C0",
+   "name": "GetRandomPosition"
+  },
+  {
+   "line": 51244,
+   "helper": "sub_439830",
+   "name": "GetRandomPositionDir"
+  },
+  {
+   "line": 51245,
+   "helper": "sub_4398A0",
+   "name": "GetNearest_LUA"
+  },
+  {
+   "line": 51246,
+   "helper": "sub_439910",
+   "name": "GetStartPosition"
+  },
+  {
+   "line": 51247,
+   "helper": "sub_4398A0",
+   "name": "GetLandPosition_LUA"
+  },
+  {
+   "line": 51248,
+   "helper": "sub_439980",
+   "name": "EnableLineData_LUA"
+  },
+  {
+   "line": 51249,
+   "helper": "sub_4399F0",
+   "name": "SetStartEndPosAtThisLineMap_LUA"
+  },
+  {
+   "line": 51250,
+   "helper": "sub_439A60",
+   "name": "GetNumLineData_LUA"
+  },
+  {
+   "line": 51251,
+   "helper": "sub_4396E0",
+   "name": "AddTrigger_LUA"
+  },
+  {
+   "line": 51252,
+   "helper": "sub_4301B0",
+   "name": "CKTDGFontManager"
+  },
+  {
+   "line": 51253,
+   "helper": "sub_439AD0",
+   "name": "CreateNewUIFont"
+  },
+  {
+   "line": 51254,
+   "helper": "sub_439B40",
+   "name": "CreateNewUIUKFont"
+  },
+  {
+   "line": 51293,
+   "helper": "sub_430280",
+   "name": "CKTDGUIDialog"
+  },
+  {
+   "line": 51294,
+   "helper": "sub_439BB0",
+   "name": "SetName"
+  },
+  {
+   "line": 51295,
+   "helper": "sub_439C20",
+   "name": "SetPos"
+  },
+  {
+   "line": 51296,
+   "helper": "sub_439C90",
+   "name": "SetModal"
+  },
+  {
+   "line": 51297,
+   "helper": "sub_43DD30",
+   "name": "CreatePicture"
+  },
+  {
+   "line": 51298,
+   "helper": "sub_43DDA0",
+   "name": "CreateButton"
+  },
+  {
+   "line": 51299,
+   "helper": "sub_43DE10",
+   "name": "CreateCheckBox"
+  },
+  {
+   "line": 51300,
+   "helper": "sub_43DE80",
+   "name": "CreateEditBox"
+  },
+  {
+   "line": 51301,
+   "helper": "sub_43DEF0",
+   "name": "CreateIMEEditBox"
+  },
+  {
+   "line": 51302,
+   "helper": "sub_43DF60",
+   "name": "CreateStatic"
+  },
+  {
+   "line": 51303,
+   "helper": "sub_43DFD0",
+   "name": "CreateRadioButton"
+  },
+  {
+   "line": 51304,
+   "helper": "sub_43E040",
+   "name": "CreateComboBox"
+  },
+  {
+   "line": 51305,
+   "helper": "sub_43E0B0",
+   "name": "CreateListBox"
+  },
+  {
+   "line": 51306,
+   "helper": "sub_43E120",
+   "name": "CreateSlider"
+  },
+  {
+   "line": 51307,
+   "helper": "sub_43E190",
+   "name": "CreateNavigation"
+  },
+  {
+   "line": 51308,
+   "helper": "sub_43E200",
+   "name": "CreateControlList"
+  },
+  {
+   "line": 51309,
+   "helper": "sub_43E270",
+   "name": "CreateSlot"
+  },
+  {
+   "line": 51310,
+   "helper": "sub_43E2E0",
+   "name": "CreateItem"
+  },
+  {
+   "line": 51311,
+   "helper": "sub_439D00",
+   "name": "AddControl"
+  },
+  {
+   "line": 51312,
+   "helper": "sub_439C90",
+   "name": "SetFront"
+  },
+  {
+   "line": 51313,
+   "helper": "sub_439D70",
+   "name": "Move"
+  },
+  {
+   "line": 51314,
+   "helper": "sub_439C90",
+   "name": "SetEnableMoveByDrag"
+  },
+  {
+   "line": 51315,
+   "helper": "sub_439DE0",
+   "name": "AddDummyPos"
+  },
+  {
+   "line": 51316,
+   "helper": "sub_439E50",
+   "name": "GetDummyPos"
+  },
+  {
+   "line": 51317,
+   "helper": "sub_439EC0",
+   "name": "AddDummyString"
+  },
+  {
+   "line": 51318,
+   "helper": "sub_43F990",
+   "name": "GetDummyString"
+  },
+  {
+   "line": 51319,
+   "helper": "sub_439EC0",
+   "name": "AddDummyInt"
+  },
+  {
+   "line": 51320,
+   "helper": "sub_439F30",
+   "name": "GetDummyInt"
+  },
+  {
+   "line": 51321,
+   "helper": "sub_43E350",
+   "name": "GetButton"
+  },
+  {
+   "line": 51322,
+   "helper": "sub_43E3C0",
+   "name": "GetCheckBox"
+  },
+  {
+   "line": 51323,
+   "helper": "sub_43E430",
+   "name": "GetComboBox"
+  },
+  {
+   "line": 51324,
+   "helper": "sub_43E4A0",
+   "name": "GetEditBox"
+  },
+  {
+   "line": 51325,
+   "helper": "sub_43E510",
+   "name": "GetIMEEdieBox"
+  },
+  {
+   "line": 51326,
+   "helper": "sub_43E580",
+   "name": "GetListBox"
+  },
+  {
+   "line": 51327,
+   "helper": "sub_43E5F0",
+   "name": "GetRadioButton"
+  },
+  {
+   "line": 51328,
+   "helper": "sub_43E660",
+   "name": "GetStatic"
+  },
+  {
+   "line": 51329,
+   "helper": "sub_439EC0",
+   "name": "SetLayer"
+  },
+  {
+   "line": 51330,
+   "helper": "sub_439FA0",
+   "name": "SetColor"
+  },
+  {
+   "line": 51331,
+   "helper": "sub_439C90",
+   "name": "SetCloseOnFocusOut"
+  },
+  {
+   "line": 51332,
+   "helper": "sub_439EC0",
+   "name": "SetCloseOnFocusOutEvent"
+  },
+  {
+   "line": 51333,
+   "helper": "sub_43A010",
+   "name": "ChangeSequenceByName"
+  },
+  {
+   "line": 51334,
+   "helper": "sub_43A080",
+   "name": "ChangeSequenceByNameAndPivot"
+  },
+  {
+   "line": 51335,
+   "helper": "sub_439C20",
+   "name": "SetSize"
+  },
+  {
+   "line": 51336,
+   "helper": "sub_439C90",
+   "name": "SetEnableDraggingRange"
+  },
+  {
+   "line": 51337,
+   "helper": "sub_439C20",
+   "name": "SetDraggingRangeCenter"
+  },
+  {
+   "line": 51338,
+   "helper": "sub_439C20",
+   "name": "SetDraggingRange"
+  },
+  {
+   "line": 51339,
+   "helper": "sub_439EC0",
+   "name": "SetCloseCustomUIEventID"
+  },
+  {
+   "line": 51340,
+   "helper": "sub_439EC0",
+   "name": "SetCustomMsgStopDragging"
+  },
+  {
+   "line": 51341,
+   "helper": "sub_439EC0",
+   "name": "SetCustomMsgStartDragging"
+  },
+  {
+   "line": 51342,
+   "helper": "sub_43A0F0",
+   "name": "SetTimeForSelfDelete"
+  },
+  {
+   "line": 51343,
+   "helper": "sub_430350",
+   "name": "CKTDGUIDialogManager"
+  },
+  {
+   "line": 51344,
+   "helper": "sub_43E6D0",
+   "name": "GetDialog"
+  },
+  {
+   "line": 51345,
+   "helper": "sub_43A160",
+   "name": "SetShow"
+  },
+  {
+   "line": 51346,
+   "helper": "sub_430420",
+   "name": "CKTDGUIControl"
+  },
+  {
+   "line": 51347,
+   "helper": "sub_43A1D0",
+   "name": "SetName"
+  },
+  {
+   "line": 51348,
+   "helper": "sub_43A1D0",
+   "name": "SetTabControlName"
+  },
+  {
+   "line": 51349,
+   "helper": "sub_43A1D0",
+   "name": "SetPrevTabControlName"
+  },
+  {
+   "line": 51350,
+   "helper": "sub_43A240",
+   "name": "SetOffsetPos"
+  },
+  {
+   "line": 51351,
+   "helper": "sub_43A2B0",
+   "name": "GetOffsetPos"
+  },
+  {
+   "line": 51352,
+   "helper": "sub_43A320",
+   "name": "SetColor"
+  },
+  {
+   "line": 51353,
+   "helper": "sub_43A390",
+   "name": "Move"
+  },
+  {
+   "line": 51354,
+   "helper": "sub_43A400",
+   "name": "SetEnable"
+  },
+  {
+   "line": 51355,
+   "helper": "sub_43A400",
+   "name": "SetShow"
+  },
+  {
+   "line": 51356,
+   "helper": "sub_43A470",
+   "name": "SetShowEnable"
+  },
+  {
+   "line": 51357,
+   "helper": "sub_43A400",
+   "name": "SetSound"
+  },
+  {
+   "line": 51358,
+   "helper": "sub_43A390",
+   "name": "RequestFocus"
+  },
+  {
+   "line": 51359,
+   "helper": "sub_43A4E0",
+   "name": "GetMouseOver"
+  },
+  {
+   "line": 51360,
+   "helper": "sub_43A390",
+   "name": "MoveStop"
+  },
+  {
+   "line": 51361,
+   "helper": "sub_43A4E0",
+   "name": "GetIsMoving"
+  },
+  {
+   "line": 51362,
+   "helper": "sub_43A550",
+   "name": "AddDummyPos"
+  },
+  {
+   "line": 51363,
+   "helper": "sub_43A5C0",
+   "name": "GetDummyPos"
+  },
+  {
+   "line": 51364,
+   "helper": "sub_43A1D0",
+   "name": "AddDummyString"
+  },
+  {
+   "line": 51365,
+   "helper": "sub_43FA00",
+   "name": "GetDummyString"
+  },
+  {
+   "line": 51366,
+   "helper": "sub_43A630",
+   "name": "AddDummyInt"
+  },
+  {
+   "line": 51367,
+   "helper": "sub_43A6A0",
+   "name": "GetDummyInt"
+  },
+  {
+   "line": 51368,
+   "helper": "sub_43A710",
+   "name": "SetOffsetMaximize"
+  },
+  {
+   "line": 51369,
+   "helper": "sub_43A780",
+   "name": "SetEnableLeftTop"
+  },
+  {
+   "line": 51370,
+   "helper": "sub_43A780",
+   "name": "SetEnableRightBottom"
+  },
+  {
+   "line": 51371,
+   "helper": "sub_43A630",
+   "name": "SetGuideDesc"
+  },
+  {
+   "line": 51372,
+   "helper": "sub_43A1D0",
+   "name": "SetGuideDescByString"
+  },
+  {
+   "line": 51373,
+   "helper": "sub_43A780",
+   "name": "SetGuideDescAbsolutePos"
+  },
+  {
+   "line": 51374,
+   "helper": "sub_43A780",
+   "name": "SetGuideDescOffsetPos"
+  },
+  {
+   "line": 51375,
+   "helper": "sub_4304F0",
+   "name": "CPictureData"
+  },
+  {
+   "line": 51376,
+   "helper": "sub_43A7F0",
+   "name": "SetTex2"
+  },
+  {
+   "line": 51377,
+   "helper": "sub_43A860",
+   "name": "SetTex"
+  },
+  {
+   "line": 51378,
+   "helper": "sub_43A8D0",
+   "name": "SetPoint"
+  },
+  {
+   "line": 51379,
+   "helper": "sub_43A940",
+   "name": "SetShow"
+  },
+  {
+   "line": 51380,
+   "helper": "sub_43A9B0",
+   "name": "SetPos"
+  },
+  {
+   "line": 51381,
+   "helper": "sub_43AA20",
+   "name": "SetMaximizeType"
+  },
+  {
+   "line": 51382,
+   "helper": "sub_43AA90",
+   "name": "SetEdge"
+  },
+  {
+   "line": 51383,
+   "helper": "sub_43AB00",
+   "name": "SetIndex"
+  },
+  {
+   "line": 51395,
+   "helper": "sub_4305C0",
+   "name": "CKTDGUIButton"
+  },
+  {
+   "line": 51397,
+   "helper": "sub_43AB70",
+   "name": "SetNormalTex"
+  },
+  {
+   "line": 51398,
+   "helper": "sub_43AB70",
+   "name": "SetOverTex"
+  },
+  {
+   "line": 51399,
+   "helper": "sub_43AB70",
+   "name": "SetDownTex"
+  },
+  {
+   "line": 51400,
+   "helper": "sub_43AB70",
+   "name": "SetDisableTex"
+  },
+  {
+   "line": 51401,
+   "helper": "sub_43ABE0",
+   "name": "SetNormalAnimTex"
+  },
+  {
+   "line": 51402,
+   "helper": "sub_43ABE0",
+   "name": "SetOverAnimTex"
+  },
+  {
+   "line": 51403,
+   "helper": "sub_43ABE0",
+   "name": "SetDownAnimTex"
+  },
+  {
+   "line": 51404,
+   "helper": "sub_43AC50",
+   "name": "SetNormalStatic"
+  },
+  {
+   "line": 51405,
+   "helper": "sub_43AC50",
+   "name": "SetOverStatic"
+  },
+  {
+   "line": 51406,
+   "helper": "sub_43AC50",
+   "name": "SetDownStatic"
+  },
+  {
+   "line": 51407,
+   "helper": "sub_43AC50",
+   "name": "SetDisableStatic"
+  },
+  {
+   "line": 51408,
+   "helper": "sub_43ABE0",
+   "name": "SetNormalPoint"
+  },
+  {
+   "line": 51409,
+   "helper": "sub_43ABE0",
+   "name": "SetOverPoint"
+  },
+  {
+   "line": 51410,
+   "helper": "sub_43ABE0",
+   "name": "SetDownPoint"
+  },
+  {
+   "line": 51411,
+   "helper": "sub_43ABE0",
+   "name": "SetDisablePoint"
+  },
+  {
+   "line": 51412,
+   "helper": "sub_43ABE0",
+   "name": "SetString"
+  },
+  {
+   "line": 51413,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseOut"
+  },
+  {
+   "line": 51414,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseOver"
+  },
+  {
+   "line": 51415,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseDown"
+  },
+  {
+   "line": 51416,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseUp"
+  },
+  {
+   "line": 51417,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseRightUp"
+  },
+  {
+   "line": 51418,
+   "helper": "sub_43AD30",
+   "name": "SetCustomFuncMouseOver"
+  },
+  {
+   "line": 51419,
+   "helper": "sub_43AD30",
+   "name": "SetCustomFuncMouseDown"
+  },
+  {
+   "line": 51420,
+   "helper": "sub_43AD30",
+   "name": "SetCustomFuncMouseUp"
+  },
+  {
+   "line": 51421,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseDblClk"
+  },
+  {
+   "line": 51422,
+   "helper": "sub_43ADA0",
+   "name": "SetEnableClick"
+  },
+  {
+   "line": 51423,
+   "helper": "sub_43AE10",
+   "name": "SetEdge"
+  },
+  {
+   "line": 51424,
+   "helper": "sub_43AE80",
+   "name": "SetEdge2"
+  },
+  {
+   "line": 51425,
+   "helper": "sub_43AD30",
+   "name": "ChangeMouseUpSound_LUA"
+  },
+  {
+   "line": 51426,
+   "helper": "sub_43AD30",
+   "name": "ChangeMouseDownSound_LUA"
+  },
+  {
+   "line": 51427,
+   "helper": "sub_43AD30",
+   "name": "ChangeMouseOverSound_LUA"
+  },
+  {
+   "line": 51428,
+   "helper": "sub_4306F0",
+   "name": "CKTDGUIStatic"
+  },
+  {
+   "line": 51430,
+   "helper": "sub_43AEF0",
+   "name": "AddPicture"
+  },
+  {
+   "line": 51431,
+   "helper": "sub_43AF60",
+   "name": "AddString"
+  },
+  {
+   "line": 51432,
+   "helper": "sub_43E740",
+   "name": "GetPicture"
+  },
+  {
+   "line": 51433,
+   "helper": "sub_43E7B0",
+   "name": "GetString"
+  },
+  {
+   "line": 51434,
+   "helper": "sub_43AFD0",
+   "name": "SetCustomMsgMouseDblClk"
+  },
+  {
+   "line": 51435,
+   "helper": "sub_43AFD0",
+   "name": "SetCustomMsgMouseUp"
+  },
+  {
+   "line": 51436,
+   "helper": "sub_430820",
+   "name": "CKTDGUICheckBox"
+  },
+  {
+   "line": 51438,
+   "helper": "sub_43B040",
+   "name": "SetNormalTex"
+  },
+  {
+   "line": 51439,
+   "helper": "sub_43B040",
+   "name": "SetOverTex"
+  },
+  {
+   "line": 51440,
+   "helper": "sub_43B040",
+   "name": "SetDisableTex"
+  },
+  {
+   "line": 51441,
+   "helper": "sub_43B040",
+   "name": "SetCheckedTex"
+  },
+  {
+   "line": 51442,
+   "helper": "sub_43B0B0",
+   "name": "SetBGPoint"
+  },
+  {
+   "line": 51443,
+   "helper": "sub_43B0B0",
+   "name": "SetCheckPoint"
+  },
+  {
+   "line": 51444,
+   "helper": "sub_43B120",
+   "name": "SetCustomMsgChecked"
+  },
+  {
+   "line": 51445,
+   "helper": "sub_43B120",
+   "name": "SetCustomMsgUnChecked"
+  },
+  {
+   "line": 51446,
+   "helper": "sub_43B190",
+   "name": "SetChecked"
+  },
+  {
+   "line": 51447,
+   "helper": "sub_43B200",
+   "name": "SetEmptyBGWhenChecked"
+  },
+  {
+   "line": 51448,
+   "helper": "sub_430950",
+   "name": "CKTDGUIEditBox"
+  },
+  {
+   "line": 51450,
+   "helper": "sub_43B270",
+   "name": "SetNormalTex"
+  },
+  {
+   "line": 51451,
+   "helper": "sub_43B270",
+   "name": "SetDisableTex"
+  },
+  {
+   "line": 51452,
+   "helper": "sub_43B2E0",
+   "name": "SetNormalPoint"
+  },
+  {
+   "line": 51453,
+   "helper": "sub_43B2E0",
+   "name": "SetDisablePoint"
+  },
+  {
+   "line": 51454,
+   "helper": "sub_43B2E0",
+   "name": "SetTextPoint"
+  },
+  {
+   "line": 51455,
+   "helper": "sub_43B350",
+   "name": "SetFont"
+  },
+  {
+   "line": 51456,
+   "helper": "sub_43B350",
+   "name": "SetCustomMsgChange"
+  },
+  {
+   "line": 51457,
+   "helper": "sub_43B350",
+   "name": "SetCustomMsgEnter"
+  },
+  {
+   "line": 51458,
+   "helper": "sub_43B3C0",
+   "name": "SetTextColor"
+  },
+  {
+   "line": 51459,
+   "helper": "sub_43B3C0",
+   "name": "SetSelectedTextColor"
+  },
+  {
+   "line": 51460,
+   "helper": "sub_43B3C0",
+   "name": "SetSelectedBackColor"
+  },
+  {
+   "line": 51461,
+   "helper": "sub_43B3C0",
+   "name": "SetCaretColor"
+  },
+  {
+   "line": 51462,
+   "helper": "sub_43B3C0",
+   "name": "SetOutlineColor"
+  },
+  {
+   "line": 51463,
+   "helper": "sub_43B430",
+   "name": "SetHideChar"
+  },
+  {
+   "line": 51464,
+   "helper": "sub_430A80",
+   "name": "CKTDGUIIMEEditBox"
+  },
+  {
+   "line": 51466,
+   "helper": "sub_43B4A0",
+   "name": "SetNormalTex"
+  },
+  {
+   "line": 51467,
+   "helper": "sub_43B4A0",
+   "name": "SetDisableTex"
+  },
+  {
+   "line": 51468,
+   "helper": "sub_43B510",
+   "name": "SetNormalPoint"
+  },
+  {
+   "line": 51469,
+   "helper": "sub_43B510",
+   "name": "SetDisablePoint"
+  },
+  {
+   "line": 51470,
+   "helper": "sub_43B510",
+   "name": "SetTextPoint"
+  },
+  {
+   "line": 51471,
+   "helper": "sub_43B580",
+   "name": "SetFont"
+  },
+  {
+   "line": 51472,
+   "helper": "sub_43B5F0",
+   "name": "SetText"
+  },
+  {
+   "line": 51473,
+   "helper": "sub_43B580",
+   "name": "SetCustomMsgChange"
+  },
+  {
+   "line": 51474,
+   "helper": "sub_43B580",
+   "name": "SetCustomMsgEnter"
+  },
+  {
+   "line": 51475,
+   "helper": "sub_43B580",
+   "name": "SetCustomMsgFocusOut"
+  },
+  {
+   "line": 51476,
+   "helper": "sub_43B580",
+   "name": "SetCustomMsgFocusIn"
+  },
+  {
+   "line": 51477,
+   "helper": "sub_43B660",
+   "name": "SetTextColor"
+  },
+  {
+   "line": 51478,
+   "helper": "sub_43B660",
+   "name": "SetSelectedTextColor"
+  },
+  {
+   "line": 51479,
+   "helper": "sub_43B660",
+   "name": "SetSelectedBackColor"
+  },
+  {
+   "line": 51480,
+   "helper": "sub_43B660",
+   "name": "SetCaretColor"
+  },
+  {
+   "line": 51481,
+   "helper": "sub_43B660",
+   "name": "SetOutlineColor"
+  },
+  {
+   "line": 51482,
+   "helper": "sub_43B580",
+   "name": "SetLengthLimit"
+  },
+  {
+   "line": 51483,
+   "helper": "sub_43B6D0",
+   "name": "SetOneCharMode"
+  },
+  {
+   "line": 51484,
+   "helper": "sub_43B6D0",
+   "name": "SetOnlyNumMode"
+  },
+  {
+   "line": 51485,
+   "helper": "sub_43B740",
+   "name": "SetDefTextAlign"
+  },
+  {
+   "line": 51486,
+   "helper": "sub_43B7B0",
+   "name": "SetMultiLineOption"
+  },
+  {
+   "line": 51487,
+   "helper": "sub_43B580",
+   "name": "SetWidthLimit"
+  },
+  {
+   "line": 51488,
+   "helper": "sub_43B580",
+   "name": "SetLineLimit"
+  },
+  {
+   "line": 51489,
+   "helper": "sub_43B820",
+   "name": "SetOnlyNumAndEnglishMode"
+  },
+  {
+   "line": 51490,
+   "helper": "sub_43B580",
+   "name": "SetByteLimit"
+  },
+  {
+   "line": 51491,
+   "helper": "sub_43B6D0",
+   "name": "SetAutoChangeBigEnglish"
+  },
+  {
+   "line": 51492,
+   "helper": "sub_430BB0",
+   "name": "CKTDGUIRadioButton"
+  },
+  {
+   "line": 51494,
+   "helper": "sub_43B890",
+   "name": "SetNormalTex"
+  },
+  {
+   "line": 51495,
+   "helper": "sub_43B890",
+   "name": "SetOverTex"
+  },
+  {
+   "line": 51496,
+   "helper": "sub_43B890",
+   "name": "SetDisableTex"
+  },
+  {
+   "line": 51497,
+   "helper": "sub_43B890",
+   "name": "SetCheckedTex"
+  },
+  {
+   "line": 51498,
+   "helper": "sub_43B900",
+   "name": "SetDisabledPoint"
+  },
+  {
+   "line": 51499,
+   "helper": "sub_43B900",
+   "name": "SetBGPoint"
+  },
+  {
+   "line": 51500,
+   "helper": "sub_43B900",
+   "name": "SetBGMouseOverPoint"
+  },
+  {
+   "line": 51501,
+   "helper": "sub_43B900",
+   "name": "SetRBPoint"
+  },
+  {
+   "line": 51502,
+   "helper": "sub_43B900",
+   "name": "SetCheckPoint"
+  },
+  {
+   "line": 51503,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgChecked"
+  },
+  {
+   "line": 51504,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgUnChecked"
+  },
+  {
+   "line": 51505,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgDoubleClicked"
+  },
+  {
+   "line": 51506,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgRButtonUp"
+  },
+  {
+   "line": 51507,
+   "helper": "sub_43B970",
+   "name": "SetGroupID"
+  },
+  {
+   "line": 51508,
+   "helper": "sub_43B900",
+   "name": "SetString"
+  },
+  {
+   "line": 51509,
+   "helper": "sub_43B9E0",
+   "name": "SetChecked"
+  },
+  {
+   "line": 51510,
+   "helper": "sub_43B9E0",
+   "name": "SetShowOffBGByCheck"
+  },
+  {
+   "line": 51511,
+   "helper": "sub_43B9E0",
+   "name": "SetFixOverByCheck"
+  },
+  {
+   "line": 51512,
+   "helper": "sub_43E820",
+   "name": "GetCheckedControl"
+  },
+  {
+   "line": 51513,
+   "helper": "sub_43B9E0",
+   "name": "SetEnableDoubleClick"
+  },
+  {
+   "line": 51514,
+   "helper": "sub_43B9E0",
+   "name": "SetEnableCheckToggle"
+  },
+  {
+   "line": 51515,
+   "helper": "sub_43B970",
+   "name": "SetGroupMaxCheckCount"
+  },
+  {
+   "line": 51516,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgMouseOut"
+  },
+  {
+   "line": 51517,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgMouseOver"
+  },
+  {
+   "line": 51518,
+   "helper": "sub_43BA50",
+   "name": "SetCheckedEdge"
+  },
+  {
+   "line": 51519,
+   "helper": "sub_430CE0",
+   "name": "CKTDGUIComboBox"
+  },
+  {
+   "line": 51521,
+   "helper": "sub_43BAC0",
+   "name": "SetTextTex"
+  },
+  {
+   "line": 51522,
+   "helper": "sub_43BAC0",
+   "name": "SetDropdownTex"
+  },
+  {
+   "line": 51523,
+   "helper": "sub_43BAC0",
+   "name": "SetDropdownTextTex"
+  },
+  {
+   "line": 51524,
+   "helper": "sub_43BAC0",
+   "name": "SetButtonTex"
+  },
+  {
+   "line": 51525,
+   "helper": "sub_43BAC0",
+   "name": "SetButtonMouseOverTex"
+  },
+  {
+   "line": 51526,
+   "helper": "sub_43BAC0",
+   "name": "SetButtonMouseDownTex"
+  },
+  {
+   "line": 51527,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarDownButtonTex"
+  },
+  {
+   "line": 51528,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarDownButtonDownTex"
+  },
+  {
+   "line": 51529,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarThumbTex"
+  },
+  {
+   "line": 51530,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarTrackTex"
+  },
+  {
+   "line": 51531,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarUpButtonTex"
+  },
+  {
+   "line": 51532,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarUpButtonDownTex"
+  },
+  {
+   "line": 51533,
+   "helper": "sub_43BB30",
+   "name": "SetPos"
+  },
+  {
+   "line": 51534,
+   "helper": "sub_43BB30",
+   "name": "SetSize"
+  },
+  {
+   "line": 51535,
+   "helper": "sub_43BB30",
+   "name": "SetTextStringOffsetPos"
+  },
+  {
+   "line": 51536,
+   "helper": "sub_43BB30",
+   "name": "SetTextPos"
+  },
+  {
+   "line": 51537,
+   "helper": "sub_43BB30",
+   "name": "SetTextSize"
+  },
+  {
+   "line": 51538,
+   "helper": "sub_43BB30",
+   "name": "SetButtonPos"
+  },
+  {
+   "line": 51539,
+   "helper": "sub_43BB30",
+   "name": "SetButtonSize"
+  },
+  {
+   "line": 51540,
+   "helper": "sub_43BBA0",
+   "name": "SetDropHeight"
+  },
+  {
+   "line": 51541,
+   "helper": "sub_43BC10",
+   "name": "SetStaticHeight"
+  },
+  {
+   "line": 51542,
+   "helper": "sub_43BB30",
+   "name": "SetButtonAddSize"
+  },
+  {
+   "line": 51543,
+   "helper": "sub_43BC80",
+   "name": "SetString"
+  },
+  {
+   "line": 51544,
+   "helper": "sub_43BCF0",
+   "name": "AddItem"
+  },
+  {
+   "line": 51545,
+   "helper": "sub_43BD60",
+   "name": "AddControl"
+  },
+  {
+   "line": 51546,
+   "helper": "sub_43BC80",
+   "name": "InitScrollBar"
+  },
+  {
+   "line": 51547,
+   "helper": "sub_43BC10",
+   "name": "SetCustomMsgSelectionChanged"
+  },
+  {
+   "line": 51548,
+   "helper": "sub_43BC10",
+   "name": "SetCustomMsgOpenDropdown"
+  },
+  {
+   "line": 51549,
+   "helper": "sub_43BC10",
+   "name": "SetCustomMsgCloseDropdown"
+  },
+  {
+   "line": 51550,
+   "helper": "sub_43BDD0",
+   "name": "SetSelectedByIndex"
+  },
+  {
+   "line": 51551,
+   "helper": "sub_43BC80",
+   "name": "SetUnSelected"
+  },
+  {
+   "line": 51552,
+   "helper": "sub_43BE40",
+   "name": "SetReverseDropdown"
+  },
+  {
+   "line": 51553,
+   "helper": "sub_43BE40",
+   "name": "SetSelectTextShow"
+  },
+  {
+   "line": 51554,
+   "helper": "sub_430E10",
+   "name": "CKTDGUIListBox"
+  },
+  {
+   "line": 51556,
+   "helper": "sub_43BEB0",
+   "name": "SetButtonMouseOverTex"
+  },
+  {
+   "line": 51557,
+   "helper": "sub_43BEB0",
+   "name": "SetTextTex"
+  },
+  {
+   "line": 51558,
+   "helper": "sub_43BEB0",
+   "name": "SetBoundingBoxTex"
+  },
+  {
+   "line": 51559,
+   "helper": "sub_43BF20",
+   "name": "SetScrollBarWidth"
+  },
+  {
+   "line": 51560,
+   "helper": "sub_43BF90",
+   "name": "SetScrollBarPos"
+  },
+  {
+   "line": 51561,
+   "helper": "sub_43BF90",
+   "name": "SetScrollBarSize"
+  },
+  {
+   "line": 51562,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarDownButtonTex"
+  },
+  {
+   "line": 51563,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarDownButtonDownTex"
+  },
+  {
+   "line": 51564,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarThumbTex"
+  },
+  {
+   "line": 51565,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarTrackTex"
+  },
+  {
+   "line": 51566,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarUpButtonTex"
+  },
+  {
+   "line": 51567,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarUpButtonDownTex"
+  },
+  {
+   "line": 51568,
+   "helper": "sub_43BF90",
+   "name": "SetPos"
+  },
+  {
+   "line": 51569,
+   "helper": "sub_43BF90",
+   "name": "SetSize"
+  },
+  {
+   "line": 51570,
+   "helper": "sub_43BF20",
+   "name": "SetStaticHeight"
+  },
+  {
+   "line": 51571,
+   "helper": "sub_43BF90",
+   "name": "SetScrollBarTrackRange"
+  },
+  {
+   "line": 51572,
+   "helper": "sub_43C000",
+   "name": "SetString"
+  },
+  {
+   "line": 51573,
+   "helper": "sub_43C000",
+   "name": "SetGroupString"
+  },
+  {
+   "line": 51574,
+   "helper": "sub_43C070",
+   "name": "AddItem"
+  },
+  {
+   "line": 51575,
+   "helper": "sub_43BF20",
+   "name": "SetCustomMsgSelection"
+  },
+  {
+   "line": 51576,
+   "helper": "sub_43BF20",
+   "name": "SetCustomMsgSelection_End"
+  },
+  {
+   "line": 51577,
+   "helper": "sub_43BF20",
+   "name": "SetCustomMsgItemDoubleClick"
+  },
+  {
+   "line": 51578,
+   "helper": "sub_43BF20",
+   "name": "SetCustomMsgSelectionByRButton"
+  },
+  {
+   "line": 51579,
+   "helper": "sub_43E890",
+   "name": "InitScrollBar"
+  },
+  {
+   "line": 51580,
+   "helper": "sub_43C000",
+   "name": "SetMultiSelection"
+  },
+  {
+   "line": 51581,
+   "helper": "sub_43C0E0",
+   "name": "AddControl"
+  },
+  {
+   "line": 51582,
+   "helper": "sub_43C150",
+   "name": "SetIgnoreListClick"
+  },
+  {
+   "line": 51583,
+   "helper": "sub_43C150",
+   "name": "SetUseItemDisappear"
+  },
+  {
+   "line": 51584,
+   "helper": "sub_43C150",
+   "name": "SetUpdateScrollBarOnUpdate"
+  },
+  {
+   "line": 51585,
+   "helper": "sub_43C150",
+   "name": "SetScrollToEndOnUpdateRects"
+  },
+  {
+   "line": 51586,
+   "helper": "sub_430F40",
+   "name": "CKTDGUIScrollBar"
+  },
+  {
+   "line": 51588,
+   "helper": "sub_43C1C0",
+   "name": "SetEnableTrack"
+  },
+  {
+   "line": 51589,
+   "helper": "sub_43C1C0",
+   "name": "SetEnableThumb"
+  },
+  {
+   "line": 51590,
+   "helper": "sub_431070",
+   "name": "CKTDGUISlider"
+  },
+  {
+   "line": 51592,
+   "helper": "sub_43C230",
+   "name": "SetButtonTex"
+  },
+  {
+   "line": 51593,
+   "helper": "sub_43C230",
+   "name": "SetBGTex"
+  },
+  {
+   "line": 51594,
+   "helper": "sub_43C2A0",
+   "name": "SetPos"
+  },
+  {
+   "line": 51595,
+   "helper": "sub_43C2A0",
+   "name": "SetSize"
+  },
+  {
+   "line": 51596,
+   "helper": "sub_43C2A0",
+   "name": "SetButtonSize"
+  },
+  {
+   "line": 51597,
+   "helper": "sub_43C2A0",
+   "name": "SetRange"
+  },
+  {
+   "line": 51598,
+   "helper": "sub_43C310",
+   "name": "SetValue"
+  },
+  {
+   "line": 51599,
+   "helper": "sub_43C310",
+   "name": "SetCustomMsgValueChanged"
+  },
+  {
+   "line": 51600,
+   "helper": "sub_4311A0",
+   "name": "CKTDGUINavigation"
+  },
+  {
+   "line": 51602,
+   "helper": "sub_43C380",
+   "name": "SetBGTex_LUA"
+  },
+  {
+   "line": 51603,
+   "helper": "sub_43C380",
+   "name": "SetWindowTex_LUA"
+  },
+  {
+   "line": 51604,
+   "helper": "sub_43C3F0",
+   "name": "SetBGPoint_LUA"
+  },
+  {
+   "line": 51605,
+   "helper": "sub_43C3F0",
+   "name": "SetWindowPoint_LUA"
+  },
+  {
+   "line": 51606,
+   "helper": "sub_43C460",
+   "name": "SetCustomMsgLButtonDown"
+  },
+  {
+   "line": 51607,
+   "helper": "sub_43C460",
+   "name": "SetCustomMsgMouseDragging"
+  },
+  {
+   "line": 51608,
+   "helper": "sub_4312D0",
+   "name": "CKTDGUIContolList"
+  },
+  {
+   "line": 51610,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarDownButtonTex"
+  },
+  {
+   "line": 51611,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarDownButtonDownTex"
+  },
+  {
+   "line": 51612,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarThumbTex"
+  },
+  {
+   "line": 51613,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarTrackTex"
+  },
+  {
+   "line": 51614,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarUpButtonTex"
+  },
+  {
+   "line": 51615,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarUpButtonDownTex"
+  },
+  {
+   "line": 51616,
+   "helper": "sub_43C540",
+   "name": "SetXScrollBarPos"
+  },
+  {
+   "line": 51617,
+   "helper": "sub_43C540",
+   "name": "SetXScrollBarSize"
+  },
+  {
+   "line": 51618,
+   "helper": "sub_43C5B0",
+   "name": "SetShowEnableXScroolBar"
+  },
+  {
+   "line": 51619,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarDownButtonTex"
+  },
+  {
+   "line": 51620,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarDownButtonDownTex"
+  },
+  {
+   "line": 51621,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarThumbTex"
+  },
+  {
+   "line": 51622,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarTrackTex"
+  },
+  {
+   "line": 51623,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarUpButtonTex"
+  },
+  {
+   "line": 51624,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarUpButtonDownTex"
+  },
+  {
+   "line": 51625,
+   "helper": "sub_43C540",
+   "name": "SetYScrollBarPos"
+  },
+  {
+   "line": 51626,
+   "helper": "sub_43C540",
+   "name": "SetYScrollBarSize"
+  },
+  {
+   "line": 51627,
+   "helper": "sub_43C5B0",
+   "name": "SetShowEnableYScroolBar"
+  },
+  {
+   "line": 51628,
+   "helper": "sub_43E900",
+   "name": "InitXScrollBar"
+  },
+  {
+   "line": 51629,
+   "helper": "sub_43E900",
+   "name": "InitYScrollBar"
+  },
+  {
+   "line": 51630,
+   "helper": "sub_43C620",
+   "name": "SetPos"
+  },
+  {
+   "line": 51631,
+   "helper": "sub_43C690",
+   "name": "InsertItem"
+  },
+  {
+   "line": 51632,
+   "helper": "sub_43C540",
+   "name": "SetScrollOffset"
+  },
+  {
+   "line": 51633,
+   "helper": "sub_43C700",
+   "name": "SetViewSize"
+  },
+  {
+   "line": 51634,
+   "helper": "sub_43C770",
+   "name": "SetCustomMsgScroll"
+  },
+  {
+   "line": 51635,
+   "helper": "sub_431400",
+   "name": "CKTDGUISlot"
+  },
+  {
+   "line": 51637,
+   "helper": "sub_43C7E0",
+   "name": "SetDraggingSlotColor"
+  },
+  {
+   "line": 51638,
+   "helper": "sub_43C7E0",
+   "name": "SetDraggedSlotColor"
+  },
+  {
+   "line": 51639,
+   "helper": "sub_43C7E0",
+   "name": "SetDraggingSlotColor"
+  },
+  {
+   "line": 51640,
+   "helper": "sub_43E970",
+   "name": "GetDroppedSlot"
+  },
+  {
+   "line": 51641,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseOut"
+  },
+  {
+   "line": 51642,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseOver"
+  },
+  {
+   "line": 51643,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseDown"
+  },
+  {
+   "line": 51644,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseUp"
+  },
+  {
+   "line": 51645,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseRightUp"
+  },
+  {
+   "line": 51646,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgDropped"
+  },
+  {
+   "line": 51647,
+   "helper": "sub_43C8C0",
+   "name": "SetItemTex"
+  },
+  {
+   "line": 51648,
+   "helper": "sub_43C930",
+   "name": "SetItemTex2"
+  },
+  {
+   "line": 51649,
+   "helper": "sub_43C8C0",
+   "name": "SetMouseOverTex"
+  },
+  {
+   "line": 51650,
+   "helper": "sub_43C9A0",
+   "name": "SetString"
+  },
+  {
+   "line": 51651,
+   "helper": "sub_43C9A0",
+   "name": "SetPoint"
+  },
+  {
+   "line": 51652,
+   "helper": "sub_43C9A0",
+   "name": "SetMouseOverPoint"
+  },
+  {
+   "line": 51653,
+   "helper": "sub_43CA10",
+   "name": "SetDragable"
+  },
+  {
+   "line": 51654,
+   "helper": "sub_43CA80",
+   "name": "GetDragable"
+  },
+  {
+   "line": 51655,
+   "helper": "sub_43C850",
+   "name": "SetID"
+  },
+  {
+   "line": 51656,
+   "helper": "sub_431530",
+   "name": "CKTDGUIItem"
+  },
+  {
+   "line": 51658,
+   "helper": "sub_431660",
+   "name": "CKTDGParticleSystem"
+  },
+  {
+   "line": 51659,
+   "helper": "sub_43E9E0",
+   "name": "CreateSequence_LUA"
+  },
+  {
+   "line": 51660,
+   "helper": "sub_43CAF0",
+   "name": "DestroyInstance"
+  },
+  {
+   "line": 51661,
+   "helper": "sub_43CB60",
+   "name": "IsLiveInstance"
+  },
+  {
+   "line": 51662,
+   "helper": "sub_431730",
+   "name": "CParticleEventSequence"
+  },
+  {
+   "line": 51664,
+   "helper": "sub_43CBD0",
+   "name": "SetLandPosition"
+  },
+  {
+   "line": 51665,
+   "helper": "sub_43CC40",
+   "name": "GetPosition"
+  },
+  {
+   "line": 51666,
+   "helper": "sub_43CCB0",
+   "name": "SetBlackHolePosition"
+  },
+  {
+   "line": 51667,
+   "helper": "sub_43CD20",
+   "name": "UseLookPoint"
+  },
+  {
+   "line": 51668,
+   "helper": "sub_43CD90",
+   "name": "SetLookPoint"
+  },
+  {
+   "line": 51669,
+   "helper": "sub_43CE00",
+   "name": "SetPosition"
+  },
+  {
+   "line": 51670,
+   "helper": "sub_43CE70",
+   "name": "SetAutoDie"
+  },
+  {
+   "line": 51671,
+   "helper": "sub_43CD90",
+   "name": "SetAddRotate"
+  },
+  {
+   "line": 51672,
+   "helper": "sub_43CCB0",
+   "name": "SetAxisAngle"
+  },
+  {
+   "line": 51673,
+   "helper": "sub_43CEE0",
+   "name": "ChangeTexForce_LUA"
+  },
+  {
+   "line": 51674,
+   "helper": "sub_43CCB0",
+   "name": "SetScaleFactor"
+  },
+  {
+   "line": 51675,
+   "helper": "sub_43CF50",
+   "name": "GetHandle"
+  },
+  {
+   "line": 51676,
+   "helper": "sub_43CFC0",
+   "name": "SetDrawCount"
+  },
+  {
+   "line": 51677,
+   "helper": "sub_431860",
+   "name": "CParticleEventSequenceHandle"
+  },
+  {
+   "line": 51678,
+   "helper": "sub_431930",
+   "name": "CKTDGXMeshPlayer"
+  },
+  {
+   "line": 51679,
+   "helper": "sub_43EA50",
+   "name": "CreateInstance_LUA"
+  },
+  {
+   "line": 51680,
+   "helper": "sub_43D030",
+   "name": "DestroyInstance"
+  },
+  {
+   "line": 51681,
+   "helper": "sub_43D0A0",
+   "name": "IsLiveInstanceHandle"
+  },
+  {
+   "line": 51682,
+   "helper": "sub_43D110",
+   "name": "IsLiveInstance"
+  },
+  {
+   "line": 51683,
+   "helper": "sub_431A00",
+   "name": "CKTDGXMeshPlayer::CXMeshInstance"
+  },
+  {
+   "line": 51684,
+   "helper": "sub_43D180",
+   "name": "SetPos"
+  },
+  {
+   "line": 51685,
+   "helper": "sub_43D180",
+   "name": "SetRotateDegree"
+  },
+  {
+   "line": 51686,
+   "helper": "sub_43D180",
+   "name": "SetMoveAxisAngleDegree"
+  },
+  {
+   "line": 51687,
+   "helper": "sub_43D1F0",
+   "name": "SetManualSize"
+  },
+  {
+   "line": 51688,
+   "helper": "sub_43D260",
+   "name": "SetVelocity"
+  },
+  {
+   "line": 51689,
+   "helper": "sub_43D1F0",
+   "name": "SetScale_LUA"
+  },
+  {
+   "line": 51690,
+   "helper": "sub_431860",
+   "name": "CXMeshInstanceHandle"
+  },
+  {
+   "line": 51691,
+   "helper": "sub_431AD0",
+   "name": "CKTDGCamera"
+  },
+  {
+   "line": 51692,
+   "helper": "sub_43D2D0",
+   "name": "DownCrashCamera"
+  },
+  {
+   "line": 51693,
+   "helper": "sub_43D2D0",
+   "name": "UpCrashCamera"
+  },
+  {
+   "line": 51694,
+   "helper": "sub_43D2D0",
+   "name": "UpDownCrashCamera"
+  },
+  {
+   "line": 51695,
+   "helper": "sub_43D2D0",
+   "name": "UpDownCrashCameraNoReset"
+  },
+  {
+   "line": 51696,
+   "helper": "sub_43D2D0",
+   "name": "RightCrashCamera"
+  },
+  {
+   "line": 51697,
+   "helper": "sub_43D2D0",
+   "name": "LeftCrashCamera"
+  },
+  {
+   "line": 51698,
+   "helper": "sub_43D2D0",
+   "name": "LeftRightCrashCamera"
+  },
+  {
+   "line": 51699,
+   "helper": "sub_43D2D0",
+   "name": "LeftRightCrashCameraNoReset"
+  },
+  {
+   "line": 51700,
+   "helper": "sub_431BA0",
+   "name": "CKTDGXSkinAnim"
+  },
+  {
+   "line": 51701,
+   "helper": "sub_43D340",
+   "name": "SetUseTex"
+  },
+  {
+   "line": 51702,
+   "helper": "sub_431C70",
+   "name": "CKTDXApp"
+  },
+  {
+   "line": 51714,
+   "helper": "sub_43D3B0",
+   "name": "Random_LUA"
+  },
+  {
+   "line": 51726,
+   "helper": "sub_43D420",
+   "name": "SendGameMessage"
+  },
+  {
+   "line": 51727,
+   "helper": "sub_43D490",
+   "name": "GetProj3DPos"
+  },
+  {
+   "line": 51728,
+   "helper": "sub_43D500",
+   "name": "SlowFrame_LUA"
+  },
+  {
+   "line": 51729,
+   "helper": "sub_43D570",
+   "name": "PlaySound2D_LUA"
+  },
+  {
+   "line": 51730,
+   "helper": "sub_43D570",
+   "name": "PlaySound_LUA"
+  },
+  {
+   "line": 51731,
+   "helper": "sub_43D570",
+   "name": "StopSound_LUA"
+  },
+  {
+   "line": 51732,
+   "helper": "sub_43D5E0",
+   "name": "GetVectorByRotate"
+  },
+  {
+   "line": 51733,
+   "helper": "sub_43D650",
+   "name": "GetVec3"
+  },
+  {
+   "line": 51734,
+   "helper": "sub_431D40",
+   "name": "CKTDXStage"
+  },
+  {
+   "line": 51735,
+   "helper": "sub_431E10",
+   "name": "CKTDGManager"
+  },
+  {
+   "line": 51736,
+   "helper": "sub_43D6C0",
+   "name": "StartFadeIn"
+  },
+  {
+   "line": 51737,
+   "helper": "sub_43D6C0",
+   "name": "StartFadeOut"
+  }
+ ],
+ "defs": [
+  {
+   "line": 51054,
+   "helper": "sub_438D40",
+   "name": "SetMsg",
+   "fn": "sub_438190"
+  },
+  {
+   "line": 51071,
+   "helper": "sub_438DB0",
+   "name": "restart",
+   "fn": "sub_42D0C0"
+  },
+  {
+   "line": 51072,
+   "helper": "sub_438E20",
+   "name": "elapsed",
+   "fn": "sub_42D0D0"
+  },
+  {
+   "line": 51197,
+   "helper": "sub_438E90",
+   "name": "SetPoint1",
+   "fn": "sub_47A150"
+  },
+  {
+   "line": 51198,
+   "helper": "sub_438E90",
+   "name": "SetPoint2",
+   "fn": "sub_47A220"
+  },
+  {
+   "line": 51200,
+   "helper": "sub_438F00",
+   "name": "AddRect",
+   "fn": "sub_4D0470"
+  },
+  {
+   "line": 51201,
+   "helper": "sub_438F70",
+   "name": "RotateRect",
+   "fn": "sub_4CFA40"
+  },
+  {
+   "line": 51203,
+   "helper": "sub_438FE0",
+   "name": "AddChangeTexture",
+   "fn": "sub_465780"
+  },
+  {
+   "line": 51204,
+   "helper": "sub_439050",
+   "name": "SetMultiTexStage1",
+   "fn": "sub_465430"
+  },
+  {
+   "line": 51205,
+   "helper": "sub_439050",
+   "name": "SetMultiTexStage2",
+   "fn": "sub_465580"
+  },
+  {
+   "line": 51206,
+   "helper": "sub_43DB70",
+   "name": "AddAniData",
+   "fn": "sub_466410"
+  },
+  {
+   "line": 51207,
+   "helper": "sub_43DBE0",
+   "name": "AddAniDataByFrame",
+   "fn": "sub_4665F0"
+  },
+  {
+   "line": 51208,
+   "helper": "sub_43DC50",
+   "name": "CreateCollisionData",
+   "fn": "sub_464C10"
+  },
+  {
+   "line": 51210,
+   "helper": "sub_4390C0",
+   "name": "SetTexChangeEvent",
+   "fn": "sub_465EE0"
+  },
+  {
+   "line": 51213,
+   "helper": "sub_4391A0",
+   "name": "SetForceLayer",
+   "fn": "sub_42EE20"
+  },
+  {
+   "line": 51214,
+   "helper": "sub_4391A0",
+   "name": "SetAlphaObject",
+   "fn": "sub_4044F0"
+  },
+  {
+   "line": 51215,
+   "helper": "sub_439210",
+   "name": "SetScale",
+   "fn": "sub_42D210"
+  },
+  {
+   "line": 51216,
+   "helper": "sub_4391A0",
+   "name": "SetOverUI",
+   "fn": "sub_42D200"
+  },
+  {
+   "line": 51219,
+   "helper": "sub_43DCC0",
+   "name": "GetRenderParam",
+   "fn": "sub_63BE50"
+  },
+  {
+   "line": 51220,
+   "helper": "sub_439280",
+   "name": "SetTex0UVSpeed",
+   "fn": "sub_42D3D0"
+  },
+  {
+   "line": 51221,
+   "helper": "sub_439280",
+   "name": "SetTex1UVSpeed",
+   "fn": "sub_42D3F0"
+  },
+  {
+   "line": 51222,
+   "helper": "sub_439280",
+   "name": "SetTex2UVSpeed",
+   "fn": "sub_42D410"
+  },
+  {
+   "line": 51223,
+   "helper": "sub_4392F0",
+   "name": "SetRotationSpeed",
+   "fn": "sub_42D430"
+  },
+  {
+   "line": 51224,
+   "helper": "sub_439360",
+   "name": "SetDomeMesh",
+   "fn": "sub_4CDDA0"
+  },
+  {
+   "line": 51225,
+   "helper": "sub_439360",
+   "name": "SetMultiTexXET",
+   "fn": "sub_4CDF20"
+  },
+  {
+   "line": 51226,
+   "helper": "sub_439360",
+   "name": "SetChangeTexXET",
+   "fn": "sub_4CE030"
+  },
+  {
+   "line": 51227,
+   "helper": "sub_4393D0",
+   "name": "SetViewTrace",
+   "fn": "sub_42D440"
+  },
+  {
+   "line": 51228,
+   "helper": "sub_4393D0",
+   "name": "SetViewTraceXZ",
+   "fn": "sub_42D450"
+  },
+  {
+   "line": 51229,
+   "helper": "sub_4393D0",
+   "name": "SetViewRotation",
+   "fn": "sub_42D460"
+  },
+  {
+   "line": 51230,
+   "helper": "sub_439440",
+   "name": "SetPos",
+   "fn": "sub_969520"
+  },
+  {
+   "line": 51231,
+   "helper": "sub_4394B0",
+   "name": "SetFog",
+   "fn": "sub_4CD860"
+  },
+  {
+   "line": 51234,
+   "helper": "sub_439520",
+   "name": "SetLightPosition",
+   "fn": "sub_42D470"
+  },
+  {
+   "line": 51236,
+   "helper": "sub_439590",
+   "name": "SetLandHeight",
+   "fn": "sub_42D390"
+  },
+  {
+   "line": 51237,
+   "helper": "sub_439600",
+   "name": "SetTeamStartPos",
+   "fn": "sub_43F7C0"
+  },
+  {
+   "line": 51238,
+   "helper": "sub_439670",
+   "name": "AddStartPos",
+   "fn": "sub_43EAC0"
+  },
+  {
+   "line": 51239,
+   "helper": "sub_4396E0",
+   "name": "AddCameraData_LUA",
+   "fn": "sub_48CEA0"
+  },
+  {
+   "line": 51240,
+   "helper": "sub_4396E0",
+   "name": "AddLine_LUA",
+   "fn": "sub_48B4D0"
+  },
+  {
+   "line": 51242,
+   "helper": "sub_439750",
+   "name": "GetRandomPosition_LUA",
+   "fn": "sub_42D370"
+  },
+  {
+   "line": 51243,
+   "helper": "sub_4397C0",
+   "name": "GetRandomPosition",
+   "fn": "sub_4847C0"
+  },
+  {
+   "line": 51244,
+   "helper": "sub_439830",
+   "name": "GetRandomPositionDir",
+   "fn": "sub_4872F0"
+  },
+  {
+   "line": 51245,
+   "helper": "sub_4398A0",
+   "name": "GetNearest_LUA",
+   "fn": "sub_482130"
+  },
+  {
+   "line": 51246,
+   "helper": "sub_439910",
+   "name": "GetStartPosition",
+   "fn": "sub_435830"
+  },
+  {
+   "line": 51247,
+   "helper": "sub_4398A0",
+   "name": "GetLandPosition_LUA",
+   "fn": "sub_42D330"
+  },
+  {
+   "line": 51248,
+   "helper": "sub_439980",
+   "name": "EnableLineData_LUA",
+   "fn": "sub_42D3A0"
+  },
+  {
+   "line": 51249,
+   "helper": "sub_4399F0",
+   "name": "SetStartEndPosAtThisLineMap_LUA",
+   "fn": "sub_47C390"
+  },
+  {
+   "line": 51250,
+   "helper": "sub_439A60",
+   "name": "GetNumLineData_LUA",
+   "fn": "sub_431FA0"
+  },
+  {
+   "line": 51251,
+   "helper": "sub_4396E0",
+   "name": "AddTrigger_LUA",
+   "fn": "sub_490780"
+  },
+  {
+   "line": 51253,
+   "helper": "sub_439AD0",
+   "name": "CreateNewUIFont",
+   "fn": "sub_450C40"
+  },
+  {
+   "line": 51254,
+   "helper": "sub_439B40",
+   "name": "CreateNewUIUKFont",
+   "fn": "sub_450DB0"
+  },
+  {
+   "line": 51294,
+   "helper": "sub_439BB0",
+   "name": "SetName",
+   "fn": "sub_454500"
+  },
+  {
+   "line": 51295,
+   "helper": "sub_439C20",
+   "name": "SetPos",
+   "fn": "sub_42ECB0"
+  },
+  {
+   "line": 51298,
+   "helper": "sub_43DDA0",
+   "name": "CreateButton",
+   "fn": "sub_42E700"
+  },
+  {
+   "line": 51300,
+   "helper": "sub_43DE80",
+   "name": "CreateEditBox",
+   "fn": "sub_42E7E0"
+  },
+  {
+   "line": 51302,
+   "helper": "sub_43DF60",
+   "name": "CreateStatic",
+   "fn": "sub_42E8C0"
+  },
+  {
+   "line": 51304,
+   "helper": "sub_43E040",
+   "name": "CreateComboBox",
+   "fn": "sub_42E9A0"
+  },
+  {
+   "line": 51306,
+   "helper": "sub_43E120",
+   "name": "CreateSlider",
+   "fn": "sub_42EA80"
+  },
+  {
+   "line": 51308,
+   "helper": "sub_43E200",
+   "name": "CreateControlList",
+   "fn": "sub_42EB60"
+  },
+  {
+   "line": 51310,
+   "helper": "sub_43E2E0",
+   "name": "CreateItem",
+   "fn": "sub_42EC40"
+  },
+  {
+   "line": 51311,
+   "helper": "sub_439D00",
+   "name": "AddControl",
+   "fn": "sub_455940"
+  },
+  {
+   "line": 51312,
+   "helper": "sub_439C90",
+   "name": "SetFront",
+   "fn": "sub_451730"
+  },
+  {
+   "line": 51313,
+   "helper": "sub_439D70",
+   "name": "Move",
+   "fn": "sub_454C10"
+  },
+  {
+   "line": 51314,
+   "helper": "sub_439C90",
+   "name": "SetEnableMoveByDrag",
+   "fn": "sub_42ED10"
+  },
+  {
+   "line": 51315,
+   "helper": "sub_439DE0",
+   "name": "AddDummyPos",
+   "fn": "sub_43EF10"
+  },
+  {
+   "line": 51316,
+   "helper": "sub_439E50",
+   "name": "GetDummyPos",
+   "fn": "sub_431FB0"
+  },
+  {
+   "line": 51317,
+   "helper": "sub_439EC0",
+   "name": "AddDummyString",
+   "fn": "sub_456B10"
+  },
+  {
+   "line": 51318,
+   "helper": "sub_43F990",
+   "name": "GetDummyString",
+   "fn": "sub_435880"
+  },
+  {
+   "line": 51319,
+   "helper": "sub_439EC0",
+   "name": "AddDummyInt",
+   "fn": "sub_4384D0"
+  },
+  {
+   "line": 51320,
+   "helper": "sub_439F30",
+   "name": "GetDummyInt",
+   "fn": "sub_432020"
+  },
+  {
+   "line": 51321,
+   "helper": "sub_43E350",
+   "name": "GetButton",
+   "fn": "sub_453B80"
+  },
+  {
+   "line": 51322,
+   "helper": "sub_43E3C0",
+   "name": "GetCheckBox",
+   "fn": "sub_453CB0"
+  },
+  {
+   "line": 51323,
+   "helper": "sub_43E430",
+   "name": "GetComboBox",
+   "fn": "sub_453DE0"
+  },
+  {
+   "line": 51324,
+   "helper": "sub_43E4A0",
+   "name": "GetEditBox",
+   "fn": "sub_453F10"
+  },
+  {
+   "line": 51325,
+   "helper": "sub_43E510",
+   "name": "GetIMEEdieBox",
+   "fn": "sub_454040"
+  },
+  {
+   "line": 51326,
+   "helper": "sub_43E580",
+   "name": "GetListBox",
+   "fn": "sub_454170"
+  },
+  {
+   "line": 51327,
+   "helper": "sub_43E5F0",
+   "name": "GetRadioButton",
+   "fn": "sub_4542A0"
+  },
+  {
+   "line": 51328,
+   "helper": "sub_43E660",
+   "name": "GetStatic",
+   "fn": "sub_4543D0"
+  },
+  {
+   "line": 51329,
+   "helper": "sub_439EC0",
+   "name": "SetLayer",
+   "fn": "sub_4516E0"
+  },
+  {
+   "line": 51330,
+   "helper": "sub_439FA0",
+   "name": "SetColor",
+   "fn": "sub_42ECE0"
+  },
+  {
+   "line": 51333,
+   "helper": "sub_43A010",
+   "name": "ChangeSequenceByName",
+   "fn": "sub_4547E0"
+  },
+  {
+   "line": 51334,
+   "helper": "sub_43A080",
+   "name": "ChangeSequenceByNameAndPivot",
+   "fn": "sub_454A30"
+  },
+  {
+   "line": 51335,
+   "helper": "sub_439C20",
+   "name": "SetSize",
+   "fn": "sub_42ED50"
+  },
+  {
+   "line": 51336,
+   "helper": "sub_439C90",
+   "name": "SetEnableDraggingRange",
+   "fn": "sub_42ED80"
+  },
+  {
+   "line": 51337,
+   "helper": "sub_439C20",
+   "name": "SetDraggingRangeCenter",
+   "fn": "sub_42ED90"
+  },
+  {
+   "line": 51338,
+   "helper": "sub_439C20",
+   "name": "SetDraggingRange",
+   "fn": "sub_42EDC0"
+  },
+  {
+   "line": 51341,
+   "helper": "sub_439EC0",
+   "name": "SetCustomMsgStartDragging",
+   "fn": "sub_42EE00"
+  },
+  {
+   "line": 51342,
+   "helper": "sub_43A0F0",
+   "name": "SetTimeForSelfDelete",
+   "fn": "sub_42EE10"
+  },
+  {
+   "line": 51344,
+   "helper": "sub_43E6D0",
+   "name": "GetDialog",
+   "fn": "sub_4CCD00"
+  },
+  {
+   "line": 51345,
+   "helper": "sub_43A160",
+   "name": "SetShow",
+   "fn": "sub_42EE20"
+  },
+  {
+   "line": 51347,
+   "helper": "sub_43A1D0",
+   "name": "SetName",
+   "fn": "sub_4A0E90"
+  },
+  {
+   "line": 51348,
+   "helper": "sub_43A1D0",
+   "name": "SetTabControlName",
+   "fn": "sub_4A1220"
+  },
+  {
+   "line": 51349,
+   "helper": "sub_43A1D0",
+   "name": "SetPrevTabControlName",
+   "fn": "sub_4A1330"
+  },
+  {
+   "line": 51350,
+   "helper": "sub_43A240",
+   "name": "SetOffsetPos",
+   "fn": "sub_42D6C0"
+  },
+  {
+   "line": 51351,
+   "helper": "sub_43A2B0",
+   "name": "GetOffsetPos",
+   "fn": "sub_42D6F0"
+  },
+  {
+   "line": 51352,
+   "helper": "sub_43A320",
+   "name": "SetColor",
+   "fn": "sub_42D710"
+  },
+  {
+   "line": 51353,
+   "helper": "sub_43A390",
+   "name": "Move",
+   "fn": "sub_4A15F0"
+  },
+  {
+   "line": 51354,
+   "helper": "sub_43A400",
+   "name": "SetEnable",
+   "fn": "sub_42CE90"
+  },
+  {
+   "line": 51357,
+   "helper": "sub_43A400",
+   "name": "SetSound",
+   "fn": "sub_42CE60"
+  },
+  {
+   "line": 51358,
+   "helper": "sub_43A390",
+   "name": "RequestFocus",
+   "fn": "sub_42CEC0"
+  },
+  {
+   "line": 51359,
+   "helper": "sub_43A4E0",
+   "name": "GetMouseOver",
+   "fn": "sub_42D740"
+  },
+  {
+   "line": 51360,
+   "helper": "sub_43A390",
+   "name": "MoveStop",
+   "fn": "sub_4A0A80"
+  },
+  {
+   "line": 51362,
+   "helper": "sub_43A550",
+   "name": "AddDummyPos",
+   "fn": "sub_43EEF0"
+  },
+  {
+   "line": 51363,
+   "helper": "sub_43A5C0",
+   "name": "GetDummyPos",
+   "fn": "sub_4A0000"
+  },
+  {
+   "line": 51364,
+   "helper": "sub_43A1D0",
+   "name": "AddDummyString",
+   "fn": "sub_4A2F60"
+  },
+  {
+   "line": 51365,
+   "helper": "sub_43FA00",
+   "name": "GetDummyString",
+   "fn": "sub_4A0D80"
+  },
+  {
+   "line": 51366,
+   "helper": "sub_43A630",
+   "name": "AddDummyInt",
+   "fn": "sub_438250"
+  },
+  {
+   "line": 51367,
+   "helper": "sub_43A6A0",
+   "name": "GetDummyInt",
+   "fn": "sub_4A0070"
+  },
+  {
+   "line": 51368,
+   "helper": "sub_43A710",
+   "name": "SetOffsetMaximize",
+   "fn": "sub_42D750"
+  },
+  {
+   "line": 51369,
+   "helper": "sub_43A780",
+   "name": "SetEnableLeftTop",
+   "fn": "sub_42D770"
+  },
+  {
+   "line": 51370,
+   "helper": "sub_43A780",
+   "name": "SetEnableRightBottom",
+   "fn": "sub_42D790"
+  },
+  {
+   "line": 51371,
+   "helper": "sub_43A630",
+   "name": "SetGuideDesc",
+   "fn": "sub_4A0E30"
+  },
+  {
+   "line": 51372,
+   "helper": "sub_43A1D0",
+   "name": "SetGuideDescByString",
+   "fn": "sub_4A1510"
+  },
+  {
+   "line": 51373,
+   "helper": "sub_43A780",
+   "name": "SetGuideDescAbsolutePos",
+   "fn": "sub_42CEB0"
+  },
+  {
+   "line": 51374,
+   "helper": "sub_43A780",
+   "name": "SetGuideDescOffsetPos",
+   "fn": "sub_42CE80"
+  },
+  {
+   "line": 51376,
+   "helper": "sub_43A7F0",
+   "name": "SetTex2",
+   "fn": "sub_4A2650"
+  },
+  {
+   "line": 51377,
+   "helper": "sub_43A860",
+   "name": "SetTex",
+   "fn": "sub_4A2750"
+  },
+  {
+   "line": 51378,
+   "helper": "sub_43A8D0",
+   "name": "SetPoint",
+   "fn": "sub_4A25B0"
+  },
+  {
+   "line": 51379,
+   "helper": "sub_43A940",
+   "name": "SetShow",
+   "fn": "sub_42D660"
+  },
+  {
+   "line": 51380,
+   "helper": "sub_43A9B0",
+   "name": "SetPos",
+   "fn": "sub_49ED50"
+  },
+  {
+   "line": 51381,
+   "helper": "sub_43AA20",
+   "name": "SetMaximizeType",
+   "fn": "sub_49EDF0"
+  },
+  {
+   "line": 51382,
+   "helper": "sub_43AA90",
+   "name": "SetEdge",
+   "fn": "sub_42D670"
+  },
+  {
+   "line": 51397,
+   "helper": "sub_43AB70",
+   "name": "SetNormalTex",
+   "fn": "sub_4AFBE0"
+  },
+  {
+   "line": 51398,
+   "helper": "sub_43AB70",
+   "name": "SetOverTex",
+   "fn": "sub_4AFE10"
+  },
+  {
+   "line": 51399,
+   "helper": "sub_43AB70",
+   "name": "SetDownTex",
+   "fn": "sub_4B0000"
+  },
+  {
+   "line": 51400,
+   "helper": "sub_43AB70",
+   "name": "SetDisableTex",
+   "fn": "sub_4B0230"
+  },
+  {
+   "line": 51401,
+   "helper": "sub_43ABE0",
+   "name": "SetNormalAnimTex",
+   "fn": "sub_4ACF00"
+  },
+  {
+   "line": 51402,
+   "helper": "sub_43ABE0",
+   "name": "SetOverAnimTex",
+   "fn": "sub_4ACF20"
+  },
+  {
+   "line": 51403,
+   "helper": "sub_43ABE0",
+   "name": "SetDownAnimTex",
+   "fn": "sub_4ACF40"
+  },
+  {
+   "line": 51404,
+   "helper": "sub_43AC50",
+   "name": "SetNormalStatic",
+   "fn": "sub_4AED00"
+  },
+  {
+   "line": 51405,
+   "helper": "sub_43AC50",
+   "name": "SetOverStatic",
+   "fn": "sub_4AED50"
+  },
+  {
+   "line": 51406,
+   "helper": "sub_43AC50",
+   "name": "SetDownStatic",
+   "fn": "sub_4AEDA0"
+  },
+  {
+   "line": 51407,
+   "helper": "sub_43AC50",
+   "name": "SetDisableStatic",
+   "fn": "sub_4AEDF0"
+  },
+  {
+   "line": 51408,
+   "helper": "sub_43ABE0",
+   "name": "SetNormalPoint",
+   "fn": "sub_4AD1F0"
+  },
+  {
+   "line": 51409,
+   "helper": "sub_43ABE0",
+   "name": "SetOverPoint",
+   "fn": "sub_4AF140"
+  },
+  {
+   "line": 51410,
+   "helper": "sub_43ABE0",
+   "name": "SetDownPoint",
+   "fn": "sub_4AD250"
+  },
+  {
+   "line": 51411,
+   "helper": "sub_43ABE0",
+   "name": "SetDisablePoint",
+   "fn": "sub_4AD2B0"
+  },
+  {
+   "line": 51412,
+   "helper": "sub_43ABE0",
+   "name": "SetString",
+   "fn": "sub_4AF0D0"
+  },
+  {
+   "line": 51414,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseOver",
+   "fn": "sub_42D7D0"
+  },
+  {
+   "line": 51415,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseDown",
+   "fn": "sub_42D7E0"
+  },
+  {
+   "line": 51416,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseUp",
+   "fn": "sub_42D7F0"
+  },
+  {
+   "line": 51417,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseRightUp",
+   "fn": "sub_42D800"
+  },
+  {
+   "line": 51418,
+   "helper": "sub_43AD30",
+   "name": "SetCustomFuncMouseOver",
+   "fn": "sub_438290"
+  },
+  {
+   "line": 51419,
+   "helper": "sub_43AD30",
+   "name": "SetCustomFuncMouseDown",
+   "fn": "sub_438350"
+  },
+  {
+   "line": 51420,
+   "helper": "sub_43AD30",
+   "name": "SetCustomFuncMouseUp",
+   "fn": "sub_438410"
+  },
+  {
+   "line": 51421,
+   "helper": "sub_43ACC0",
+   "name": "SetCustomMsgMouseDblClk",
+   "fn": "sub_42D810"
+  },
+  {
+   "line": 51422,
+   "helper": "sub_43ADA0",
+   "name": "SetEnableClick",
+   "fn": "sub_42D820"
+  },
+  {
+   "line": 51423,
+   "helper": "sub_43AE10",
+   "name": "SetEdge",
+   "fn": "sub_4ACFA0"
+  },
+  {
+   "line": 51424,
+   "helper": "sub_43AE80",
+   "name": "SetEdge2",
+   "fn": "sub_4ACFE0"
+  },
+  {
+   "line": 51425,
+   "helper": "sub_43AD30",
+   "name": "ChangeMouseUpSound_LUA",
+   "fn": "sub_4B0540"
+  },
+  {
+   "line": 51426,
+   "helper": "sub_43AD30",
+   "name": "ChangeMouseDownSound_LUA",
+   "fn": "sub_4B0700"
+  },
+  {
+   "line": 51427,
+   "helper": "sub_43AD30",
+   "name": "ChangeMouseOverSound_LUA",
+   "fn": "sub_4B08C0"
+  },
+  {
+   "line": 51430,
+   "helper": "sub_43AEF0",
+   "name": "AddPicture",
+   "fn": "sub_438270"
+  },
+  {
+   "line": 51431,
+   "helper": "sub_43AF60",
+   "name": "AddString",
+   "fn": "sub_4BAC00"
+  },
+  {
+   "line": 51432,
+   "helper": "sub_43E740",
+   "name": "GetPicture",
+   "fn": "sub_4B9460"
+  },
+  {
+   "line": 51433,
+   "helper": "sub_43E7B0",
+   "name": "GetString",
+   "fn": "sub_4B93E0"
+  },
+  {
+   "line": 51434,
+   "helper": "sub_43AFD0",
+   "name": "SetCustomMsgMouseDblClk",
+   "fn": "sub_42D7B0"
+  },
+  {
+   "line": 51435,
+   "helper": "sub_43AFD0",
+   "name": "SetCustomMsgMouseUp",
+   "fn": "sub_42D830"
+  },
+  {
+   "line": 51438,
+   "helper": "sub_43B040",
+   "name": "SetNormalTex",
+   "fn": "sub_49E3E0"
+  },
+  {
+   "line": 51439,
+   "helper": "sub_43B040",
+   "name": "SetOverTex",
+   "fn": "sub_49E600"
+  },
+  {
+   "line": 51440,
+   "helper": "sub_43B040",
+   "name": "SetDisableTex",
+   "fn": "sub_49E800"
+  },
+  {
+   "line": 51441,
+   "helper": "sub_43B040",
+   "name": "SetCheckedTex",
+   "fn": "sub_49EA00"
+  },
+  {
+   "line": 51442,
+   "helper": "sub_43B0B0",
+   "name": "SetBGPoint",
+   "fn": "sub_49D8F0"
+  },
+  {
+   "line": 51443,
+   "helper": "sub_43B0B0",
+   "name": "SetCheckPoint",
+   "fn": "sub_49D950"
+  },
+  {
+   "line": 51444,
+   "helper": "sub_43B120",
+   "name": "SetCustomMsgChecked",
+   "fn": "sub_42D7B0"
+  },
+  {
+   "line": 51445,
+   "helper": "sub_43B120",
+   "name": "SetCustomMsgUnChecked",
+   "fn": "sub_42D830"
+  },
+  {
+   "line": 51446,
+   "helper": "sub_43B190",
+   "name": "SetChecked",
+   "fn": "sub_42D840"
+  },
+  {
+   "line": 51447,
+   "helper": "sub_43B200",
+   "name": "SetEmptyBGWhenChecked",
+   "fn": "sub_42D850"
+  },
+  {
+   "line": 51450,
+   "helper": "sub_43B270",
+   "name": "SetNormalTex",
+   "fn": "sub_4B8E20"
+  },
+  {
+   "line": 51451,
+   "helper": "sub_43B270",
+   "name": "SetDisableTex",
+   "fn": "sub_4B30C0"
+  },
+  {
+   "line": 51452,
+   "helper": "sub_43B2E0",
+   "name": "SetNormalPoint",
+   "fn": "sub_4B4550"
+  },
+  {
+   "line": 51453,
+   "helper": "sub_43B2E0",
+   "name": "SetDisablePoint",
+   "fn": "sub_4B45A0"
+  },
+  {
+   "line": 51454,
+   "helper": "sub_43B2E0",
+   "name": "SetTextPoint",
+   "fn": "sub_4B3590"
+  },
+  {
+   "line": 51455,
+   "helper": "sub_43B350",
+   "name": "SetFont",
+   "fn": "sub_4B9070"
+  },
+  {
+   "line": 51456,
+   "helper": "sub_43B350",
+   "name": "SetCustomMsgChange",
+   "fn": "sub_42D810"
+  },
+  {
+   "line": 51457,
+   "helper": "sub_43B350",
+   "name": "SetCustomMsgEnter",
+   "fn": "sub_42D860"
+  },
+  {
+   "line": 51458,
+   "helper": "sub_43B3C0",
+   "name": "SetTextColor",
+   "fn": "sub_42D870"
+  },
+  {
+   "line": 51459,
+   "helper": "sub_43B3C0",
+   "name": "SetSelectedTextColor",
+   "fn": "sub_42D930"
+  },
+  {
+   "line": 51460,
+   "helper": "sub_43B3C0",
+   "name": "SetSelectedBackColor",
+   "fn": "sub_42D9F0"
+  },
+  {
+   "line": 51461,
+   "helper": "sub_43B3C0",
+   "name": "SetCaretColor",
+   "fn": "sub_42DAB0"
+  },
+  {
+   "line": 51462,
+   "helper": "sub_43B3C0",
+   "name": "SetOutlineColor",
+   "fn": "sub_42DE90"
+  },
+  {
+   "line": 51463,
+   "helper": "sub_43B430",
+   "name": "SetHideChar",
+   "fn": "sub_4B32E0"
+  },
+  {
+   "line": 51466,
+   "helper": "sub_43B4A0",
+   "name": "SetNormalTex",
+   "fn": "sub_4B8E20"
+  },
+  {
+   "line": 51467,
+   "helper": "sub_43B4A0",
+   "name": "SetDisableTex",
+   "fn": "sub_4B30C0"
+  },
+  {
+   "line": 51468,
+   "helper": "sub_43B510",
+   "name": "SetNormalPoint",
+   "fn": "sub_4B4550"
+  },
+  {
+   "line": 51469,
+   "helper": "sub_43B510",
+   "name": "SetDisablePoint",
+   "fn": "sub_4B45A0"
+  },
+  {
+   "line": 51470,
+   "helper": "sub_43B510",
+   "name": "SetTextPoint",
+   "fn": "sub_4B3590"
+  },
+  {
+   "line": 51471,
+   "helper": "sub_43B580",
+   "name": "SetFont",
+   "fn": "sub_4B9070"
+  },
+  {
+   "line": 51472,
+   "helper": "sub_43B5F0",
+   "name": "SetText",
+   "fn": "sub_4B8CD0"
+  },
+  {
+   "line": 51473,
+   "helper": "sub_43B580",
+   "name": "SetCustomMsgChange",
+   "fn": "sub_42D810"
+  },
+  {
+   "line": 51474,
+   "helper": "sub_43B580",
+   "name": "SetCustomMsgEnter",
+   "fn": "sub_42D860"
+  },
+  {
+   "line": 51475,
+   "helper": "sub_43B580",
+   "name": "SetCustomMsgFocusOut",
+   "fn": "sub_42DB70"
+  },
+  {
+   "line": 51477,
+   "helper": "sub_43B660",
+   "name": "SetTextColor",
+   "fn": "sub_42DB90"
+  },
+  {
+   "line": 51478,
+   "helper": "sub_43B660",
+   "name": "SetSelectedTextColor",
+   "fn": "sub_42DC50"
+  },
+  {
+   "line": 51479,
+   "helper": "sub_43B660",
+   "name": "SetSelectedBackColor",
+   "fn": "sub_42DD10"
+  },
+  {
+   "line": 51480,
+   "helper": "sub_43B660",
+   "name": "SetCaretColor",
+   "fn": "sub_42DDD0"
+  },
+  {
+   "line": 51481,
+   "helper": "sub_43B660",
+   "name": "SetOutlineColor",
+   "fn": "sub_42DE90"
+  },
+  {
+   "line": 51482,
+   "helper": "sub_43B580",
+   "name": "SetLengthLimit",
+   "fn": "sub_42E300"
+  },
+  {
+   "line": 51483,
+   "helper": "sub_43B6D0",
+   "name": "SetOneCharMode",
+   "fn": "sub_42DFC0"
+  },
+  {
+   "line": 51484,
+   "helper": "sub_43B6D0",
+   "name": "SetOnlyNumMode",
+   "fn": "sub_42DFD0"
+  },
+  {
+   "line": 51485,
+   "helper": "sub_43B740",
+   "name": "SetDefTextAlign",
+   "fn": "sub_42E020"
+  },
+  {
+   "line": 51486,
+   "helper": "sub_43B7B0",
+   "name": "SetMultiLineOption",
+   "fn": "sub_4B34A0"
+  },
+  {
+   "line": 51488,
+   "helper": "sub_43B580",
+   "name": "SetLineLimit",
+   "fn": "sub_42E030"
+  },
+  {
+   "line": 51489,
+   "helper": "sub_43B820",
+   "name": "SetOnlyNumAndEnglishMode",
+   "fn": "sub_42DFE0"
+  },
+  {
+   "line": 51490,
+   "helper": "sub_43B580",
+   "name": "SetByteLimit",
+   "fn": "sub_42E040"
+  },
+  {
+   "line": 51491,
+   "helper": "sub_43B6D0",
+   "name": "SetAutoChangeBigEnglish",
+   "fn": "sub_42E010"
+  },
+  {
+   "line": 51494,
+   "helper": "sub_43B890",
+   "name": "SetNormalTex",
+   "fn": "sub_4AAFC0"
+  },
+  {
+   "line": 51495,
+   "helper": "sub_43B890",
+   "name": "SetOverTex",
+   "fn": "sub_4AB1E0"
+  },
+  {
+   "line": 51496,
+   "helper": "sub_43B890",
+   "name": "SetDisableTex",
+   "fn": "sub_4AB400"
+  },
+  {
+   "line": 51497,
+   "helper": "sub_43B890",
+   "name": "SetCheckedTex",
+   "fn": "sub_4AB620"
+  },
+  {
+   "line": 51498,
+   "helper": "sub_43B900",
+   "name": "SetDisabledPoint",
+   "fn": "sub_4A8F80"
+  },
+  {
+   "line": 51499,
+   "helper": "sub_43B900",
+   "name": "SetBGPoint",
+   "fn": "sub_4A8FC0"
+  },
+  {
+   "line": 51500,
+   "helper": "sub_43B900",
+   "name": "SetBGMouseOverPoint",
+   "fn": "sub_4A9000"
+  },
+  {
+   "line": 51501,
+   "helper": "sub_43B900",
+   "name": "SetRBPoint",
+   "fn": "sub_4A9040"
+  },
+  {
+   "line": 51502,
+   "helper": "sub_43B900",
+   "name": "SetCheckPoint",
+   "fn": "sub_4A9080"
+  },
+  {
+   "line": 51503,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgChecked",
+   "fn": "sub_42E320"
+  },
+  {
+   "line": 51504,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgUnChecked",
+   "fn": "sub_42E330"
+  },
+  {
+   "line": 51505,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgDoubleClicked",
+   "fn": "sub_42E480"
+  },
+  {
+   "line": 51507,
+   "helper": "sub_43B970",
+   "name": "SetGroupID",
+   "fn": "sub_4AC2D0"
+  },
+  {
+   "line": 51508,
+   "helper": "sub_43B900",
+   "name": "SetString",
+   "fn": "sub_42E370"
+  },
+  {
+   "line": 51509,
+   "helper": "sub_43B9E0",
+   "name": "SetChecked",
+   "fn": "sub_42E350"
+  },
+  {
+   "line": 51510,
+   "helper": "sub_43B9E0",
+   "name": "SetShowOffBGByCheck",
+   "fn": "sub_42E380"
+  },
+  {
+   "line": 51511,
+   "helper": "sub_43B9E0",
+   "name": "SetFixOverByCheck",
+   "fn": "sub_42E390"
+  },
+  {
+   "line": 51512,
+   "helper": "sub_43E820",
+   "name": "GetCheckedControl",
+   "fn": "sub_4A90C0"
+  },
+  {
+   "line": 51513,
+   "helper": "sub_43B9E0",
+   "name": "SetEnableDoubleClick",
+   "fn": "sub_42E3A0"
+  },
+  {
+   "line": 51514,
+   "helper": "sub_43B9E0",
+   "name": "SetEnableCheckToggle",
+   "fn": "sub_42E3B0"
+  },
+  {
+   "line": 51515,
+   "helper": "sub_43B970",
+   "name": "SetGroupMaxCheckCount",
+   "fn": "sub_4AA7A0"
+  },
+  {
+   "line": 51516,
+   "helper": "sub_43B970",
+   "name": "SetCustomMsgMouseOut",
+   "fn": "sub_42E300"
+  },
+  {
+   "line": 51518,
+   "helper": "sub_43BA50",
+   "name": "SetCheckedEdge",
+   "fn": "sub_4A8DB0"
+  },
+  {
+   "line": 51521,
+   "helper": "sub_43BAC0",
+   "name": "SetTextTex",
+   "fn": "sub_4BDA60"
+  },
+  {
+   "line": 51522,
+   "helper": "sub_43BAC0",
+   "name": "SetDropdownTex",
+   "fn": "sub_4BD860"
+  },
+  {
+   "line": 51523,
+   "helper": "sub_43BAC0",
+   "name": "SetDropdownTextTex",
+   "fn": "sub_4BD060"
+  },
+  {
+   "line": 51524,
+   "helper": "sub_43BAC0",
+   "name": "SetButtonTex",
+   "fn": "sub_4BD260"
+  },
+  {
+   "line": 51525,
+   "helper": "sub_43BAC0",
+   "name": "SetButtonMouseOverTex",
+   "fn": "sub_4BD460"
+  },
+  {
+   "line": 51526,
+   "helper": "sub_43BAC0",
+   "name": "SetButtonMouseDownTex",
+   "fn": "sub_4BD660"
+  },
+  {
+   "line": 51527,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarDownButtonTex",
+   "fn": "sub_4BE060"
+  },
+  {
+   "line": 51528,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarDownButtonDownTex",
+   "fn": "sub_4BE260"
+  },
+  {
+   "line": 51529,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarThumbTex",
+   "fn": "sub_4BE660"
+  },
+  {
+   "line": 51530,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarTrackTex",
+   "fn": "sub_4BE460"
+  },
+  {
+   "line": 51531,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarUpButtonTex",
+   "fn": "sub_4BDC60"
+  },
+  {
+   "line": 51532,
+   "helper": "sub_43BAC0",
+   "name": "SetScollBarUpButtonDownTex",
+   "fn": "sub_4BDE60"
+  },
+  {
+   "line": 51533,
+   "helper": "sub_43BB30",
+   "name": "SetPos",
+   "fn": "sub_4BBBC0"
+  },
+  {
+   "line": 51534,
+   "helper": "sub_43BB30",
+   "name": "SetSize",
+   "fn": "sub_4BBBF0"
+  },
+  {
+   "line": 51535,
+   "helper": "sub_43BB30",
+   "name": "SetTextStringOffsetPos",
+   "fn": "sub_42E0B0"
+  },
+  {
+   "line": 51536,
+   "helper": "sub_43BB30",
+   "name": "SetTextPos",
+   "fn": "sub_4BBC50"
+  },
+  {
+   "line": 51537,
+   "helper": "sub_43BB30",
+   "name": "SetTextSize",
+   "fn": "sub_4BBC80"
+  },
+  {
+   "line": 51538,
+   "helper": "sub_43BB30",
+   "name": "SetButtonPos",
+   "fn": "sub_4BBCB0"
+  },
+  {
+   "line": 51539,
+   "helper": "sub_43BB30",
+   "name": "SetButtonSize",
+   "fn": "sub_4BBCE0"
+  },
+  {
+   "line": 51540,
+   "helper": "sub_43BBA0",
+   "name": "SetDropHeight",
+   "fn": "sub_42E080"
+  },
+  {
+   "line": 51541,
+   "helper": "sub_43BC10",
+   "name": "SetStaticHeight",
+   "fn": "sub_42E0F0"
+  },
+  {
+   "line": 51542,
+   "helper": "sub_43BB30",
+   "name": "SetButtonAddSize",
+   "fn": "sub_4BBC20"
+  },
+  {
+   "line": 51543,
+   "helper": "sub_43BC80",
+   "name": "SetString",
+   "fn": "sub_42E0A0"
+  },
+  {
+   "line": 51544,
+   "helper": "sub_43BCF0",
+   "name": "AddItem",
+   "fn": "sub_4C1320"
+  },
+  {
+   "line": 51545,
+   "helper": "sub_43BD60",
+   "name": "AddControl",
+   "fn": "sub_4BC780"
+  },
+  {
+   "line": 51546,
+   "helper": "sub_43BC80",
+   "name": "InitScrollBar",
+   "fn": "sub_4BBD10"
+  },
+  {
+   "line": 51547,
+   "helper": "sub_43BC10",
+   "name": "SetCustomMsgSelectionChanged",
+   "fn": "sub_42E110"
+  },
+  {
+   "line": 51548,
+   "helper": "sub_43BC10",
+   "name": "SetCustomMsgOpenDropdown",
+   "fn": "sub_42E120"
+  },
+  {
+   "line": 51550,
+   "helper": "sub_43BDD0",
+   "name": "SetSelectedByIndex",
+   "fn": "sub_4BC710"
+  },
+  {
+   "line": 51551,
+   "helper": "sub_43BC80",
+   "name": "SetUnSelected",
+   "fn": "sub_4BBBB0"
+  },
+  {
+   "line": 51552,
+   "helper": "sub_43BE40",
+   "name": "SetReverseDropdown",
+   "fn": "sub_42E0D0"
+  },
+  {
+   "line": 51553,
+   "helper": "sub_43BE40",
+   "name": "SetSelectTextShow",
+   "fn": "sub_42E0E0"
+  },
+  {
+   "line": 51556,
+   "helper": "sub_43BEB0",
+   "name": "SetButtonMouseOverTex",
+   "fn": "sub_4A58B0"
+  },
+  {
+   "line": 51557,
+   "helper": "sub_43BEB0",
+   "name": "SetTextTex",
+   "fn": "sub_4A54B0"
+  },
+  {
+   "line": 51558,
+   "helper": "sub_43BEB0",
+   "name": "SetBoundingBoxTex",
+   "fn": "sub_4A52B0"
+  },
+  {
+   "line": 51559,
+   "helper": "sub_43BF20",
+   "name": "SetScrollBarWidth",
+   "fn": "sub_42E140"
+  },
+  {
+   "line": 51560,
+   "helper": "sub_43BF90",
+   "name": "SetScrollBarPos",
+   "fn": "sub_42E160"
+  },
+  {
+   "line": 51561,
+   "helper": "sub_43BF90",
+   "name": "SetScrollBarSize",
+   "fn": "sub_42E190"
+  },
+  {
+   "line": 51562,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarDownButtonTex",
+   "fn": "sub_4C34B0"
+  },
+  {
+   "line": 51563,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarDownButtonDownTex",
+   "fn": "sub_4C36B0"
+  },
+  {
+   "line": 51564,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarThumbTex",
+   "fn": "sub_4C3AB0"
+  },
+  {
+   "line": 51565,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarTrackTex",
+   "fn": "sub_4C38B0"
+  },
+  {
+   "line": 51566,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarUpButtonTex",
+   "fn": "sub_4A56B0"
+  },
+  {
+   "line": 51567,
+   "helper": "sub_43BEB0",
+   "name": "SetScollBarUpButtonDownTex",
+   "fn": "sub_4C32B0"
+  },
+  {
+   "line": 51568,
+   "helper": "sub_43BF90",
+   "name": "SetPos",
+   "fn": "sub_42E210"
+  },
+  {
+   "line": 51569,
+   "helper": "sub_43BF90",
+   "name": "SetSize",
+   "fn": "sub_42E240"
+  },
+  {
+   "line": 51570,
+   "helper": "sub_43BF20",
+   "name": "SetStaticHeight",
+   "fn": "sub_42E270"
+  },
+  {
+   "line": 51571,
+   "helper": "sub_43BF90",
+   "name": "SetScrollBarTrackRange",
+   "fn": "sub_4A3080"
+  },
+  {
+   "line": 51572,
+   "helper": "sub_43C000",
+   "name": "SetString",
+   "fn": "sub_42E1C0"
+  },
+  {
+   "line": 51573,
+   "helper": "sub_43C000",
+   "name": "SetGroupString",
+   "fn": "sub_42E1E0"
+  },
+  {
+   "line": 51574,
+   "helper": "sub_43C070",
+   "name": "AddItem",
+   "fn": "sub_4A5AE0"
+  },
+  {
+   "line": 51575,
+   "helper": "sub_43BF20",
+   "name": "SetCustomMsgSelection",
+   "fn": "sub_42E2A0"
+  },
+  {
+   "line": 51576,
+   "helper": "sub_43BF20",
+   "name": "SetCustomMsgSelection_End",
+   "fn": "sub_42E640"
+  },
+  {
+   "line": 51578,
+   "helper": "sub_43BF20",
+   "name": "SetCustomMsgSelectionByRButton",
+   "fn": "sub_42E2B0"
+  },
+  {
+   "line": 51579,
+   "helper": "sub_43E890",
+   "name": "InitScrollBar",
+   "fn": "sub_4A31A0"
+  },
+  {
+   "line": 51580,
+   "helper": "sub_43C000",
+   "name": "SetMultiSelection",
+   "fn": "sub_42E200"
+  },
+  {
+   "line": 51581,
+   "helper": "sub_43C0E0",
+   "name": "AddControl",
+   "fn": "sub_4A5140"
+  },
+  {
+   "line": 51582,
+   "helper": "sub_43C150",
+   "name": "SetIgnoreListClick",
+   "fn": "sub_42E2C0"
+  },
+  {
+   "line": 51583,
+   "helper": "sub_43C150",
+   "name": "SetUseItemDisappear",
+   "fn": "sub_42E2D0"
+  },
+  {
+   "line": 51584,
+   "helper": "sub_43C150",
+   "name": "SetUpdateScrollBarOnUpdate",
+   "fn": "sub_42E2E0"
+  },
+  {
+   "line": 51585,
+   "helper": "sub_43C150",
+   "name": "SetScrollToEndOnUpdateRects",
+   "fn": "sub_42E2F0"
+  },
+  {
+   "line": 51588,
+   "helper": "sub_43C1C0",
+   "name": "SetEnableTrack",
+   "fn": "sub_42E070"
+  },
+  {
+   "line": 51589,
+   "helper": "sub_43C1C0",
+   "name": "SetEnableThumb",
+   "fn": "sub_42E060"
+  },
+  {
+   "line": 51592,
+   "helper": "sub_43C230",
+   "name": "SetButtonTex",
+   "fn": "sub_4ACCF0"
+  },
+  {
+   "line": 51593,
+   "helper": "sub_43C230",
+   "name": "SetBGTex",
+   "fn": "sub_4ACAF0"
+  },
+  {
+   "line": 51594,
+   "helper": "sub_43C2A0",
+   "name": "SetPos",
+   "fn": "sub_42E3E0"
+  },
+  {
+   "line": 51595,
+   "helper": "sub_43C2A0",
+   "name": "SetSize",
+   "fn": "sub_42E410"
+  },
+  {
+   "line": 51596,
+   "helper": "sub_43C2A0",
+   "name": "SetButtonSize",
+   "fn": "sub_42E440"
+  },
+  {
+   "line": 51597,
+   "helper": "sub_43C2A0",
+   "name": "SetRange",
+   "fn": "sub_4ACAC0"
+  },
+  {
+   "line": 51598,
+   "helper": "sub_43C310",
+   "name": "SetValue",
+   "fn": "sub_42E3C0"
+  },
+  {
+   "line": 51599,
+   "helper": "sub_43C310",
+   "name": "SetCustomMsgValueChanged",
+   "fn": "sub_42E470"
+  },
+  {
+   "line": 51602,
+   "helper": "sub_43C380",
+   "name": "SetBGTex_LUA",
+   "fn": "sub_4C2130"
+  },
+  {
+   "line": 51603,
+   "helper": "sub_43C380",
+   "name": "SetWindowTex_LUA",
+   "fn": "sub_4C2390"
+  },
+  {
+   "line": 51604,
+   "helper": "sub_43C3F0",
+   "name": "SetBGPoint_LUA",
+   "fn": "sub_4C1C40"
+  },
+  {
+   "line": 51605,
+   "helper": "sub_43C3F0",
+   "name": "SetWindowPoint_LUA",
+   "fn": "sub_4C1C90"
+  },
+  {
+   "line": 51606,
+   "helper": "sub_43C460",
+   "name": "SetCustomMsgLButtonDown",
+   "fn": "sub_42E480"
+  },
+  {
+   "line": 51610,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarDownButtonTex",
+   "fn": "sub_4A58B0"
+  },
+  {
+   "line": 51611,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarDownButtonDownTex",
+   "fn": "sub_4A56B0"
+  },
+  {
+   "line": 51612,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarThumbTex",
+   "fn": "sub_4C34B0"
+  },
+  {
+   "line": 51613,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarTrackTex",
+   "fn": "sub_4C32B0"
+  },
+  {
+   "line": 51614,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarUpButtonTex",
+   "fn": "sub_4A52B0"
+  },
+  {
+   "line": 51615,
+   "helper": "sub_43C4D0",
+   "name": "SetXScollBarUpButtonDownTex",
+   "fn": "sub_4A54B0"
+  },
+  {
+   "line": 51616,
+   "helper": "sub_43C540",
+   "name": "SetXScrollBarPos",
+   "fn": "sub_42E4B0"
+  },
+  {
+   "line": 51617,
+   "helper": "sub_43C540",
+   "name": "SetXScrollBarSize",
+   "fn": "sub_42E4E0"
+  },
+  {
+   "line": 51618,
+   "helper": "sub_43C5B0",
+   "name": "SetShowEnableXScroolBar",
+   "fn": "sub_42E570"
+  },
+  {
+   "line": 51619,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarDownButtonTex",
+   "fn": "sub_4C3AB0"
+  },
+  {
+   "line": 51620,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarDownButtonDownTex",
+   "fn": "sub_4C3CB0"
+  },
+  {
+   "line": 51621,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarThumbTex",
+   "fn": "sub_4C40B0"
+  },
+  {
+   "line": 51622,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarTrackTex",
+   "fn": "sub_4C3EB0"
+  },
+  {
+   "line": 51623,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarUpButtonTex",
+   "fn": "sub_4C36B0"
+  },
+  {
+   "line": 51624,
+   "helper": "sub_43C4D0",
+   "name": "SetYScollBarUpButtonDownTex",
+   "fn": "sub_4C38B0"
+  },
+  {
+   "line": 51625,
+   "helper": "sub_43C540",
+   "name": "SetYScrollBarPos",
+   "fn": "sub_42E510"
+  },
+  {
+   "line": 51626,
+   "helper": "sub_43C540",
+   "name": "SetYScrollBarSize",
+   "fn": "sub_42E540"
+  },
+  {
+   "line": 51627,
+   "helper": "sub_43C5B0",
+   "name": "SetShowEnableYScroolBar",
+   "fn": "sub_42E590"
+  },
+  {
+   "line": 51628,
+   "helper": "sub_43E900",
+   "name": "InitXScrollBar",
+   "fn": "sub_4C2A70"
+  },
+  {
+   "line": 51629,
+   "helper": "sub_43E900",
+   "name": "InitYScrollBar",
+   "fn": "sub_4C2B90"
+  },
+  {
+   "line": 51630,
+   "helper": "sub_43C620",
+   "name": "SetPos",
+   "fn": "sub_42E490"
+  },
+  {
+   "line": 51631,
+   "helper": "sub_43C690",
+   "name": "InsertItem",
+   "fn": "sub_4C4550"
+  },
+  {
+   "line": 51632,
+   "helper": "sub_43C540",
+   "name": "SetScrollOffset",
+   "fn": "sub_4C2620"
+  },
+  {
+   "line": 51633,
+   "helper": "sub_43C700",
+   "name": "SetViewSize",
+   "fn": "sub_4C3010"
+  },
+  {
+   "line": 51634,
+   "helper": "sub_43C770",
+   "name": "SetCustomMsgScroll",
+   "fn": "sub_42E470"
+  },
+  {
+   "line": 51637,
+   "helper": "sub_43C7E0",
+   "name": "SetDraggingSlotColor",
+   "fn": "sub_42E5D0"
+  },
+  {
+   "line": 51638,
+   "helper": "sub_43C7E0",
+   "name": "SetDraggedSlotColor",
+   "fn": "sub_42E600"
+  },
+  {
+   "line": 51639,
+   "helper": "sub_43C7E0",
+   "name": "SetDraggingSlotColor",
+   "fn": "sub_42E5D0"
+  },
+  {
+   "line": 51641,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseOut",
+   "fn": "sub_42E2A0"
+  },
+  {
+   "line": 51642,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseOver",
+   "fn": "sub_42E640"
+  },
+  {
+   "line": 51643,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseDown",
+   "fn": "sub_42E2B0"
+  },
+  {
+   "line": 51644,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseUp",
+   "fn": "sub_42E650"
+  },
+  {
+   "line": 51645,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgMouseRightUp",
+   "fn": "sub_42E660"
+  },
+  {
+   "line": 51646,
+   "helper": "sub_43C850",
+   "name": "SetCustomMsgDropped",
+   "fn": "sub_42E670"
+  },
+  {
+   "line": 51647,
+   "helper": "sub_43C8C0",
+   "name": "SetItemTex",
+   "fn": "sub_4C7CC0"
+  },
+  {
+   "line": 51648,
+   "helper": "sub_43C930",
+   "name": "SetItemTex2",
+   "fn": "sub_4C7E90"
+  },
+  {
+   "line": 51649,
+   "helper": "sub_43C8C0",
+   "name": "SetMouseOverTex",
+   "fn": "sub_4C7F90"
+  },
+  {
+   "line": 51650,
+   "helper": "sub_43C9A0",
+   "name": "SetString",
+   "fn": "sub_4C7A20"
+  },
+  {
+   "line": 51651,
+   "helper": "sub_43C9A0",
+   "name": "SetPoint",
+   "fn": "sub_4C5340"
+  },
+  {
+   "line": 51652,
+   "helper": "sub_43C9A0",
+   "name": "SetMouseOverPoint",
+   "fn": "sub_4C53C0"
+  },
+  {
+   "line": 51653,
+   "helper": "sub_43CA10",
+   "name": "SetDragable",
+   "fn": "sub_42E5B0"
+  },
+  {
+   "line": 51654,
+   "helper": "sub_43CA80",
+   "name": "GetDragable",
+   "fn": "sub_42E5C0"
+  },
+  {
+   "line": 51655,
+   "helper": "sub_43C850",
+   "name": "SetID",
+   "fn": "sub_42E680"
+  },
+  {
+   "line": 51659,
+   "helper": "sub_43E9E0",
+   "name": "CreateSequence_LUA",
+   "fn": "sub_437F00"
+  },
+  {
+   "line": 51660,
+   "helper": "sub_43CAF0",
+   "name": "DestroyInstance",
+   "fn": "sub_40F1E0"
+  },
+  {
+   "line": 51661,
+   "helper": "sub_43CB60",
+   "name": "IsLiveInstance",
+   "fn": "sub_410770"
+  },
+  {
+   "line": 51664,
+   "helper": "sub_43CBD0",
+   "name": "SetLandPosition",
+   "fn": "sub_404620"
+  },
+  {
+   "line": 51665,
+   "helper": "sub_43CC40",
+   "name": "GetPosition",
+   "fn": "sub_4045C0"
+  },
+  {
+   "line": 51666,
+   "helper": "sub_43CCB0",
+   "name": "SetBlackHolePosition",
+   "fn": "sub_4045F0"
+  },
+  {
+   "line": 51667,
+   "helper": "sub_43CD20",
+   "name": "UseLookPoint",
+   "fn": "sub_42D290"
+  },
+  {
+   "line": 51668,
+   "helper": "sub_43CD90",
+   "name": "SetLookPoint",
+   "fn": "sub_42D2A0"
+  },
+  {
+   "line": 51669,
+   "helper": "sub_43CE00",
+   "name": "SetPosition",
+   "fn": "sub_404FF0"
+  },
+  {
+   "line": 51670,
+   "helper": "sub_43CE70",
+   "name": "SetAutoDie",
+   "fn": "sub_4011B0"
+  },
+  {
+   "line": 51671,
+   "helper": "sub_43CD90",
+   "name": "SetAddRotate",
+   "fn": "sub_42D300"
+  },
+  {
+   "line": 51672,
+   "helper": "sub_43CCB0",
+   "name": "SetAxisAngle",
+   "fn": "sub_42D260"
+  },
+  {
+   "line": 51673,
+   "helper": "sub_43CEE0",
+   "name": "ChangeTexForce_LUA",
+   "fn": "sub_437DE0"
+  },
+  {
+   "line": 51674,
+   "helper": "sub_43CCB0",
+   "name": "SetScaleFactor",
+   "fn": "sub_42D2D0"
+  },
+  {
+   "line": 51675,
+   "helper": "sub_43CF50",
+   "name": "GetHandle",
+   "fn": "sub_404640"
+  },
+  {
+   "line": 51676,
+   "helper": "sub_43CFC0",
+   "name": "SetDrawCount",
+   "fn": "sub_404630"
+  },
+  {
+   "line": 51679,
+   "helper": "sub_43EA50",
+   "name": "CreateInstance_LUA",
+   "fn": "sub_438040"
+  },
+  {
+   "line": 51680,
+   "helper": "sub_43D030",
+   "name": "DestroyInstance",
+   "fn": "sub_42D630"
+  },
+  {
+   "line": 51681,
+   "helper": "sub_43D0A0",
+   "name": "IsLiveInstanceHandle",
+   "fn": "sub_4974D0"
+  },
+  {
+   "line": 51682,
+   "helper": "sub_43D110",
+   "name": "IsLiveInstance",
+   "fn": "sub_42D640"
+  },
+  {
+   "line": 51684,
+   "helper": "sub_43D180",
+   "name": "SetPos",
+   "fn": "sub_42D490"
+  },
+  {
+   "line": 51685,
+   "helper": "sub_43D180",
+   "name": "SetRotateDegree",
+   "fn": "sub_42D4C0"
+  },
+  {
+   "line": 51686,
+   "helper": "sub_43D180",
+   "name": "SetMoveAxisAngleDegree",
+   "fn": "sub_42D4F0"
+  },
+  {
+   "line": 51687,
+   "helper": "sub_43D1F0",
+   "name": "SetManualSize",
+   "fn": "sub_42D520"
+  },
+  {
+   "line": 51688,
+   "helper": "sub_43D260",
+   "name": "SetVelocity",
+   "fn": "sub_42D5A0"
+  },
+  {
+   "line": 51689,
+   "helper": "sub_43D1F0",
+   "name": "SetScale_LUA",
+   "fn": "sub_42D560"
+  },
+  {
+   "line": 51692,
+   "helper": "sub_43D2D0",
+   "name": "DownCrashCamera",
+   "fn": "sub_4C8CB0"
+  },
+  {
+   "line": 51693,
+   "helper": "sub_43D2D0",
+   "name": "UpCrashCamera",
+   "fn": "sub_4C8CE0"
+  },
+  {
+   "line": 51694,
+   "helper": "sub_43D2D0",
+   "name": "UpDownCrashCamera",
+   "fn": "sub_4C8FD0"
+  },
+  {
+   "line": 51695,
+   "helper": "sub_43D2D0",
+   "name": "UpDownCrashCameraNoReset",
+   "fn": "sub_4C8D40"
+  },
+  {
+   "line": 51696,
+   "helper": "sub_43D2D0",
+   "name": "RightCrashCamera",
+   "fn": "sub_4C8D90"
+  },
+  {
+   "line": 51697,
+   "helper": "sub_43D2D0",
+   "name": "LeftCrashCamera",
+   "fn": "sub_4C8D60"
+  },
+  {
+   "line": 51698,
+   "helper": "sub_43D2D0",
+   "name": "LeftRightCrashCamera",
+   "fn": "sub_4C9000"
+  },
+  {
+   "line": 51699,
+   "helper": "sub_43D2D0",
+   "name": "LeftRightCrashCameraNoReset",
+   "fn": "sub_4C8DF0"
+  },
+  {
+   "line": 51701,
+   "helper": "sub_43D340",
+   "name": "SetUseTex",
+   "fn": "sub_42D240"
+  },
+  {
+   "line": 51714,
+   "helper": "sub_43D3B0",
+   "name": "Random_LUA",
+   "fn": "sub_42EE80"
+  },
+  {
+   "line": 51726,
+   "helper": "sub_43D420",
+   "name": "SendGameMessage",
+   "fn": "sub_435C30"
+  },
+  {
+   "line": 51727,
+   "helper": "sub_43D490",
+   "name": "GetProj3DPos",
+   "fn": "sub_42F260"
+  },
+  {
+   "line": 51728,
+   "helper": "sub_43D500",
+   "name": "SlowFrame_LUA",
+   "fn": "sub_42EE40"
+  },
+  {
+   "line": 51729,
+   "helper": "sub_43D570",
+   "name": "PlaySound2D_LUA",
+   "fn": "sub_438A40"
+  },
+  {
+   "line": 51730,
+   "helper": "sub_43D570",
+   "name": "PlaySound_LUA",
+   "fn": "sub_438B40"
+  },
+  {
+   "line": 51731,
+   "helper": "sub_43D570",
+   "name": "StopSound_LUA",
+   "fn": "sub_438C40"
+  },
+  {
+   "line": 51732,
+   "helper": "sub_43D5E0",
+   "name": "GetVectorByRotate",
+   "fn": "sub_42EEA0"
+  },
+  {
+   "line": 51733,
+   "helper": "sub_43D650",
+   "name": "GetVec3",
+   "fn": "sub_42EF60"
+  },
+  {
+   "line": 51736,
+   "helper": "sub_43D6C0",
+   "name": "StartFadeIn",
+   "fn": "sub_45C4D0"
+  },
+  {
+   "line": 51737,
+   "helper": "sub_43D6C0",
+   "name": "StartFadeOut",
+   "fn": "sub_45C500"
+  }
+ ],
+ "mems": [
+  {
+   "line": 51000,
+   "type": "struct D3DXVECTOR2,float",
+   "name": "x",
+   "offset": 0
+  },
+  {
+   "line": 51001,
+   "type": "struct D3DXVECTOR2,float",
+   "name": "y",
+   "offset": 4
+  },
+  {
+   "line": 51004,
+   "type": "struct _D3DVECTOR,float",
+   "name": "x",
+   "offset": 0
+  },
+  {
+   "line": 51005,
+   "type": "struct _D3DVECTOR,float",
+   "name": "y",
+   "offset": 4
+  },
+  {
+   "line": 51006,
+   "type": "struct _D3DVECTOR,float",
+   "name": "z",
+   "offset": 8
+  },
+  {
+   "line": 51009,
+   "type": "struct D3DXCOLOR,float",
+   "name": "a",
+   "offset": 12
+  },
+  {
+   "line": 51010,
+   "type": "struct D3DXCOLOR,float",
+   "name": "r",
+   "offset": 0
+  },
+  {
+   "line": 51011,
+   "type": "struct D3DXCOLOR,float",
+   "name": "g",
+   "offset": 4
+  },
+  {
+   "line": 51012,
+   "type": "struct D3DXCOLOR,float",
+   "name": "b",
+   "offset": 8
+  },
+  {
+   "line": 51022,
+   "type": "struct CKTDGXRenderer::RenderParam,struct D3DXVECTOR3",
+   "name": "lightPos",
+   "offset": 8
+  },
+  {
+   "line": 51023,
+   "type": "struct CKTDGXRenderer::RenderParam,float",
+   "name": "fOutLineWide",
+   "offset": 20
+  },
+  {
+   "line": 51028,
+   "type": "struct CKTDGXRenderer::RenderParam,struct D3DXCOLOR",
+   "name": "color",
+   "offset": 40
+  },
+  {
+   "line": 51029,
+   "type": "struct CKTDGXRenderer::RenderParam,float",
+   "name": "fLightFlowWide",
+   "offset": 56
+  },
+  {
+   "line": 51030,
+   "type": "struct CKTDGXRenderer::RenderParam,float",
+   "name": "fLightFlowImpact",
+   "offset": 60
+  },
+  {
+   "line": 51047,
+   "type": "struct CKTDGXRenderer::RenderParam,bool",
+   "name": "bAlphaBlend",
+   "offset": 100
+  },
+  {
+   "line": 51048,
+   "type": "struct CKTDGXRenderer::RenderParam,bool",
+   "name": "bZWriteEnable",
+   "offset": 101
+  },
+  {
+   "line": 51049,
+   "type": "struct CKTDGXRenderer::RenderParam,bool",
+   "name": "bZEnable",
+   "offset": 102
+  },
+  {
+   "line": 51050,
+   "type": "struct CKTDGXRenderer::RenderParam,enum _D3DCULL",
+   "name": "cullMode",
+   "offset": 104
+  },
+  {
+   "line": 51051,
+   "type": "struct CKTDGXRenderer::RenderParam,enum _D3DBLEND",
+   "name": "srcBlend",
+   "offset": 108
+  },
+  {
+   "line": 51052,
+   "type": "struct CKTDGXRenderer::RenderParam,enum _D3DBLEND",
+   "name": "destBlend",
+   "offset": 112
+  },
+  {
+   "line": 51055,
+   "type": "struct CKTDGUIControl::UIStringData,int",
+   "name": "fontIndex",
+   "offset": 0
+  },
+  {
+   "line": 51060,
+   "type": "struct CKTDGUIControl::UIStringData,struct D3DXCOLOR",
+   "name": "color",
+   "offset": 40
+  },
+  {
+   "line": 51065,
+   "type": "struct CKTDGUIControl::UIStringData,unsigned long",
+   "name": "sortFlag",
+   "offset": 72
+  }
+ ]
+}

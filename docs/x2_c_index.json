@@ -1,0 +1,3208 @@
+{
+ "decls": [
+  [
+   22,
+   "void __thiscall sub_401E70(int this, unsigned int, const void *);"
+  ],
+  [
+   23,
+   "BOOL __thiscall sub_402230(const void **this, unsigned int a2, char a3);"
+  ],
+  [
+   24,
+   "int __thiscall sub_402600(int this, _DWORD *, unsigned int, unsigned int);"
+  ],
+  [
+   25,
+   "_DWORD *__thiscall sub_402AC0(_DWORD *this, unsigned __int16 *Src);"
+  ],
+  [
+   27,
+   "void __thiscall sub_404240(void *this, float *);"
+  ],
+  [
+   28,
+   "int __fastcall sub_4044D0(int);"
+  ],
+  [
+   29,
+   "char __thiscall sub_404590(int this);"
+  ],
+  [
+   30,
+   "void __thiscall sub_404FF0(int this, float *, char, char);"
+  ],
+  [
+   31,
+   "int __stdcall sub_405420(_BYTE *, int, int);"
+  ],
+  [
+   32,
+   "void *__thiscall sub_405B50(int this, unsigned int, size_t Size);"
+  ],
+  [
+   33,
+   "int __cdecl sub_405CC0(int, const unsigned __int16 *);"
+  ],
+  [
+   34,
+   "_DWORD *__thiscall CKTDGParticleSystem::CParticleEvent::sub_407170(_DWORD *this, char a2);"
+  ],
+  [
+   35,
+   "BOOL __thiscall sub_407320(size_t *this, void *a2, char a3);"
+  ],
+  [
+   36,
+   "void **__thiscall CKTDGParticleSystem::CParticleEmitterToken::sub_408140(void **this, char a2);"
+  ],
+  [
+   37,
+   "_DWORD *__thiscall sub_4099B0(_DWORD *this, char *);"
+  ],
+  [
+   38,
+   "void **__thiscall CKTDGParticleSystem::CParticleEvent_Texture::sub_409C60(void **this, char a2);"
+  ],
+  [
+   39,
+   "size_t *__thiscall sub_409E00(size_t *this, _BYTE *Src, size_t Size);"
+  ],
+  [
+   40,
+   "_DWORD *__thiscall sub_409F00(_DWORD *this, _DWORD *);"
+  ],
+  [
+   41,
+   "void **__thiscall sub_40F0E0(void **this, void **Src);"
+  ],
+  [
+   42,
+   "void **__thiscall sub_40F160(void **this, void **Src);"
+  ],
+  [
+   43,
+   "int *__thiscall sub_40F2D0(int this, int **);"
+  ],
+  [
+   44,
+   "int __thiscall sub_40F400(int **this, int);"
+  ],
+  [
+   45,
+   "size_t *__cdecl sub_40FD70(size_t *, const unsigned __int16 *, int);"
+  ],
+  [
+   46,
+   "void __thiscall sub_4100E0(int this, void *, int, int, int, unsigned int, unsigned int, int);"
+  ],
+  [
+   47,
+   "int xmlSAX2GetPublicId();"
+  ],
+  [
+   50,
+   "void __thiscall CDXUTControl::possible_ctor_or_dtor(void *this);"
+  ],
+  [
+   51,
+   "void *__thiscall CDXUTControl::sub_42CB00(void *this, char a2);"
+  ],
+  [
+   52,
+   "void __thiscall sub_42CBF0(int this);"
+  ],
+  [
+   53,
+   "_DWORD *__thiscall CDXUTScrollBar::sub_42CC50(_DWORD *this, char a2);"
+  ],
+  [
+   54,
+   "void *__thiscall CDXUTComboBox::sub_42CD40(void *this, char a2);"
+  ],
+  [
+   55,
+   "_DWORD *__thiscall lua_tinker::val2user<struct D3DXVECTOR2>::sub_431EE0(_DWORD *this, char a2);"
+  ],
+  [
+   56,
+   "_DWORD *__thiscall lua_tinker::val2user<struct D3DXVECTOR3>::sub_431F20(_DWORD *this, char a2);"
+  ],
+  [
+   57,
+   "_DWORD *__thiscall lua_tinker::val2user<struct D3DXCOLOR>::sub_431F60(_DWORD *this, char a2);"
+  ],
+  [
+   58,
+   "_DWORD *__thiscall lua_tinker::val2user<class std::basic_string<wchar_t,struct std::char_traits<wchar_t>,class std::allocator<wchar_t>>>::sub_4357D0(_DWORD *this, char a2);"
+  ],
+  [
+   59,
+   "char __thiscall sub_435DA0(_DWORD *this, int, int, void **, int, char);"
+  ],
+  [
+   60,
+   "int __thiscall sub_435EF0(_BYTE *this, char, _DWORD *);"
+  ],
+  [
+   61,
+   "int __cdecl CompareFunction(_DWORD *a1, _DWORD *a2);"
+  ],
+  [
+   62,
+   "int *sub_4492B0();"
+  ],
+  [
+   63,
+   "void __thiscall sub_449380(int this);"
+  ],
+  [
+   64,
+   "int *__thiscall CKTDGFontManager::CUKFont::sub_44A4C0(int *this, char a2);"
+  ],
+  [
+   66,
+   "int __thiscall sub_453B70(int this, unsigned __int16 *Src);"
+  ],
+  [
+   67,
+   "_DWORD *__thiscall sub_457190(_DWORD *this, int);"
+  ],
+  [
+   68,
+   "void *__thiscall sub_4573A0(int *this);"
+  ],
+  [
+   69,
+   "bool __cdecl sub_457400(int, int, int);"
+  ],
+  [
+   70,
+   "void __thiscall sub_4574E0(int this);"
+  ],
+  [
+   72,
+   "void __thiscall sub_459A50(int *this, int);"
+  ],
+  [
+   73,
+   "void __thiscall sub_45A120(int *this, int, const unsigned __int16 *);"
+  ],
+  [
+   75,
+   "char *__thiscall CxFile::sub_45A280(char *this, char a2);"
+  ],
+  [
+   76,
+   "char *__thiscall CxMemFile::sub_45A650(char *this, char a2);"
+  ],
+  [
+   78,
+   "char *__thiscall CxImage::sub_45A700(char *this, char a2);"
+  ],
+  [
+   80,
+   "char *__thiscall CxIOFile::sub_45A7A0(char *this, char a2);"
+  ],
+  [
+   81,
+   "void __thiscall sub_45B720(int this, float, float, float);"
+  ],
+  [
+   82,
+   "void __thiscall sub_45B750(int this, float, float, float);"
+  ],
+  [
+   83,
+   "void __thiscall sub_45B7C0(int this, float, float, float);"
+  ],
+  [
+   84,
+   "int __thiscall CKTDGObject::possible_ctor_or_dtor(volatile signed __int32 **this);"
+  ],
+  [
+   85,
+   "volatile signed __int32 **__thiscall CKTDGObject::sub_45C130(volatile signed __int32 **this, char a2);"
+  ],
+  [
+   86,
+   "void *__thiscall CKTDXStage::sub_45FBB0(void *this, char a2);"
+  ],
+  [
+   87,
+   "void __thiscall CKTDGManager::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   88,
+   "char *__thiscall CKTDGManager::sub_462040(char *this, char a2);"
+  ],
+  [
+   89,
+   "void __thiscall sub_464520(int *this);"
+  ],
+  [
+   90,
+   "int *__thiscall CKTDGXRenderer::sub_4645A0(int *this, char a2);"
+  ],
+  [
+   91,
+   "void __thiscall CKTDXDevice::possible_ctor_or_dtor(void **this);"
+  ],
+  [
+   92,
+   "void **__thiscall CKTDXDevice::sub_464820(void **this, char a2);"
+  ],
+  [
+   93,
+   "_DWORD *__thiscall sub_464900(_DWORD *this, void *, int, int, int, int, unsigned int, int);"
+  ],
+  [
+   94,
+   "void __thiscall CKTDXDeviceXET::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   95,
+   "void *__thiscall CKTDXDeviceXET::sub_466760(void *this, char a2);"
+  ],
+  [
+   97,
+   "_DWORD *__thiscall boost::exception_detail::clone_base::sub_4667B0(_DWORD *this, char a2);"
+  ],
+  [
+   98,
+   "std::exception *__thiscall boost::bad_weak_ptr::sub_4667F0(std::exception *this, char a2);"
+  ],
+  [
+   100,
+   "bool __thiscall KJohnThread::sub_466930(unsigned int *ArgList, unsigned int (__stdcall *a2)(void *), void *a3);"
+  ],
+  [
+   101,
+   "void *__thiscall KJohnThread::sub_466A80(void *this, char a2);"
+  ],
+  [
+   102,
+   "std::exception *__thiscall boost::exception_detail::error_info_injector<class boost::bad_weak_ptr>::sub_466E50(std::exception *this, char a2);"
+  ],
+  [
+   103,
+   "std::exception *__thiscall boost::exception_detail::clone_impl<struct boost::exception_detail::error_info_injector<class boost::bad_weak_ptr>>::sub_466F70(std::exception *this, char a2);"
+  ],
+  [
+   104,
+   "char __thiscall sub_467770(struct _RTL_CRITICAL_SECTION *this, _DWORD *);"
+  ],
+  [
+   105,
+   "void __thiscall CKTDXDeviceManager::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   106,
+   "char *__thiscall CKTDXDeviceManager::sub_469380(char *this, char a2);"
+  ],
+  [
+   107,
+   "bool __thiscall sub_46B030(float *this, float);"
+  ],
+  [
+   108,
+   "int __thiscall sub_46CC20(_DWORD *this, unsigned int);"
+  ],
+  [
+   109,
+   "int __thiscall sub_46FC20(int **this, unsigned __int16 *Src);"
+  ],
+  [
+   111,
+   "void __thiscall CKTDIManager::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   112,
+   "_DWORD *__thiscall CKTDIManager::sub_479CB0(_DWORD *this, char a2);"
+  ],
+  [
+   113,
+   "void __thiscall sub_47B400(char *this);"
+  ],
+  [
+   114,
+   "char *__thiscall CKTDXStringTable::sub_47B570(char *this, char a2);"
+  ],
+  [
+   115,
+   "int __thiscall sub_47C2C0(_DWORD *this, int);"
+  ],
+  [
+   116,
+   "int __thiscall CKTDGLineMap::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   117,
+   "void *__thiscall CKTDGLineMap::sub_490750(void *this, char a2);"
+  ],
+  [
+   118,
+   "_DWORD *__thiscall CKTDGXMeshPlayer::CXMeshEvent::sub_493CF0(_DWORD *this, char a2);"
+  ],
+  [
+   119,
+   "void **__thiscall CKTDGXMeshPlayer::CXMeshPlayerToken::sub_494630(void **this, char a2);"
+  ],
+  [
+   120,
+   "void **__thiscall CKTDGXMeshPlayer::CXMeshEvent_AniName::sub_4964C0(void **this, char a2);"
+  ],
+  [
+   121,
+   "void __thiscall sub_49E230(int this);"
+  ],
+  [
+   122,
+   "void *__thiscall CKTDGUICheckBox::sub_49EC20(void *this, char a2);"
+  ],
+  [
+   123,
+   "void __thiscall sub_49EC70(int this, float);"
+  ],
+  [
+   124,
+   "void __thiscall sub_4A0A10(int this);"
+  ],
+  [
+   125,
+   "void __thiscall CKTDGUIControl::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   126,
+   "char *__thiscall CKTDGUIControl::sub_4A2F30(char *this, char a2);"
+  ],
+  [
+   127,
+   "void __thiscall sub_4A4960(int this);"
+  ],
+  [
+   128,
+   "void *__thiscall CKTDGUIListBox::sub_4A5AB0(void *this, char a2);"
+  ],
+  [
+   129,
+   "void __thiscall sub_4AAD00(int this);"
+  ],
+  [
+   130,
+   "void *__thiscall CKTDGUIRadioButton::sub_4AB9A0(void *this, char a2);"
+  ],
+  [
+   131,
+   "void __thiscall sub_4AC570(int this);"
+  ],
+  [
+   132,
+   "void *__thiscall CKTDGUISlider::sub_4AC850(void *this, char a2);"
+  ],
+  [
+   133,
+   "void __thiscall CKTDGUIButton::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   134,
+   "void *__thiscall CKTDGUIButton::sub_4B0F50(void *this, char a2);"
+  ],
+  [
+   135,
+   "void __thiscall sub_4B2F80(int this);"
+  ],
+  [
+   136,
+   "void *__thiscall CKTDGUIEditBox::sub_4B3410(void *this, char a2);"
+  ],
+  [
+   137,
+   "void __thiscall sub_4B8B90(int this);"
+  ],
+  [
+   138,
+   "void *__thiscall CKTDGUIIMEEditBox::sub_4B9040(void *this, char a2);"
+  ],
+  [
+   139,
+   "int __thiscall sub_4B9410(int **this, int);"
+  ],
+  [
+   140,
+   "void __thiscall sub_4BA9E0(_DWORD *this);"
+  ],
+  [
+   141,
+   "_DWORD *__thiscall CKTDGUIStatic::sub_4BAC30(_DWORD *this, char a2);"
+  ],
+  [
+   142,
+   "void __thiscall sub_4BCD50(int this);"
+  ],
+  [
+   143,
+   "void *__thiscall CKTDGUIComboBox::sub_4BE860(void *this, char a2);"
+  ],
+  [
+   144,
+   "void __thiscall sub_4C2020(int this);"
+  ],
+  [
+   145,
+   "void *__thiscall CKTDGUINavigation::sub_4C25F0(void *this, char a2);"
+  ],
+  [
+   146,
+   "void __thiscall CKTDGUIContolList::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   147,
+   "void *__thiscall CKTDGUIContolList::sub_4C4B70(void *this, char a2);"
+  ],
+  [
+   148,
+   "void __thiscall CKTDGUISlot::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   149,
+   "void *__thiscall CKTDGUISlot::sub_4C8360(void *this, char a2);"
+  ],
+  [
+   150,
+   "_DWORD *__thiscall CKTDGUIItem::sub_4C8B40(_DWORD *this, char a2);"
+  ],
+  [
+   151,
+   "char *__thiscall CKTDGCamera::sub_4CA520(char *this, char a2);"
+  ],
+  [
+   152,
+   "void __thiscall sub_4CD600(char *this);"
+  ],
+  [
+   153,
+   "char *__thiscall CKTDGUIDialogManager::sub_4CD830(char *this, char a2);"
+  ],
+  [
+   154,
+   "int __thiscall sub_4CDC80(int this);"
+  ],
+  [
+   155,
+   "void *__thiscall CKTDGSkyDome::sub_4CE140(void *this, char a2);"
+  ],
+  [
+   156,
+   "_DWORD *__thiscall sub_4CED00(_DWORD *this, _DWORD *, unsigned int, unsigned int);"
+  ],
+  [
+   157,
+   "_DWORD *__thiscall sub_4CEE10(_DWORD *this, char *Src, unsigned int);"
+  ],
+  [
+   158,
+   "int __thiscall CKTDXDeviceTexture::sub_4D03B0(int this);"
+  ],
+  [
+   159,
+   "int __thiscall CKTDXDeviceTexture::sub_4D09E0(int this, char a2);"
+  ],
+  [
+   160,
+   "void __thiscall CKTDSManager::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   161,
+   "_DWORD *__thiscall CKTDSManager::sub_4D0BF0(_DWORD *this, char a2);"
+  ],
+  [
+   162,
+   "void __thiscall sub_4D1210(int this, int);"
+  ],
+  [
+   163,
+   "void __thiscall CKTDGDeviceFont::possible_ctor_or_dtor(void **this);"
+  ],
+  [
+   164,
+   "void **__thiscall CKTDGDeviceFont::sub_4D1E00(void **this, char a2);"
+  ],
+  [
+   165,
+   "int __thiscall sub_4D1FA0(_DWORD *this);"
+  ],
+  [
+   166,
+   "_DWORD *__thiscall CKTDIDevice::sub_4D2F80(_DWORD *this, char a2);"
+  ],
+  [
+   167,
+   "int __thiscall sub_4D3CC0(int this);"
+  ],
+  [
+   169,
+   "void __thiscall sub_4D4630(_DWORD *this);"
+  ],
+  [
+   170,
+   "void **__thiscall CKTDXDeviceHolder::sub_4D4770(void **this, char a2);"
+  ],
+  [
+   171,
+   "void __thiscall CKTDXStage::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   172,
+   "_DWORD *__thiscall CKTDGFrustum::sub_4D4860(_DWORD *this, char a2);"
+  ],
+  [
+   173,
+   "void __thiscall sub_4D4B10(int this, float);"
+  ],
+  [
+   174,
+   "void __thiscall CKTDXDeviceSound::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   175,
+   "char *__thiscall CKTDXDeviceSound::sub_4D4FB0(char *this, char a2);"
+  ],
+  [
+   177,
+   "void __thiscall sub_4D7CD0(const unsigned __int16 *this);"
+  ],
+  [
+   178,
+   "int __thiscall sub_4D7D20(char *this, _DWORD *a2, unsigned int *a3, int a4);"
+  ],
+  [
+   179,
+   "int __thiscall CKTDXDeviceXSkinMesh::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   181,
+   "int __thiscall sub_4D9040(_DWORD *this, char *, int);"
+  ],
+  [
+   182,
+   "void *__thiscall CKTDXDeviceXSkinMesh::sub_4D93B0(void *this, char a2);"
+  ],
+  [
+   184,
+   "int __thiscall CKTDXDeviceXMesh::sub_4DB3F0(int this);"
+  ],
+  [
+   185,
+   "void **__thiscall CKTDXDeviceXMesh::sub_4DB5A0(void **this, char a2);"
+  ],
+  [
+   186,
+   "int __thiscall CKTDXDeviceRenderTargetTexture::sub_4DB630(_DWORD *this);"
+  ],
+  [
+   187,
+   "void **__thiscall CKTDXDeviceRenderTargetTexture::sub_4DBA10(void **this, char a2);"
+  ],
+  [
+   188,
+   "_DWORD *__thiscall boost::detail::sp_counted_base::sub_4DC3C0(_DWORD *this, char a2);"
+  ],
+  [
+   189,
+   "void __stdcall sub_4DDD90(void **);"
+  ],
+  [
+   190,
+   "int *__thiscall sub_4DDDF0(int **this, int *, int, int);"
+  ],
+  [
+   191,
+   "int __thiscall CKTDGSlashTrace::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   192,
+   "void *__thiscall CKTDGSlashTrace::sub_4DF400(void *this, char a2);"
+  ],
+  [
+   193,
+   "void __thiscall sub_4E0370(int this);"
+  ],
+  [
+   194,
+   "void *__thiscall CKTDGUIScrollBar::sub_4E0420(void *this, char a2);"
+  ],
+  [
+   195,
+   "int __thiscall sub_4E28F0(_DWORD *this, int, int);"
+  ],
+  [
+   196,
+   "void *__thiscall sub_4E2950(unsigned int *this, int);"
+  ],
+  [
+   197,
+   "void __thiscall sub_4E3F90(int this);"
+  ],
+  [
+   198,
+   "char __thiscall sub_4E5050(_DWORD *this, __int16);"
+  ],
+  [
+   199,
+   "std::streambuf *__thiscall boost::io::basic_altstringbuf<char,struct std::char_traits<char>,class std::allocator<char>>::sub_4E5620(std::streambuf *this, char a2);"
+  ],
+  [
+   200,
+   "std::exception *__thiscall boost::exception_detail::error_info_injector<class boost::io::bad_format_string>::sub_4E7610(std::exception *this, char a2);"
+  ],
+  [
+   201,
+   "std::exception *__thiscall boost::exception_detail::error_info_injector<class boost::io::too_few_args>::sub_4E7730(std::exception *this, char a2);"
+  ],
+  [
+   202,
+   "std::exception *__thiscall boost::exception_detail::clone_impl<struct boost::exception_detail::error_info_injector<class boost::io::bad_format_string>>::sub_4E77F0(std::exception *this, char a2);"
+  ],
+  [
+   203,
+   "std::exception *__thiscall boost::exception_detail::clone_impl<struct boost::exception_detail::error_info_injector<class boost::io::too_few_args>>::sub_4E79D0(std::exception *this, char a2);"
+  ],
+  [
+   204,
+   "std::exception *__thiscall boost::exception_detail::error_info_injector<class boost::io::too_many_args>::sub_4E7C00(std::exception *this, char a2);"
+  ],
+  [
+   205,
+   "std::exception *__thiscall boost::exception_detail::clone_impl<struct boost::exception_detail::error_info_injector<class boost::io::too_many_args>>::sub_4E7D20(std::exception *this, char a2);"
+  ],
+  [
+   206,
+   "bool __thiscall CX2Main::CheckWindowInfo::sub_4F28C0(unsigned int *ArgList);"
+  ],
+  [
+   207,
+   "void *__thiscall CX2Main::CheckWindowInfo::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   208,
+   "char *__thiscall CX2Main::CheckWindowInfo::sub_4F2A00(char *this, char a2);"
+  ],
+  [
+   209,
+   "void __thiscall sub_4F6180(int this);"
+  ],
+  [
+   210,
+   "void *__thiscall CX2Main::sub_4F9520(void *this, char a2);"
+  ],
+  [
+   211,
+   "void __thiscall sub_4FB700(_DWORD *this, const char *);"
+  ],
+  [
+   212,
+   "void __thiscall CX2ChatBox::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   213,
+   "char *__thiscall CX2ChatBox::sub_50AEA0(char *this, char a2);"
+  ],
+  [
+   214,
+   "void __thiscall sub_518960(int this);"
+  ],
+  [
+   215,
+   "std::wstreambuf *__thiscall boost::io::basic_altstringbuf<wchar_t,struct std::char_traits<wchar_t>,class std::allocator<wchar_t>>::sub_519050(std::wstreambuf *this, char a2);"
+  ],
+  [
+   216,
+   "void __thiscall CX2DLLManager::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   217,
+   "void *__thiscall CX2DLLManager::sub_51E910(void *this, char a2);"
+  ],
+  [
+   218,
+   "bool __thiscall sub_527F70(_DWORD *this);"
+  ],
+  [
+   219,
+   "char __thiscall sub_5291D0(int this, int);"
+  ],
+  [
+   222,
+   "int __thiscall CX2SquareGame::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   223,
+   "char *__thiscall CX2SquareGame::sub_546350(char *this, char a2);"
+  ],
+  [
+   225,
+   "void **__thiscall KncSecurity::KByteStream::sub_54B560(void **this, char a2);"
+  ],
+  [
+   228,
+   "void __thiscall sub_562030(char *this);"
+  ],
+  [
+   229,
+   "char *__thiscall CX2Camera::sub_5625A0(char *this, char a2);"
+  ],
+  [
+   230,
+   "void __thiscall sub_5646B0(void **this);"
+  ],
+  [
+   233,
+   "int __thiscall sub_57F370(int this);"
+  ],
+  [
+   234,
+   "void __thiscall sub_5A7DB0(char *this);"
+  ],
+  [
+   235,
+   "int __thiscall CX2PartyUI::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   236,
+   "char *__thiscall CX2PartyUI::sub_5A87A0(char *this, char a2);"
+  ],
+  [
+   237,
+   "_DWORD *__thiscall CSHA1::sub_5B0E50(_DWORD *this, char a2);"
+  ],
+  [
+   238,
+   "void __thiscall CX2StringFilter::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   239,
+   "int *__thiscall CX2StringFilter::sub_5C53B0(int *this, char a2);"
+  ],
+  [
+   240,
+   "int __thiscall sub_5C5740(_DWORD *this);"
+  ],
+  [
+   241,
+   "_DWORD *__thiscall CX2ClassChangePopup::sub_5C57C0(_DWORD *this, char a2);"
+  ],
+  [
+   243,
+   "unsigned __int8 __thiscall CX2MiniMapUI::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   244,
+   "char *__thiscall CX2MiniMapUI::sub_5C96E0(char *this, char a2);"
+  ],
+  [
+   259,
+   "void __thiscall CX2LocationManager::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   260,
+   "char *__thiscall CX2LocationManager::sub_5F2DC0(char *this, char a2);"
+  ],
+  [
+   267,
+   "int *__thiscall sub_607440(int **this, int *, _DWORD *, _DWORD *);"
+  ],
+  [
+   285,
+   "void **__thiscall CX2EventScene::CSceneObject::sub_634490(void **this, char a2);"
+  ],
+  [
+   286,
+   "_DWORD *__thiscall lua_tinker::user::sub_641520(_DWORD *this, char a2);"
+  ],
+  [
+   287,
+   "void **__thiscall sub_65D610(void **this, char a2);"
+  ],
+  [
+   288,
+   "unsigned __int8 __thiscall sub_667C80(int *this);"
+  ],
+  [
+   289,
+   "int *__thiscall CX2StateAutoChanger::sub_668020(int *this, char a2);"
+  ],
+  [
+   290,
+   "int __thiscall sub_668B60(_DWORD *this);"
+  ],
+  [
+   291,
+   "int **__thiscall CX2UnitLoader::sub_668E00(int **this, char a2);"
+  ],
+  [
+   292,
+   "void __thiscall sub_66CBA0(int *this);"
+  ],
+  [
+   293,
+   "int *__thiscall CX2GameOption::sub_66CD20(int *this, char a2);"
+  ],
+  [
+   294,
+   "void __thiscall CX2PostBox::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   295,
+   "void *__thiscall CX2PostBox::sub_676E90(void *this, char a2);"
+  ],
+  [
+   296,
+   "void __thiscall CX2LVUpEventMgr::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   297,
+   "_DWORD *__thiscall CX2LVUpEventMgr::sub_67BCC0(_DWORD *this, char a2);"
+  ],
+  [
+   298,
+   "void __thiscall sub_67C4F0(int *this);"
+  ],
+  [
+   299,
+   "int *__thiscall CX2MemoryHolder::sub_67CA40(int *this, char a2);"
+  ],
+  [
+   300,
+   "void __thiscall sub_67DC60(_DWORD *this);"
+  ],
+  [
+   301,
+   "_DWORD *__thiscall CX2InformerManager::sub_67DFD0(_DWORD *this, char a2);"
+  ],
+  [
+   302,
+   "void __thiscall CX2CouponBox::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   303,
+   "int *__thiscall CX2CouponBox::sub_67F360(int *this, char a2);"
+  ],
+  [
+   304,
+   "void __thiscall CX2NoticeManager::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   305,
+   "int *__thiscall CX2NoticeManager::sub_680B10(int *this, char a2);"
+  ],
+  [
+   306,
+   "void __thiscall CX2TextManager::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   307,
+   "_DWORD *__thiscall CX2TextManager::sub_681590(_DWORD *this, char a2);"
+  ],
+  [
+   308,
+   "void __thiscall CX2TextManager::CX2Text::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   309,
+   "char *__thiscall CX2TextManager::CX2Text::sub_681EC0(char *this, char a2);"
+  ],
+  [
+   310,
+   "void __thiscall CX2GameEdit::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   311,
+   "char *__thiscall CX2GameEdit::sub_684D80(char *this, char a2);"
+  ],
+  [
+   312,
+   "void __thiscall sub_6890E0(char *this);"
+  ],
+  [
+   313,
+   "char *__thiscall CX2Data::sub_6898A0(char *this, char a2);"
+  ],
+  [
+   314,
+   "void __thiscall CX2SystemInfo::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   315,
+   "char *__thiscall CX2SystemInfo::sub_68CD50(char *this, char a2);"
+  ],
+  [
+   316,
+   "int __thiscall sub_68D570(char *this);"
+  ],
+  [
+   317,
+   "char *__thiscall CX2InstanceData::sub_68D730(char *this, char a2);"
+  ],
+  [
+   320,
+   "void __thiscall CX2Community::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   321,
+   "_DWORD *__thiscall CX2Community::sub_6A9950(_DWORD *this, char a2);"
+  ],
+  [
+   322,
+   "char *__thiscall CX2PartyManager::sub_6B46A0(char *this, char a2);"
+  ],
+  [
+   323,
+   "int *__thiscall sub_6B7B30(int **this, int *, _DWORD *, _DWORD *);"
+  ],
+  [
+   324,
+   "void __thiscall CX2WorldMapUI::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   325,
+   "char *__thiscall CX2WorldMapUI::sub_6B8080(char *this, char a2);"
+  ],
+  [
+   326,
+   "int __thiscall sub_6BBCB0(int **this, int, int);"
+  ],
+  [
+   327,
+   "int __thiscall CX2Room::SlotData::sub_6BC1D0(int this);"
+  ],
+  [
+   328,
+   "void **__thiscall CX2Room::SlotData::sub_6BCE30(void **this, char a2);"
+  ],
+  [
+   331,
+   "char __thiscall sub_6C0DC0(int **this, int);"
+  ],
+  [
+   332,
+   "char __stdcall sub_6C2EA0(char);"
+  ],
+  [
+   333,
+   "void __thiscall CX2PetManager::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   334,
+   "char *__thiscall CX2PetManager::sub_6C88A0(char *this, char a2);"
+  ],
+  [
+   335,
+   "void __thiscall CX2UIPersonalShop::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   336,
+   "void *__thiscall CX2UIPersonalShop::sub_6D04A0(void *this, char a2);"
+  ],
+  [
+   337,
+   "void __thiscall CX2UIInventory::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   338,
+   "void *__thiscall CX2UIInventory::sub_6DD560(void *this, char a2);"
+  ],
+  [
+   339,
+   "void __thiscall CX2Unit::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   340,
+   "void *__thiscall CX2Unit::sub_6F5490(void *this, char a2);"
+  ],
+  [
+   341,
+   "volatile signed __int32 **__thiscall sub_6F8D40(volatile signed __int32 **this, unsigned __int16 *Source);"
+  ],
+  [
+   342,
+   "volatile signed __int32 **__thiscall sub_6F9810(__time64_t *Time, volatile signed __int32 **a2, wchar_t *Format);"
+  ],
+  [
+   343,
+   "void __thiscall CX2UISkillTree::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   344,
+   "char *__thiscall CX2UISkillTree::sub_706EB0(char *this, char a2);"
+  ],
+  [
+   345,
+   "int __stdcall sub_7089E0(int);"
+  ],
+  [
+   346,
+   "int __thiscall CX2UIPetInfo::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   347,
+   "_DWORD *__thiscall CX2UIPetInfo::sub_70B4E0(_DWORD *this, char a2);"
+  ],
+  [
+   348,
+   "void __thiscall CX2UIQuestNew::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   349,
+   "void *__thiscall CX2UIQuestNew::sub_7168F0(void *this, char a2);"
+  ],
+  [
+   350,
+   "void __thiscall sub_7202B0(int *this);"
+  ],
+  [
+   351,
+   "int *__thiscall CX2UIItemExchangeShop::sub_720620(int *this, char a2);"
+  ],
+  [
+   352,
+   "void __thiscall CX2UIPersonalShopBoard::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   353,
+   "void *__thiscall CX2UIPersonalShopBoard::sub_723BC0(void *this, char a2);"
+  ],
+  [
+   355,
+   "void __thiscall sub_72BD30(unsigned int this);"
+  ],
+  [
+   356,
+   "void *__thiscall CX2UIPersonalTrade::sub_72D510(void *this, char a2);"
+  ],
+  [
+   357,
+   "void __thiscall CX2UISkillNote::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   358,
+   "int *__thiscall CX2UISkillNote::sub_72F710(int *this, char a2);"
+  ],
+  [
+   359,
+   "void __thiscall CX2UIWatch::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   360,
+   "void *__thiscall CX2UIWatch::sub_734E10(void *this, char a2);"
+  ],
+  [
+   361,
+   "void __thiscall CX2UICharInfo::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   362,
+   "void *__thiscall CX2UICharInfo::sub_735FA0(void *this, char a2);"
+  ],
+  [
+   363,
+   "void __thiscall CX2UIPrivateBank::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   364,
+   "void *__thiscall CX2UIPrivateBank::sub_73E9A0(void *this, char a2);"
+  ],
+  [
+   365,
+   "void __thiscall sub_740A50(int this);"
+  ],
+  [
+   366,
+   "void *__thiscall CX2UIShop::sub_741000(void *this, char a2);"
+  ],
+  [
+   367,
+   "void __thiscall sub_74BFD0(int this);"
+  ],
+  [
+   368,
+   "void *__thiscall CX2UIManufacture::sub_74C280(void *this, char a2);"
+  ],
+  [
+   371,
+   "void __thiscall CX2UIQuickSlot::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   372,
+   "void *__thiscall CX2UIQuickSlot::sub_750FB0(void *this, char a2);"
+  ],
+  [
+   373,
+   "void __thiscall CX2UIGuildSkillTree::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   374,
+   "void *__thiscall CX2UIGuildSkillTree::sub_755960(void *this, char a2);"
+  ],
+  [
+   375,
+   "void __thiscall sub_7575B0(_DWORD *this);"
+  ],
+  [
+   376,
+   "_DWORD *__thiscall CX2Cursor::sub_757960(_DWORD *this, char a2);"
+  ],
+  [
+   377,
+   "float *__thiscall sub_75E330(float *this, float *);"
+  ],
+  [
+   378,
+   "_DWORD *__thiscall CX2DamageEffectBasic::sub_75E3E0(_DWORD *this, char a2);"
+  ],
+  [
+   380,
+   "int __thiscall sub_77DB00(int this);"
+  ],
+  [
+   381,
+   "void *__thiscall CX2GameUnit::Weapon::sub_77E2C0(void *this, char a2);"
+  ],
+  [
+   382,
+   "int __thiscall CX2GameUnit::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   383,
+   "void *__thiscall CX2GameUnit::sub_780FC0(void *this, char a2);"
+  ],
+  [
+   384,
+   "void __thiscall sub_781800(void *this, float *);"
+  ],
+  [
+   386,
+   "void __thiscall sub_7861A0(int this);"
+  ],
+  [
+   387,
+   "int __thiscall sub_78CB50(unsigned int *this, int, float *, _DWORD *);"
+  ],
+  [
+   388,
+   "_DWORD *__thiscall sub_78D2E0(_DWORD *this, float *);"
+  ],
+  [
+   389,
+   "void __thiscall sub_791820(float *this, int, int, float);"
+  ],
+  [
+   390,
+   "char __thiscall sub_7A7A80(int this);"
+  ],
+  [
+   391,
+   "int __thiscall CX2GUNPC::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   392,
+   "char *__thiscall CX2GUNPC::sub_7AB3C0(char *this, char a2);"
+  ],
+  [
+   393,
+   "void __thiscall sub_7AB3F0(int this);"
+  ],
+  [
+   395,
+   "void *__thiscall CX2Buff::sub_7B4140(void *this, char a2);"
+  ],
+  [
+   396,
+   "int __thiscall sub_7C9860(int this);"
+  ],
+  [
+   397,
+   "void *__thiscall CX2GUElsword_SwordMan::sub_7C9F60(void *this, char a2);"
+  ],
+  [
+   398,
+   "int __thiscall sub_7EDAF0(int this);"
+  ],
+  [
+   399,
+   "void *__thiscall CX2GUArme_VioletMage::sub_7EF690(void *this, char a2);"
+  ],
+  [
+   400,
+   "int __thiscall sub_80FCD0(int this);"
+  ],
+  [
+   401,
+   "void *__thiscall CX2GULire_ElvenRanger::sub_8101E0(void *this, char a2);"
+  ],
+  [
+   402,
+   "int __thiscall sub_830290(int this);"
+  ],
+  [
+   403,
+   "void *__thiscall CX2GURaven::sub_832300(void *this, char a2);"
+  ],
+  [
+   404,
+   "int __thiscall CX2GUEve::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   405,
+   "void *__thiscall CX2GUEve::sub_85C0E0(void *this, char a2);"
+  ],
+  [
+   406,
+   "volatile signed __int32 **__thiscall CX2TalkBoxManager::sub_86DA50(volatile signed __int32 **this, char a2);"
+  ],
+  [
+   409,
+   "void __thiscall sub_870600(_DWORD *this);"
+  ],
+  [
+   410,
+   "_DWORD *__thiscall CX2DropItemManager::sub_8713C0(_DWORD *this, char a2);"
+  ],
+  [
+   411,
+   "bool __thiscall sub_871540(_DWORD *this, int);"
+  ],
+  [
+   412,
+   "int __thiscall sub_8716E0(_DWORD *this, unsigned int, int, int);"
+  ],
+  [
+   413,
+   "int __thiscall sub_871B50(int *this, float *, _BYTE *);"
+  ],
+  [
+   414,
+   "void __thiscall sub_871D40(int *this, char);"
+  ],
+  [
+   415,
+   "_DWORD *__thiscall sub_871DB0(_DWORD *this);"
+  ],
+  [
+   416,
+   "char __thiscall sub_8720E0(int this, float *, char);"
+  ],
+  [
+   417,
+   "void __thiscall sub_8724C0(int this);"
+  ],
+  [
+   418,
+   "int __thiscall sub_873B70(void *this, unsigned __int16 *Src);"
+  ],
+  [
+   419,
+   "int __cdecl sub_873FA0(_DWORD *, char *ArgList, int, int, int);"
+  ],
+  [
+   420,
+   "void __thiscall sub_8748D0(int *this, int);"
+  ],
+  [
+   421,
+   "char __thiscall sub_877BC0(int this, float);"
+  ],
+  [
+   422,
+   "char __thiscall sub_877CE0(int this, int, char, char);"
+  ],
+  [
+   423,
+   "void __thiscall sub_879290(int this);"
+  ],
+  [
+   424,
+   "int __thiscall CX2PET::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   427,
+   "void *__thiscall CX2PET::sub_87C250(void *this, char a2);"
+  ],
+  [
+   428,
+   "int __thiscall sub_87DB00(_DWORD *this, char);"
+  ],
+  [
+   429,
+   "int __thiscall CX2GUUser::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   430,
+   "char *__thiscall CX2GUUser::sub_8AD810(char *this, char a2);"
+  ],
+  [
+   433,
+   "void __thiscall CX2UserSkillTree::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   434,
+   "char *__thiscall CX2UserSkillTree::sub_8BD310(char *this, char a2);"
+  ],
+  [
+   435,
+   "_DWORD *__thiscall sub_8C0FA0(_DWORD *this, _DWORD *);"
+  ],
+  [
+   436,
+   "int __thiscall sub_8E26E0(int this);"
+  ],
+  [
+   437,
+   "void *__thiscall CX2GUChung::sub_8E3000(void *this, char a2);"
+  ],
+  [
+   438,
+   "int __thiscall sub_8F05A0(int **this);"
+  ],
+  [
+   439,
+   "int **__thiscall CX2World::sub_8F1090(int **this, char a2);"
+  ],
+  [
+   442,
+   "void __thiscall CX2GUNPCFunc::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   443,
+   "char *__thiscall CX2GUNPCFunc::sub_910140(char *this, char a2);"
+  ],
+  [
+   444,
+   "int __thiscall sub_9178D0(int *this);"
+  ],
+  [
+   445,
+   "int *__thiscall CX2TalkBoxManagerImp::sub_917CC0(int *this, char a2);"
+  ],
+  [
+   446,
+   "int __thiscall CX2SquareUnit::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   447,
+   "void *__thiscall CX2SquareUnit::sub_91F730(void *this, char a2);"
+  ],
+  [
+   448,
+   "int __thiscall sub_9215F0(int this, char a2);"
+  ],
+  [
+   449,
+   "int __thiscall CX2UnitViewerUI::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   450,
+   "void *__thiscall CX2UnitViewerUI::sub_92C0E0(void *this, char a2);"
+  ],
+  [
+   451,
+   "void __thiscall sub_92CDE0(char *this);"
+  ],
+  [
+   452,
+   "char *__thiscall CX2WorldManager::sub_92CF10(char *this, char a2);"
+  ],
+  [
+   454,
+   "void __thiscall sub_92F570(_DWORD *this);"
+  ],
+  [
+   455,
+   "_DWORD *__thiscall CX2GameLoadingTip::sub_92F780(_DWORD *this, char a2);"
+  ],
+  [
+   456,
+   "int __thiscall sub_930F90(int this);"
+  ],
+  [
+   457,
+   "void *__thiscall CX2TFieldNpc::sub_933170(void *this, char a2);"
+  ],
+  [
+   458,
+   "int __thiscall CX2TFieldNpcShop::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   459,
+   "char *__thiscall CX2TFieldNpcShop::sub_936DA0(char *this, char a2);"
+  ],
+  [
+   462,
+   "void __thiscall CX2TrainingCenterTable::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   463,
+   "char *__thiscall CX2TrainingCenterTable::sub_93CF20(char *this, char a2);"
+  ],
+  [
+   464,
+   "void __thiscall CX2UIUnitManager::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   465,
+   "_DWORD *__thiscall CX2UIUnitManager::sub_93EBC0(_DWORD *this, char a2);"
+  ],
+  [
+   466,
+   "int *__thiscall CX2PageMgrItem::CX2PageSlotItem::sub_93EEA0(int *this, char a2);"
+  ],
+  [
+   467,
+   "int *__thiscall CX2CashShop::BuyItemPopupSlot::sub_93F670(int *this, char a2);"
+  ],
+  [
+   468,
+   "_DWORD *__thiscall sub_940960(int *this);"
+  ],
+  [
+   469,
+   "int *__thiscall CX2CashShop::CashItemToInvenPopupSlot::sub_940E90(int *this, char a2);"
+  ],
+  [
+   470,
+   "void __thiscall CX2CashShop::BuyItemPopup::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   471,
+   "void *__thiscall CX2CashShop::BuyItemPopup::sub_9488B0(void *this, char a2);"
+  ],
+  [
+   472,
+   "void __thiscall CX2CashShop::CashItemToInvenPopup::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   473,
+   "void *__thiscall CX2CashShop::CashItemToInvenPopup::sub_94B290(void *this, char a2);"
+  ],
+  [
+   475,
+   "_DWORD *__thiscall CryptoPP::MD5::sub_94CA40(_DWORD *this, char a2);"
+  ],
+  [
+   477,
+   "_DWORD *__thiscall sub_955A20(_DWORD *this, char a2);"
+  ],
+  [
+   478,
+   "void __thiscall CX2QuestManager::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   479,
+   "void *__thiscall CX2QuestManager::sub_9582F0(void *this, char a2);"
+  ],
+  [
+   480,
+   "int __thiscall CX2CharPopupMenu::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   481,
+   "int *__thiscall CX2CharPopupMenu::sub_95BD60(int *this, char a2);"
+  ],
+  [
+   482,
+   "void __thiscall CX2LocalMapUI::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   483,
+   "void *__thiscall CX2LocalMapUI::sub_95F470(void *this, char a2);"
+  ],
+  [
+   484,
+   "unsigned __int8 __thiscall CX2UIEnduranceChecker::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   485,
+   "int *__thiscall CX2UIEnduranceChecker::sub_960360(int *this, char a2);"
+  ],
+  [
+   486,
+   "int __thiscall CX2WorldFieldMap::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   487,
+   "char *__thiscall CX2WorldFieldMap::sub_963220(char *this, char a2);"
+  ],
+  [
+   492,
+   "int __thiscall sub_965940(int this);"
+  ],
+  [
+   493,
+   "void *__thiscall CX2UIUnit::sub_965D80(void *this, char a2);"
+  ],
+  [
+   494,
+   "char *__thiscall CX2TalkBoxManagerUI::sub_966090(char *this, char a2);"
+  ],
+  [
+   501,
+   "void **__thiscall CX2WorldObject::sub_969650(void **this, char a2);"
+  ],
+  [
+   502,
+   "void __thiscall CX2EnchantItem::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   503,
+   "char *__thiscall CX2EnchantItem::sub_96DF60(char *this, char a2);"
+  ],
+  [
+   504,
+   "unsigned __int8 __thiscall sub_974970(_DWORD *this);"
+  ],
+  [
+   505,
+   "_DWORD *__thiscall CX2SlotManager::CX2Slot::sub_974CE0(_DWORD *this, char a2);"
+  ],
+  [
+   506,
+   "void __thiscall CX2SlotManager::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   507,
+   "_DWORD *__thiscall CX2SlotManager::sub_974F50(_DWORD *this, char a2);"
+  ],
+  [
+   508,
+   "int __thiscall sub_976D20(int this);"
+  ],
+  [
+   509,
+   "void *__thiscall CX2WorldObjectLightFlow::sub_976E00(void *this, char a2);"
+  ],
+  [
+   510,
+   "int __thiscall sub_978CD0(char *this);"
+  ],
+  [
+   511,
+   "char *__thiscall CX2WorldObjectSkinMesh::sub_979030(char *this, char a2);"
+  ],
+  [
+   512,
+   "int __thiscall sub_979C70(int this);"
+  ],
+  [
+   513,
+   "void *__thiscall CX2WorldObjectMesh::sub_97A5A0(void *this, char a2);"
+  ],
+  [
+   514,
+   "int __thiscall sub_97AE30(int this);"
+  ],
+  [
+   515,
+   "void *__thiscall CX2WorldLayer::sub_97AFC0(void *this, char a2);"
+  ],
+  [
+   516,
+   "void *__thiscall sub_982F70(void *this, char a2);"
+  ],
+  [
+   517,
+   "int __thiscall sub_985080(int this);"
+  ],
+  [
+   518,
+   "void *__thiscall CX2Eqip::sub_985B50(void *this, char a2);"
+  ],
+  [
+   519,
+   "void __thiscall CX2ItemSlotManager::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   520,
+   "int *__thiscall CX2ItemSlotManager::sub_987090(int *this, char a2);"
+  ],
+  [
+   521,
+   "void **__thiscall CX2SlotItem::sub_98F6E0(void **this, char a2);"
+  ],
+  [
+   522,
+   "void __thiscall sub_991740(int *this);"
+  ],
+  [
+   523,
+   "int *__thiscall CX2UIDragable::sub_991750(int *this, char a2);"
+  ],
+  [
+   524,
+   "_DWORD *__thiscall CX2InformerGuildExp::sub_992060(_DWORD *this, char a2);"
+  ],
+  [
+   525,
+   "_DWORD *__thiscall CX2InformerCashShop::sub_9922C0(_DWORD *this, char a2);"
+  ],
+  [
+   526,
+   "void __thiscall CX2InformerInven::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   527,
+   "void *__thiscall CX2InformerInven::sub_9931B0(void *this, char a2);"
+  ],
+  [
+   528,
+   "void __thiscall CX2InformerQuest::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   529,
+   "void *__thiscall CX2InformerQuest::sub_993720(void *this, char a2);"
+  ],
+  [
+   530,
+   "_DWORD *__thiscall CX2InformerSkill::sub_993AE0(_DWORD *this, char a2);"
+  ],
+  [
+   531,
+   "void **__thiscall sub_993CE0(void **this, char a2);"
+  ],
+  [
+   532,
+   "void __thiscall CX2ChatWindow::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   533,
+   "int *__thiscall CX2ChatWindow::sub_994AC0(int *this, char a2);"
+  ],
+  [
+   534,
+   "int __thiscall sub_9B4730(int this);"
+  ],
+  [
+   535,
+   "int *__thiscall CX2UIPetInventory::sub_9B56B0(int *this, char a2);"
+  ],
+  [
+   536,
+   "void __thiscall sub_9B64F0(int *this);"
+  ],
+  [
+   537,
+   "int *__thiscall CX2UISocketItem::sub_9B6E50(int *this, char a2);"
+  ],
+  [
+   538,
+   "_DWORD *__thiscall CKTDGUISlotData::sub_9BB6F0(_DWORD *this, char a2);"
+  ],
+  [
+   539,
+   "void __thiscall CX2UIGuildSkillTreeInfo::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   540,
+   "void *__thiscall CX2UIGuildSkillTreeInfo::sub_9BE5A0(void *this, char a2);"
+  ],
+  [
+   541,
+   "volatile signed __int32 **__thiscall CX2BaseUnitViewerUI::sub_9BEE70(volatile signed __int32 **this, char a2);"
+  ],
+  [
+   542,
+   "int __thiscall CX2NPCUnitViewerUI::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   543,
+   "void *__thiscall CX2NPCUnitViewerUI::sub_9BF930(void *this, char a2);"
+  ],
+  [
+   544,
+   "int __thiscall CX2TitleSystem::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   545,
+   "_DWORD *__thiscall CX2TitleSystem::sub_9C41E0(_DWORD *this, char a2);"
+  ],
+  [
+   546,
+   "int __thiscall CX2GUNPCAI::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   547,
+   "void *__thiscall CX2GUNPCAI::sub_9C9450(void *this, char a2);"
+  ],
+  [
+   548,
+   "int __thiscall sub_9CB0C0(int this);"
+  ],
+  [
+   549,
+   "void *__thiscall CX2SubEquip::sub_9CB1C0(void *this, char a2);"
+  ],
+  [
+   550,
+   "_DWORD *__thiscall CX2AllyNPCAI::sub_9CB580(_DWORD *this, char a2);"
+  ],
+  [
+   551,
+   "void __thiscall CX2Buff::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   552,
+   "void __thiscall sub_9CD770(int *this);"
+  ],
+  [
+   553,
+   "int *__thiscall CX2ComboGuide::sub_9CD960(int *this, char a2);"
+  ],
+  [
+   554,
+   "int __thiscall sub_9CEDA0(int *this);"
+  ],
+  [
+   555,
+   "int *__thiscall CX2TalkBoxManagerImpPShop::sub_9CEE40(int *this, char a2);"
+  ],
+  [
+   556,
+   "int __thiscall CX2TalkBoxManagerImpPartyLeader::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   557,
+   "int *__thiscall CX2TalkBoxManagerImpPartyLeader::sub_9CFCC0(int *this, char a2);"
+  ],
+  [
+   558,
+   "int __thiscall CX2WorldObjectParticle::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   559,
+   "void *__thiscall CX2WorldObjectParticle::sub_9D5270(void *this, char a2);"
+  ],
+  [
+   560,
+   "void __thiscall CX2Book::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   561,
+   "char *__thiscall CX2Book::sub_9D5860(char *this, char a2);"
+  ],
+  [
+   562,
+   "void __thiscall CX2Curtain::possible_ctor_or_dtor(int **this);"
+  ],
+  [
+   563,
+   "int **__thiscall CX2Curtain::sub_9D6F20(int **this, char a2);"
+  ],
+  [
+   564,
+   "int __thiscall sub_9D7D20(int this);"
+  ],
+  [
+   565,
+   "void *__thiscall CX2FieldMapBase::sub_9D7E10(void *this, char a2);"
+  ],
+  [
+   566,
+   "_DWORD *__thiscall sub_9D7E70(int *this);"
+  ],
+  [
+   567,
+   "void **__thiscall CX2PageMgrItem::sub_9D80B0(void **this, char a2);"
+  ],
+  [
+   568,
+   "void *__thiscall CX2PageManager::CX2PageSlot::sub_9D8600(void *this, char a2);"
+  ],
+  [
+   569,
+   "void __thiscall CX2PageManager::possible_ctor_or_dtor(int *this);"
+  ],
+  [
+   570,
+   "int *__thiscall CX2PageManager::sub_9D8920(int *this, char a2);"
+  ],
+  [
+   571,
+   "void __thiscall sub_9D8FC0(_DWORD *this);"
+  ],
+  [
+   572,
+   "_DWORD *__thiscall CX2Informer::sub_9D9030(_DWORD *this, char a2);"
+  ],
+  [
+   573,
+   "int __thiscall sub_9DC8B0(_DWORD *this);"
+  ],
+  [
+   574,
+   "char *__thiscall CX2NPCAI::sub_9DC910(char *this, char a2);"
+  ],
+  [
+   576,
+   "BOOL __thiscall sub_9DCA76(_BYTE *this);"
+  ],
+  [
+   579,
+   "unsigned int __thiscall sub_9DCCA0(LPCRITICAL_SECTION lpCriticalSection);"
+  ],
+  [
+   580,
+   "int __cdecl xmlSplitQName3(char *, _DWORD *);"
+  ],
+  [
+   581,
+   "int __cdecl xmlValidateQName(char *, int);"
+  ],
+  [
+   582,
+   "void __cdecl xmlFreeNs(void **Block);"
+  ],
+  [
+   583,
+   "void __cdecl xmlFreeNsList(void **Block);"
+  ],
+  [
+   584,
+   "void __cdecl xmlUnlinkNode(int);"
+  ],
+  [
+   585,
+   "int __cdecl xmlDocGetRootElement(int);"
+  ],
+  [
+   586,
+   "_DWORD *__cdecl xmlSearchNs(int, _DWORD *, char *);"
+  ],
+  [
+   590,
+   "void __cdecl xmlFreeDtd(void *Block);"
+  ],
+  [
+   591,
+   "void __cdecl xmlFreeDoc(void *Block);"
+  ],
+  [
+   592,
+   "void __cdecl xmlFreeNodeList(void **Block);"
+  ],
+  [
+   593,
+   "char *__fastcall sub_9E7410(char *, char *);"
+  ],
+  [
+   595,
+   "int __cdecl inputPush(_DWORD *, void **Block);"
+  ],
+  [
+   596,
+   "void __thiscall xmlInitParser(void *this);"
+  ],
+  [
+   597,
+   "int __cdecl xmlCtxtUseOptions(_DWORD *, int);"
+  ],
+  [
+   598,
+   "int __cdecl xmlParseDocument(_DWORD *Block);"
+  ],
+  [
+   599,
+   "void xmlParserValidityError(_DWORD *, char *Format, ...);"
+  ],
+  [
+   600,
+   "void xmlParserValidityWarning(_DWORD *, char *Format, ...);"
+  ],
+  [
+   601,
+   "_DWORD *_xmlRaiseError(int (__cdecl *)(_DWORD, _DWORD), void (*)(_DWORD *a1, char *Format, ...), _DWORD *, _DWORD *, int, void *, void *, void *, _BYTE *, int, _BYTE *Src, _BYTE *, _BYTE *, void *, void *, char *Format, ...);"
+  ],
+  [
+   602,
+   "void __cdecl xmlHashFree(void **Block, void (__cdecl *)(int, _DWORD));"
+  ],
+  [
+   604,
+   "int __cdecl xmlStrEqual(char *, char *);"
+  ],
+  [
+   605,
+   "char *__cdecl xmlStrcat(_BYTE *, _BYTE *Src);"
+  ],
+  [
+   606,
+   "_DWORD *__cdecl xmlErrMemory(_DWORD *, _BYTE *ArgList);"
+  ],
+  [
+   607,
+   "void __cdecl xmlFreeParserCtxt(void **Block);"
+  ],
+  [
+   608,
+   "_DWORD *__cdecl xmlInitNodeInfoSeq(_DWORD *);"
+  ],
+  [
+   609,
+   "void **xmlNewParserCtxt();"
+  ],
+  [
+   610,
+   "int (__cdecl **_htmlDefaultSAXHandler())(int, int, int, int);"
+  ],
+  [
+   611,
+   "int (__cdecl **_xmlGenericError())(int, char *Format, char ArgList);"
+  ],
+  [
+   612,
+   "void *_xmlGenericErrorContext();"
+  ],
+  [
+   613,
+   "void *_xmlLineNumbersDefaultValue();"
+  ],
+  [
+   614,
+   "int *_xmlRegisterNodeDefaultValue();"
+  ],
+  [
+   615,
+   "int *_xmlDeregisterNodeDefaultValue();"
+  ],
+  [
+   619,
+   "_DWORD *xmlDictCreate();"
+  ],
+  [
+   620,
+   "int __cdecl xmlDictReference(_DWORD *);"
+  ],
+  [
+   621,
+   "void __cdecl xmlDictFree(void **Block);"
+  ],
+  [
+   622,
+   "int *__cdecl xmlDictLookup(_DWORD *, char *, int);"
+  ],
+  [
+   623,
+   "int __cdecl xmlDictOwns(int, unsigned int);"
+  ],
+  [
+   624,
+   "void __cdecl xmlFreeRefTable(void **Block);"
+  ],
+  [
+   625,
+   "int __cdecl xmlIsID(_DWORD *, int, int);"
+  ],
+  [
+   632,
+   "void __cdecl sub_A10D10(void *Block, int, _DWORD *, int);"
+  ],
+  [
+   638,
+   "int __cdecl xmlOutputBufferClose(_DWORD *Block);"
+  ],
+  [
+   641,
+   "_DWORD *__cdecl xmlXPathErr(int, unsigned int);"
+  ],
+  [
+   648,
+   "void __fastcall sub_A1C650(int a1, FILE *a2, int a3);"
+  ],
+  [
+   650,
+   "void __cdecl xmlXPathDebugDumpObject(FILE *Stream, int, int);"
+  ],
+  [
+   653,
+   "int __cdecl valuePush(int, int);"
+  ],
+  [
+   655,
+   "void __cdecl xmlXPathNodeSetFreeNs(void **Block);"
+  ],
+  [
+   656,
+   "void __cdecl xmlXPathFreeNodeSet(_DWORD *Block);"
+  ],
+  [
+   658,
+   "_DWORD *__cdecl xmlXPathNewString(_BYTE *Src);"
+  ],
+  [
+   659,
+   "void __cdecl xmlXPathFreeObject(int *Block);"
+  ],
+  [
+   662,
+   "void __cdecl xmlXPathIdFunction(int, int);"
+  ],
+  [
+   665,
+   "int __cdecl sub_A27890(_DWORD *, int, int);"
+  ],
+  [
+   666,
+   "void *__cdecl sub_A2A750(_DWORD *, int);"
+  ],
+  [
+   667,
+   "int __cdecl sub_A2BC40(int *, int *, int);"
+  ],
+  [
+   679,
+   "void __cdecl sub_A38610(FILE *Stream, int);"
+  ],
+  [
+   684,
+   "void __cdecl xmlRelaxNGFree(void *Block);"
+  ],
+  [
+   685,
+   "int __cdecl xmlSchemaGetBuiltInType(int);"
+  ],
+  [
+   686,
+   "int __cdecl xmlSchemaValueGetAsBoolean(_DWORD *);"
+  ],
+  [
+   687,
+   "void __cdecl xmlSchemaFreeValue(void **Block);"
+  ],
+  [
+   696,
+   "void __cdecl xmlRegFreeRegexp(void **Block);"
+  ],
+  [
+   698,
+   "void __cdecl xmlDebugDumpOneNode(FILE *, FILE *, int);"
+  ],
+  [
+   699,
+   "void __cdecl xmlDebugDumpAttr(int, int, int);"
+  ],
+  [
+   701,
+   "void __cdecl xmlXPtrFreeLocationSet(_DWORD *Block);"
+  ],
+  [
+   704,
+   "void __cdecl xmlFreeStreamCtxt(void **Block);"
+  ],
+  [
+   705,
+   "void __cdecl xmlFreePattern(void *Block);"
+  ],
+  [
+   707,
+   "char *__cdecl sub_A613D0(char **, int, int);"
+  ],
+  [
+   718,
+   "void __cdecl sub_A640A0(_DWORD *Block);"
+  ],
+  [
+   727,
+   "int __cdecl sub_A74B50(_DWORD *, _DWORD *, int *, char *Buffer, void ***, int, int, int);"
+  ],
+  [
+   730,
+   "void __cdecl sub_A80C40(_DWORD *Block);"
+  ],
+  [
+   734,
+   "void __cdecl sub_A80EE0(int, void **Block);"
+  ],
+  [
+   740,
+   "void __thiscall CxMemFile::possible_ctor_or_dtor(_DWORD *this);"
+  ],
+  [
+   741,
+   "char __thiscall sub_A88980(int this);"
+  ],
+  [
+   742,
+   "char __thiscall sub_A88A40(int this);"
+  ],
+  [
+   743,
+   "CxImage *__thiscall sub_A892A0(CxImage *this, char a2);"
+  ],
+  [
+   745,
+   "std::ios_base *__thiscall sub_A8B1A0(std::ios_base *this, char a2);"
+  ],
+  [
+   746,
+   "DWORD __stdcall sub_A8E7F0(_DWORD *lpThreadParameter);"
+  ],
+  [
+   747,
+   "int __cdecl sub_A8ED40(unsigned int, _DWORD *);"
+  ],
+  [
+   748,
+   "_DWORD *__thiscall sub_A8F700(_DWORD *this, char a2);"
+  ],
+  [
+   749,
+   "void __thiscall sub_A8F720(_DWORD *this);"
+  ],
+  [
+   750,
+   "_DWORD *__thiscall sub_A95DE0(_DWORD *this, char a2);"
+  ],
+  [
+   751,
+   "int __thiscall sub_A95E00(_DWORD *this);"
+  ],
+  [
+   762,
+   "int __cdecl UserMathErrorFunction();"
+  ],
+  [
+   764,
+   "int __cdecl sub_A9B090(int);"
+  ],
+  [
+   765,
+   "int __cdecl sub_A9B0B0(int, int);"
+  ],
+  [
+   766,
+   "_DWORD *__cdecl sub_A9B100(_DWORD *, int);"
+  ],
+  [
+   767,
+   "int __cdecl sub_A9B270(_DWORD *, int);"
+  ],
+  [
+   768,
+   "int __cdecl sub_A9B2A0(_DWORD *, int);"
+  ],
+  [
+   769,
+   "double *__cdecl sub_A9B490(_DWORD *, int);"
+  ],
+  [
+   770,
+   "int __cdecl sub_A9B500(_DWORD *, int, _DWORD *);"
+  ],
+  [
+   771,
+   "unsigned int __cdecl sub_A9B570(_DWORD *, int);"
+  ],
+  [
+   772,
+   "int __cdecl sub_A9B6D0(int);"
+  ],
+  [
+   774,
+   "int __cdecl sub_A9B710(int, int);"
+  ],
+  [
+   775,
+   "int __cdecl sub_A9B730(_DWORD *, char *, size_t);"
+  ],
+  [
+   776,
+   "int __cdecl sub_A9B780(_DWORD *, char *);"
+  ],
+  [
+   777,
+   "int __cdecl sub_A9B820(_DWORD *, char *Str, int);"
+  ],
+  [
+   778,
+   "int __cdecl sub_A9B850(_DWORD *, int, int);"
+  ],
+  [
+   779,
+   "int __cdecl sub_A9BBC0(_DWORD *pExceptionObject, int, char *);"
+  ],
+  [
+   780,
+   "int *__thiscall KLuabinder::sub_A9EC30(int *this, char a2);"
+  ],
+  [
+   783,
+   "int __cdecl sub_A9F050(int);"
+  ],
+  [
+   784,
+   "int __cdecl sub_A9F5E0(_DWORD *, char *Str, int);"
+  ],
+  [
+   785,
+   "unsigned int __fastcall sub_A9F860(_DWORD *, int);"
+  ],
+  [
+   786,
+   "int __cdecl sub_A9F940(_DWORD *pExceptionObject, int);"
+  ],
+  [
+   791,
+   "int __cdecl sub_AA14B0(int pExceptionObject);"
+  ],
+  [
+   792,
+   "void __cdecl __noreturn sub_AA2920(_DWORD *pExceptionObject, char *Str, int);"
+  ],
+  [
+   795,
+   "_DWORD *__cdecl sub_AA2D50(int, _DWORD *, int);"
+  ],
+  [
+   800,
+   "int __cdecl sub_AA5A90(int pExceptionObject, int);"
+  ],
+  [
+   802,
+   "void __cdecl sub_AA5F00(int pExceptionObject, unsigned int);"
+  ],
+  [
+   803,
+   "int __cdecl sub_AA6140(int);"
+  ],
+  [
+   804,
+   "void __noreturn sub_AA6910(_DWORD *, char *, ...);"
+  ],
+  [
+   805,
+   "int __cdecl sub_AA69B0(_DWORD *, int, const char *);"
+  ],
+  [
+   806,
+   "int __cdecl sub_AA6E50(int);"
+  ],
+  [
+   807,
+   "void __cdecl sub_AA6E90(int, _BYTE *, int);"
+  ],
+  [
+   808,
+   "void __cdecl sub_AA6EF0(int);"
+  ],
+  [
+   810,
+   "_DWORD *__cdecl sub_AA6FD0(int, _DWORD *);"
+  ],
+  [
+   811,
+   "void __cdecl __noreturn sub_AA75B0(_DWORD *, int, const char *);"
+  ],
+  [
+   812,
+   "int __cdecl sub_AA7AF0(_DWORD *, char *Str, char *SubStr, char *);"
+  ],
+  [
+   813,
+   "void __cdecl __noreturn sub_AA7DB0(_DWORD *pExceptionObject);"
+  ],
+  [
+   818,
+   "int __cdecl sub_AA9900(_DWORD *);"
+  ],
+  [
+   822,
+   "void __cdecl sub_AAB580(int);"
+  ],
+  [
+   823,
+   "void __cdecl sub_AAB6C0(int);"
+  ],
+  [
+   825,
+   "int __cdecl sub_AABFB0(int);"
+  ],
+  [
+   827,
+   "unsigned int __thiscall sub_AAC290(int this);"
+  ],
+  [
+   828,
+   "int __cdecl sub_AAC3E0(int);"
+  ],
+  [
+   830,
+   "int __thiscall sub_AAC580(int *this);"
+  ],
+  [
+   837,
+   "int __cdecl sub_AB1600(int a1);"
+  ],
+  [
+   846,
+   "char *__thiscall KPerformerInfo::sub_ABC2A0(char *this, char a2);"
+  ],
+  [
+   848,
+   "char __thiscall KThread::sub_ABC560(void *ArgList);"
+  ],
+  [
+   849,
+   "void *__thiscall KThread::sub_ABC5D0(void *this, char a2);"
+  ],
+  [
+   850,
+   "void __thiscall KSession::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   851,
+   "void *__thiscall KSession::sub_ABFE70(void *this, char a2);"
+  ],
+  [
+   852,
+   "void __thiscall sub_AC28D0(char *this);"
+  ],
+  [
+   853,
+   "char *__thiscall KSocketObject::sub_AC2BA0(char *this, char a2);"
+  ],
+  [
+   854,
+   "void __thiscall sub_AC2C90(LPCRITICAL_SECTION lpCriticalSection, int a2, int a3);"
+  ],
+  [
+   855,
+   "char *__thiscall KSkSession::sub_AC4960(char *this, char a2);"
+  ],
+  [
+   856,
+   "int __thiscall KTRUser::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   857,
+   "void *__thiscall KTRUser::sub_AC6DA0(void *this, char a2);"
+  ],
+  [
+   858,
+   "void **__thiscall KSimObject::sub_AC6E20(void **this, char a2);"
+  ],
+  [
+   859,
+   "void __thiscall KIocp::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   860,
+   "char *__thiscall KIocp::sub_AC9240(char *this, char a2);"
+  ],
+  [
+   861,
+   "void __thiscall KPerformer::possible_ctor_or_dtor(struct _RTL_CRITICAL_SECTION *this);"
+  ],
+  [
+   862,
+   "struct _RTL_CRITICAL_SECTION *__thiscall KPerformer::sub_AC9F10(struct _RTL_CRITICAL_SECTION *this, char a2);"
+  ],
+  [
+   863,
+   "void __thiscall KActorProxy::possible_ctor_or_dtor(char *this);"
+  ],
+  [
+   864,
+   "char *__thiscall KActorProxy::sub_ACA6A0(char *this, char a2);"
+  ],
+  [
+   865,
+   "void *__thiscall KUserProxy::sub_ACA870(void *this, char a2);"
+  ],
+  [
+   866,
+   "void **__thiscall KCircularQueue::sub_ACAB30(void **this, char a2);"
+  ],
+  [
+   867,
+   "int __thiscall KIOThread::possible_ctor_or_dtor(HANDLE *this);"
+  ],
+  [
+   869,
+   "void __thiscall sub_ACBE20(int this);"
+  ],
+  [
+   870,
+   "void *__thiscall KThreadManager::sub_ACC470(void *this, char a2);"
+  ],
+  [
+   871,
+   "_DWORD *__thiscall KSerializer::sub_ACC5F0(_DWORD *this, char a2);"
+  ],
+  [
+   872,
+   "std::codecvt<wchar_t, char, int> *__thiscall utf::utf8_codecvt_facet::sub_ACD930(std::codecvt<wchar_t, char, int> *this, char a2);"
+  ],
+  [
+   873,
+   "int __cdecl sub_ACE140(int);"
+  ],
+  [
+   874,
+   "int __cdecl sub_ACE180(int);"
+  ],
+  [
+   875,
+   "int __thiscall sub_ACE9A0(int this);"
+  ],
+  [
+   877,
+   "void __thiscall sub_ACF350(int *this);"
+  ],
+  [
+   878,
+   "size_t *__thiscall CryptoPP::AlgorithmParametersBase::ParameterNotUsed::possible_ctor_or_dtor(size_t *this, void *Src);"
+  ],
+  [
+   879,
+   "void *__thiscall CryptoPP::NullNameValuePairs::sub_AD1010(void *this, char a2);"
+  ],
+  [
+   880,
+   "void **__thiscall CryptoPP::Exception::sub_AD16D0(void **this, char a2);"
+  ],
+  [
+   881,
+   "void **__thiscall CryptoPP::AlgorithmParametersBase::sub_AD1ED0(void **this, char a2);"
+  ],
+  [
+   882,
+   "void *__thiscall sub_AD4180(int this);"
+  ],
+  [
+   883,
+   "_DWORD *__thiscall CryptoPP::BlockCipherFinal<0,class CryptoPP::DES::Base>::sub_AD42B0(_DWORD *this, char a2);"
+  ],
+  [
+   884,
+   "void *__thiscall sub_AD43F0(int this);"
+  ],
+  [
+   885,
+   "void *__thiscall sub_AD4470(int this);"
+  ],
+  [
+   886,
+   "void *__thiscall CryptoPP::CipherModeFinalTemplate_CipherHolder<class CryptoPP::BlockCipherFinal<0,class CryptoPP::DES::Base>,class CryptoPP::CBC_Encryption>::sub_AD4780(void *this, char a2);"
+  ],
+  [
+   887,
+   "void *__thiscall CryptoPP::CipherModeFinalTemplate_CipherHolder<class CryptoPP::BlockCipherFinal<1,class CryptoPP::DES::Base>,class CryptoPP::CBC_Decryption>::sub_AD48E0(void *this, char a2);"
+  ],
+  [
+   888,
+   "void *__thiscall CryptoPP::HMAC::sub_AD4D20(void *this, char a2);"
+  ],
+  [
+   889,
+   "int *__thiscall sub_AD5B80(int **this, int *, _DWORD *, _DWORD *);"
+  ],
+  [
+   890,
+   "char *__thiscall KncSecurity::KSADatabase::sub_AD5E50(char *this, char a2);"
+  ],
+  [
+   891,
+   "volatile signed __int32 **__thiscall sub_AD64D0(volatile signed __int32 **this, char *Source);"
+  ],
+  [
+   892,
+   "volatile signed __int32 **__thiscall sub_AD6580(__time64_t *Time, volatile signed __int32 **a2, char *Format);"
+  ],
+  [
+   893,
+   "void __thiscall sub_AD8090(_DWORD *this);"
+  ],
+  [
+   894,
+   "_DWORD *__thiscall CryptoPP::ByteQueue::sub_AD81B0(_DWORD *this, char a2);"
+  ],
+  [
+   895,
+   "unsigned int *__thiscall CryptoPP::Integer::sub_AD9BE0(unsigned int *this, char a2);"
+  ],
+  [
+   896,
+   "void __thiscall sub_ADAAE0(int this);"
+  ],
+  [
+   897,
+   "void *__thiscall CryptoPP::DERGeneralEncoder::sub_ADAB60(void *this, char a2);"
+  ],
+  [
+   898,
+   "void __thiscall sub_ADAD00(void *this);"
+  ],
+  [
+   899,
+   "void *__thiscall CryptoPP::BERGeneralDecoder::sub_ADADF0(void *this, char a2);"
+  ],
+  [
+   900,
+   "_DWORD *__thiscall CryptoPP::NonblockingRng::sub_ADC610(_DWORD *this, char a2);"
+  ],
+  [
+   901,
+   "size_t *__thiscall CryptoPP::OS_RNG_Err::possible_ctor_or_dtor(size_t *this, _DWORD *);"
+  ],
+  [
+   903,
+   "void __thiscall sub_ADD480(size_t *this);"
+  ],
+  [
+   904,
+   "size_t *__thiscall CryptoPP::CipherModeFinalTemplate_CipherHolder<class CryptoPP::BlockCipherFinal<0,class CryptoPP::MDC<class CryptoPP::SHA>::Enc>,class CryptoPP::ConcretePolicyHolder<class CryptoPP::Empty,class CryptoPP::CFB_EncryptionTemplate<class CryptoPP::AbstractPolicyHolder<class CryptoPP::CFB_CipherAbstractPolicy,class CryptoPP::CFB_ModePolicy>>,class CryptoPP::CFB_CipherAbstractPolicy>>::sub_ADDD70(size_t *this, char a2);"
+  ],
+  [
+   905,
+   "int sub_ADE308();"
+  ],
+  [
+   906,
+   "int sub_ADE861();"
+  ],
+  [
+   911,
+   "void __thiscall sub_ADEC40(_DWORD *this);"
+  ],
+  [
+   912,
+   "_DWORD *__thiscall CSystemInfo::sub_ADEFD0(_DWORD *this, char a2);"
+  ],
+  [
+   913,
+   "void __thiscall sub_AE08B0(_DWORD *this);"
+  ],
+  [
+   914,
+   "void __thiscall sub_AE0ED0(_DWORD *this);"
+  ],
+  [
+   915,
+   "int __thiscall sub_AE5400(int this);"
+  ],
+  [
+   916,
+   "void *__thiscall CKTDGXSkinAfterImage::sub_AE5520(void *this, char a2);"
+  ],
+  [
+   917,
+   "int __thiscall sub_AE5970(int this);"
+  ],
+  [
+   918,
+   "void *__thiscall CKTDGPlanShadow::sub_AE5A10(void *this, char a2);"
+  ],
+  [
+   919,
+   "_DWORD *__thiscall CKTDGLensFlare::CLensFlareSpot::sub_AE5EB0(_DWORD *this, char a2);"
+  ],
+  [
+   920,
+   "int __thiscall CKTDGLensFlare::possible_ctor_or_dtor(int this);"
+  ],
+  [
+   921,
+   "void *__thiscall CKTDGLensFlare::sub_AE6F50(void *this, char a2);"
+  ]
+ ],
+ "vtables": [
+  [
+   996,
+   "void *std::bad_alloc",
+   "std::bad_alloc::sub_401010",
+   "// weak"
+  ],
+  [
+   997,
+   "void *boost::detail::sp_counted_base",
+   "boost::detail::sp_counted_base::sub_4DC3C0",
+   "// weak"
+  ],
+  [
+   998,
+   "void *CKTDGParticleSystem::CParticleEvent",
+   "CKTDGParticleSystem::CParticleEvent::sub_407170",
+   "// weak"
+  ],
+  [
+   999,
+   "void *CKTDGParticleSystem::CParticleEmitterToken",
+   "CKTDGParticleSystem::CParticleEmitterToken::sub_408140",
+   "// weak"
+  ],
+  [
+   1000,
+   "void *CDXUTScrollBar",
+   "CDXUTScrollBar::sub_42CC50",
+   "// weak"
+  ],
+  [
+   1001,
+   "void *lua_tinker::user",
+   "lua_tinker::user::sub_641520",
+   "// weak"
+  ],
+  [
+   1002,
+   "void *lua_tinker::val2user<D3DXVECTOR2>",
+   "lua_tinker::val2user<struct D3DXVECTOR2>::sub_431EE0",
+   "// weak"
+  ],
+  [
+   1003,
+   "void *lua_tinker::val2user<D3DXVECTOR3>",
+   "lua_tinker::val2user<struct D3DXVECTOR3>::sub_431F20",
+   "// weak"
+  ],
+  [
+   1004,
+   "void *lua_tinker::val2user<D3DXCOLOR>",
+   "lua_tinker::val2user<struct D3DXCOLOR>::sub_431F60",
+   "// weak"
+  ],
+  [
+   1005,
+   "void *lua_tinker::val2user<std::wstring>",
+   "lua_tinker::val2user<class std::basic_string<wchar_t,struct std::char_traits<wchar_t>,class std::allocator<wchar_t>>>::sub_4357D0",
+   "// weak"
+  ],
+  [
+   1006,
+   "void *CKTDGFontManager::CUKFont",
+   "CKTDGFontManager::CUKFont::sub_44A4C0",
+   "// weak"
+  ],
+  [
+   1007,
+   "void *std::wstringbuf",
+   "std::basic_stringbuf<wchar_t,struct std::char_traits<wchar_t>,class std::allocator<wchar_t>>::sub_44AA60",
+   "// weak"
+  ],
+  [
+   1008,
+   "void *std::stringbuf",
+   "std::basic_stringbuf<char,struct std::char_traits<char>,class std::allocator<char>>::sub_457B90",
+   "// weak"
+  ],
+  [
+   1009,
+   "void *CxFile",
+   "CxFile::sub_45A280",
+   "// weak"
+  ],
+  [
+   1010,
+   "void *CxIOFile",
+   "CxIOFile::sub_45A7A0",
+   "// weak"
+  ],
+  [
+   1011,
+   "void *CxImage",
+   "CxImage::sub_45A700",
+   "// weak"
+  ],
+  [
+   1012,
+   "void *CKTDGObject",
+   "CKTDGObject::sub_45C130",
+   "// weak"
+  ],
+  [
+   1013,
+   "void *CKTDXDevice",
+   "CKTDXDevice::sub_464820",
+   "// weak"
+  ],
+  [
+   1014,
+   "void *boost::exception_detail::clone_base",
+   "purecall",
+   "// weak"
+  ],
+  [
+   1015,
+   "void *KJohnThread",
+   "KJohnThread::sub_466A80",
+   "// weak"
+  ],
+  [
+   1016,
+   "void *boost::exception",
+   "purecall",
+   "// weak"
+  ],
+  [
+   1017,
+   "void *boost::exception_detail::error_info_injector<boost::bad_weak_ptr>",
+   "boost::exception_detail::error_info_injector<class boost::bad_weak_ptr>::sub_466BD0",
+   "// weak"
+  ],
+  [
+   1018,
+   "void *boost::exception_detail::error_info_injector<boost::bad_weak_ptr>",
+   "boost::exception_detail::error_info_injector<class boost::bad_weak_ptr>::sub_466E50",
+   "// weak"
+  ],
+  [
+   1019,
+   "void *CKTDXDeviceXSkinMesh::CMultiAnimAllocateHierarchy",
+   "CKTDXDeviceXSkinMesh::CMultiAnimAllocateHierarchy::sub_4D6240",
+   "// weak"
+  ],
+  [
+   1020,
+   "void *CKTDGXMeshPlayer::CXMeshEvent",
+   "CKTDGXMeshPlayer::CXMeshEvent::sub_493CF0",
+   "// weak"
+  ],
+  [
+   1021,
+   "void *CKTDGXMeshPlayer::CXMeshPlayerToken",
+   "CKTDGXMeshPlayer::CXMeshPlayerToken::sub_494630",
+   "// weak"
+  ],
+  [
+   1022,
+   "void *CKTDGUIItem",
+   "CKTDGUIItem::sub_4C8B40",
+   "// weak"
+  ],
+  [
+   1023,
+   "void *CKTDGCamera",
+   "CKTDGCamera::sub_4CA520",
+   "// weak"
+  ],
+  [
+   1025,
+   "void *CKTDXDeviceTexture",
+   "CKTDXDeviceTexture::sub_4D09E0",
+   "// weak"
+  ],
+  [
+   1026,
+   "void *CKTDIDevice",
+   "CKTDIDevice::sub_4D2F80",
+   "// weak"
+  ],
+  [
+   1027,
+   "void *std::filebuf",
+   "std::basic_filebuf<char,struct std::char_traits<char>>::sub_4D3E10",
+   "// weak"
+  ],
+  [
+   1028,
+   "void *CKTDXDeviceHolder",
+   "CKTDXDeviceHolder::sub_4D4770",
+   "// weak"
+  ],
+  [
+   1029,
+   "void *CKTDGFrustum",
+   "CKTDGFrustum::sub_4D4860",
+   "// weak"
+  ],
+  [
+   1031,
+   "void *CKTDXDeviceXMesh",
+   "CKTDXDeviceXMesh::sub_4DB5A0",
+   "// weak"
+  ],
+  [
+   1032,
+   "void *CKTDXDeviceRenderTargetTexture",
+   "CKTDXDeviceRenderTargetTexture::sub_4DBA10",
+   "// weak"
+  ],
+  [
+   1033,
+   "void *boost::io::basic_altstringbuf<char,std::char_traits<char>,std::allocator<char>>",
+   "boost::io::basic_altstringbuf<char,struct std::char_traits<char>,class std::allocator<char>>::sub_4E5620",
+   "// weak"
+  ],
+  [
+   1034,
+   "void *boost::exception_detail::error_info_injector<boost::io::bad_format_string>",
+   "boost::exception_detail::error_info_injector<class boost::io::bad_format_string>::sub_4E67F0",
+   "// weak"
+  ],
+  [
+   1035,
+   "void *boost::exception_detail::error_info_injector<boost::io::bad_format_string>",
+   "boost::exception_detail::error_info_injector<class boost::io::bad_format_string>::sub_4E7610",
+   "// weak"
+  ],
+  [
+   1036,
+   "void *boost::exception_detail::error_info_injector<boost::io::too_few_args>",
+   "boost::exception_detail::error_info_injector<class boost::io::too_few_args>::sub_4E6920",
+   "// weak"
+  ],
+  [
+   1037,
+   "void *boost::exception_detail::error_info_injector<boost::io::too_few_args>",
+   "boost::exception_detail::error_info_injector<class boost::io::too_few_args>::sub_4E7730",
+   "// weak"
+  ],
+  [
+   1038,
+   "void *boost::exception_detail::error_info_injector<boost::io::too_many_args>",
+   "boost::exception_detail::error_info_injector<class boost::io::too_many_args>::sub_4E6AC0",
+   "// weak"
+  ],
+  [
+   1039,
+   "void *boost::exception_detail::error_info_injector<boost::io::too_many_args>",
+   "boost::exception_detail::error_info_injector<class boost::io::too_many_args>::sub_4E7C00",
+   "// weak"
+  ],
+  [
+   1041,
+   "void *boost::io::basic_altstringbuf<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>",
+   "boost::io::basic_altstringbuf<wchar_t,struct std::char_traits<wchar_t>,class std::allocator<wchar_t>>::sub_519050",
+   "// weak"
+  ],
+  [
+   1170,
+   "void *KncSecurity::KByteStream",
+   "KncSecurity::KByteStream::sub_ACFA30",
+   "// weak"
+  ],
+  [
+   1177,
+   "void *CSHA1",
+   "CSHA1::sub_5B0E50",
+   "// weak"
+  ],
+  [
+   1178,
+   "void *CX2StateArcadeGame",
+   "CX2StateArcadeGame::sub_5CA050",
+   "// weak"
+  ],
+  [
+   1179,
+   "void *CX2StateTrainingResult",
+   "CX2StateTrainingResult::sub_5CDB30",
+   "// weak"
+  ],
+  [
+   1219,
+   "void *CX2StateStartUp",
+   "CX2StateStartUp::sub_6330A0",
+   "// weak"
+  ],
+  [
+   1220,
+   "void *CX2UnitLoader",
+   "CX2UnitLoader::sub_668E00",
+   "// weak"
+  ],
+  [
+   1221,
+   "void *CX2PartyManager",
+   "CX2PartyManager::sub_6B46A0",
+   "// weak"
+  ],
+  [
+   1222,
+   "void *CX2Room::SlotData",
+   "CX2Room::SlotData::sub_6BCE30",
+   "// weak"
+  ],
+  [
+   1223,
+   "void *CKTDGUISlotData",
+   "purecall",
+   "// weak"
+  ],
+  [
+   1224,
+   "void *CX2DamageEffectBasic",
+   "CX2DamageEffectBasic::sub_75E3E0",
+   "// weak"
+  ],
+  [
+   1401,
+   "void *CX2TalkBoxManager",
+   "CX2TalkBoxManager::sub_86DA50",
+   "// weak"
+  ],
+  [
+   1402,
+   "void *CX2FieldMiniMap",
+   "CX2FieldMiniMap::sub_92DC20",
+   "// weak"
+  ],
+  [
+   1403,
+   "void *CX2CashShop::BuyItemPopupSlot",
+   "CX2CashShop::BuyItemPopupSlot::sub_93F670",
+   "// weak"
+  ],
+  [
+   1404,
+   "void *CryptoPP::Exception",
+   "CryptoPP::Exception::sub_AD16D0",
+   "// weak"
+  ],
+  [
+   1405,
+   "void *CX2TalkBoxManagerUI",
+   "CX2TalkBoxManagerUI::sub_966090",
+   "// weak"
+  ],
+  [
+   1406,
+   "void *CX2PVPGameTeam",
+   "CX2PVPGameTeam::sub_9674B0",
+   "// weak"
+  ],
+  [
+   1407,
+   "void *CX2PVPGameTeamDeath",
+   "CX2PVPGameTeamDeath::sub_9676E0",
+   "// weak"
+  ],
+  [
+   1408,
+   "void *CX2PVPGameSurvival",
+   "CX2PVPGameSurvival::sub_968210",
+   "// weak"
+  ],
+  [
+   1409,
+   "void *CX2PVPRoom",
+   "CX2PVPRoom::sub_968AD0",
+   "// weak"
+  ],
+  [
+   1410,
+   "void *CX2WorldObject",
+   "CX2WorldObject::sub_969650",
+   "// weak"
+  ],
+  [
+   1411,
+   "void *CX2SlotItem",
+   "CX2SlotItem::sub_98F6E0",
+   "// weak"
+  ],
+  [
+   1412,
+   "void *CX2UIDragable",
+   "CX2UIDragable::sub_991750",
+   "// weak"
+  ],
+  [
+   1413,
+   "void *CX2InformerGuildExp",
+   "CX2InformerGuildExp::sub_992060",
+   "// weak"
+  ],
+  [
+   1414,
+   "void *CX2InformerCashShop",
+   "CX2InformerCashShop::sub_9922C0",
+   "// weak"
+  ],
+  [
+   1415,
+   "void *CX2InformerSkill",
+   "CX2InformerSkill::sub_993AE0",
+   "// weak"
+  ],
+  [
+   1416,
+   "void *CX2UIPetInventory",
+   "CX2UIPetInventory::sub_9B56B0",
+   "// weak"
+  ],
+  [
+   1417,
+   "void *CX2BaseUnitViewerUI",
+   "CX2BaseUnitViewerUI::sub_9BEE70",
+   "// weak"
+  ],
+  [
+   1418,
+   "void *CX2AllyNPCAI",
+   "CX2AllyNPCAI::sub_9CB580",
+   "// weak"
+  ],
+  [
+   1419,
+   "void *CX2PageMgrItem",
+   "CX2PageMgrItem::sub_9D80B0",
+   "// weak"
+  ],
+  [
+   1420,
+   "void *CX2PageManager::CX2PageSlot",
+   "CX2PageManager::CX2PageSlot::sub_9D8600",
+   "// weak"
+  ],
+  [
+   1421,
+   "void *CX2NPCAI",
+   "CX2NPCAI::sub_9DC910",
+   "// weak"
+  ],
+  [
+   1425,
+   "void *KLuabinder",
+   "KLuabinder::sub_A9EC30",
+   "// weak"
+  ],
+  [
+   1427,
+   "void *KPerformerInfo",
+   "KPerformerInfo::sub_ABC2A0",
+   "// weak"
+  ],
+  [
+   1428,
+   "void *KThread",
+   "KThread::sub_ABC5D0",
+   "// weak"
+  ],
+  [
+   1432,
+   "void *KSimObject",
+   "KSimObject::sub_ABC640",
+   "// weak"
+  ],
+  [
+   1433,
+   "void *KUserProxy",
+   "KUserProxy::sub_ACA850",
+   "// weak"
+  ],
+  [
+   1434,
+   "void *KUserProxy",
+   "KUserProxy::sub_ACA860",
+   "// weak"
+  ],
+  [
+   1435,
+   "void *KCircularQueue",
+   "KCircularQueue::sub_ACAB30",
+   "// weak"
+  ],
+  [
+   1436,
+   "void *KSerializer",
+   "KSerializer::sub_ACC5F0",
+   "// weak"
+  ],
+  [
+   1437,
+   "void *std::wfilebuf",
+   "std::basic_filebuf<wchar_t,struct std::char_traits<wchar_t>>::sub_ACEC70",
+   "// weak"
+  ],
+  [
+   1438,
+   "void *CryptoPP::AlgorithmParametersBase",
+   "CryptoPP::AlgorithmParametersBase::sub_AD1ED0",
+   "// weak"
+  ],
+  [
+   1439,
+   "void *KncSecurity::KSADatabase",
+   "KncSecurity::KSADatabase::sub_AD5E50",
+   "// weak"
+  ],
+  [
+   1440,
+   "void *CryptoPP::ByteQueue",
+   "CryptoPP::BitBucket::sub_ACFDF0",
+   "// weak"
+  ],
+  [
+   1442,
+   "void *CryptoPP::NonblockingRng",
+   "CryptoPP::NonblockingRng::sub_ADC610",
+   "// weak"
+  ],
+  [
+   1443,
+   "void *CKTDGLensFlare::CLensFlareSpot",
+   "CKTDGLensFlare::CLensFlareSpot::sub_AE5EB0",
+   "// weak"
+  ]
+ ],
+ "regs": [
+  [
+   38865,
+   "int __cdecl sub_42FC10(_DWORD *a1, char *Source)"
+  ],
+  [
+   39680,
+   "int __cdecl sub_431860(_DWORD *a1, char *Source)"
+  ],
+  [
+   39702,
+   "int __cdecl sub_431930(_DWORD *a1, char *Source)"
+  ],
+  [
+   39724,
+   "int __cdecl sub_431A00(_DWORD *a1, char *Source)"
+  ],
+  [
+   39768,
+   "int __cdecl sub_431BA0(_DWORD *a1, char *Source)"
+  ],
+  [
+   45858,
+   "int __cdecl sub_439360(_DWORD *a1, char *a2, int a3, int a4)"
+  ],
+  [
+   51202,
+   "sub_42FC10(v3, \"CKTDXDeviceXET\");"
+  ],
+  [
+   51224,
+   "sub_439360(v3, \"SetDomeMesh\", (int)sub_4CDDA0, 0);"
+  ],
+  [
+   51225,
+   "sub_439360(v3, \"SetMultiTexXET\", (int)sub_4CDF20, 0);"
+  ],
+  [
+   51226,
+   "sub_439360(v3, \"SetChangeTexXET\", (int)sub_4CE030, 0);"
+  ],
+  [
+   51677,
+   "sub_431860(v3, \"CParticleEventSequenceHandle\");"
+  ],
+  [
+   51678,
+   "sub_431930(v3, \"CKTDGXMeshPlayer\");"
+  ],
+  [
+   51683,
+   "sub_431A00(v3, \"CKTDGXMeshPlayer::CXMeshInstance\");"
+  ],
+  [
+   51690,
+   "sub_431860(v3, \"CXMeshInstanceHandle\");"
+  ],
+  [
+   51700,
+   "sub_431BA0(v3, \"CKTDGXSkinAnim\");"
+  ]
+ ]
+}

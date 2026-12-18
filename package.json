@@ -1,0 +1,17 @@
+{
+  "name": "els-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Elsword NA 2012-01-10 — headless reimplementation of the game server + browser client",
+  "scripts": {
+    "dev": "bun run --watch server/src/main.ts",
+    "start": "bun run server/src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "client:build": "bun build client/src/main.ts --outdir public --target browser --minify"
+  },
+  "devDependencies": {
+    "bun-types": "^1.4.5",
+    "typescript": "^5.6.3"
+  }
+}

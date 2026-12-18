@@ -1,0 +1,3411 @@
+[
+ {
+  "line": 50998,
+  "helper": "sub_42F3F0",
+  "arg": "\"D3DXVECTOR2\"",
+  "rest": null,
+  "text": "sub_42F3F0(v3, \"D3DXVECTOR2\");"
+ },
+ {
+  "line": 51002,
+  "helper": "sub_42F4C0",
+  "arg": "\"D3DXVECTOR3\"",
+  "rest": null,
+  "text": "sub_42F4C0(v3, \"D3DXVECTOR3\");"
+ },
+ {
+  "line": 51007,
+  "helper": "sub_42F590",
+  "arg": "\"D3DXCOLOR\"",
+  "rest": null,
+  "text": "sub_42F590(v3, \"D3DXCOLOR\");"
+ },
+ {
+  "line": 51013,
+  "helper": "sub_42F660",
+  "arg": "\"RenderParam\"",
+  "rest": null,
+  "text": "sub_42F660(v3, \"RenderParam\");"
+ },
+ {
+  "line": 51053,
+  "helper": "sub_42F730",
+  "arg": "\"UIStringData\"",
+  "rest": null,
+  "text": "sub_42F730(v3, \"UIStringData\");"
+ },
+ {
+  "line": 51054,
+  "helper": "sub_438D40",
+  "arg": "\"SetMsg\"",
+  "rest": "(int)sub_438190",
+  "text": "sub_438D40(v3, \"SetMsg\", (int)sub_438190);"
+ },
+ {
+  "line": 51070,
+  "helper": "sub_42F800",
+  "arg": "\"CKTDXTimer\"",
+  "rest": null,
+  "text": "sub_42F800(v3, \"CKTDXTimer\");"
+ },
+ {
+  "line": 51071,
+  "helper": "sub_438DB0",
+  "arg": "\"restart\"",
+  "rest": "(int)sub_42D0C0",
+  "text": "sub_438DB0(v3, \"restart\", (int)sub_42D0C0);"
+ },
+ {
+  "line": 51072,
+  "helper": "sub_438E20",
+  "arg": "\"elapsed\"",
+  "rest": "(int)sub_42D0D0",
+  "text": "sub_438E20(v3, \"elapsed\", (int)sub_42D0D0);"
+ },
+ {
+  "line": 51073,
+  "helper": "sub_42F8D0",
+  "arg": "\"CKTDGMatrix\"",
+  "rest": null,
+  "text": "sub_42F8D0(v3, \"CKTDGMatrix\");"
+ },
+ {
+  "line": 51077,
+  "helper": "sub_A9B780",
+  "arg": "\"GetXPos\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetXPos\");"
+ },
+ {
+  "line": 51088,
+  "helper": "sub_A9B780",
+  "arg": "\"GetZPos\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetZPos\");"
+ },
+ {
+  "line": 51099,
+  "helper": "sub_A9B780",
+  "arg": "\"GetXRotate\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetXRotate\");"
+ },
+ {
+  "line": 51110,
+  "helper": "sub_A9B780",
+  "arg": "\"GetYRotate\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetYRotate\");"
+ },
+ {
+  "line": 51121,
+  "helper": "sub_A9B780",
+  "arg": "\"GetZRotate\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetZRotate\");"
+ },
+ {
+  "line": 51132,
+  "helper": "sub_A9B780",
+  "arg": "\"GetXRotateDegree\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetXRotateDegree\");"
+ },
+ {
+  "line": 51143,
+  "helper": "sub_A9B780",
+  "arg": "\"GetYRotateDegree\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetYRotateDegree\");"
+ },
+ {
+  "line": 51154,
+  "helper": "sub_A9B780",
+  "arg": "\"GetZRotateDegree\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetZRotateDegree\");"
+ },
+ {
+  "line": 51165,
+  "helper": "sub_A9B780",
+  "arg": "\"GetXScale\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetXScale\");"
+ },
+ {
+  "line": 51176,
+  "helper": "sub_A9B780",
+  "arg": "\"GetYScale\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetYScale\");"
+ },
+ {
+  "line": 51187,
+  "helper": "sub_A9B780",
+  "arg": "\"GetZScale\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetZScale\");"
+ },
+ {
+  "line": 51195,
+  "helper": "sub_42F9A0",
+  "arg": "\"CKTDXCollision\"",
+  "rest": null,
+  "text": "sub_42F9A0(v3, \"CKTDXCollision\");"
+ },
+ {
+  "line": 51196,
+  "helper": "sub_42FA70",
+  "arg": "\"CollisionData\"",
+  "rest": null,
+  "text": "sub_42FA70(v3, \"CollisionData\");"
+ },
+ {
+  "line": 51197,
+  "helper": "sub_438E90",
+  "arg": "\"SetPoint1\"",
+  "rest": "(int)sub_47A150",
+  "text": "sub_438E90(v3, \"SetPoint1\", (int)sub_47A150);"
+ },
+ {
+  "line": 51198,
+  "helper": "sub_438E90",
+  "arg": "\"SetPoint2\"",
+  "rest": "(int)sub_47A220",
+  "text": "sub_438E90(v3, \"SetPoint2\", (int)sub_47A220);"
+ },
+ {
+  "line": 51199,
+  "helper": "sub_42FB40",
+  "arg": "\"CKTDXDeviceTexture\"",
+  "rest": null,
+  "text": "sub_42FB40(v3, \"CKTDXDeviceTexture\");"
+ },
+ {
+  "line": 51200,
+  "helper": "sub_438F00",
+  "arg": "\"AddRect\"",
+  "rest": "(int)sub_4D0470",
+  "text": "sub_438F00(v3, \"AddRect\", (int)sub_4D0470);"
+ },
+ {
+  "line": 51201,
+  "helper": "sub_438F70",
+  "arg": "\"RotateRect\"",
+  "rest": "(int)sub_4CFA40",
+  "text": "sub_438F70(v3, \"RotateRect\", (int)sub_4CFA40);"
+ },
+ {
+  "line": 51202,
+  "helper": "sub_42FC10",
+  "arg": "\"CKTDXDeviceXET\"",
+  "rest": null,
+  "text": "sub_42FC10(v3, \"CKTDXDeviceXET\");"
+ },
+ {
+  "line": 51203,
+  "helper": "sub_438FE0",
+  "arg": "\"AddChangeTexture\"",
+  "rest": "(int)sub_465780",
+  "text": "sub_438FE0(v3, \"AddChangeTexture\", (int)sub_465780);"
+ },
+ {
+  "line": 51204,
+  "helper": "sub_439050",
+  "arg": "\"SetMultiTexStage1\"",
+  "rest": "(int)sub_465430",
+  "text": "sub_439050(v3, \"SetMultiTexStage1\", (int)sub_465430);"
+ },
+ {
+  "line": 51205,
+  "helper": "sub_439050",
+  "arg": "\"SetMultiTexStage2\"",
+  "rest": "(int)sub_465580",
+  "text": "sub_439050(v3, \"SetMultiTexStage2\", (int)sub_465580);"
+ },
+ {
+  "line": 51206,
+  "helper": "sub_43DB70",
+  "arg": "\"AddAniData\"",
+  "rest": "(int)sub_466410",
+  "text": "sub_43DB70(v3, \"AddAniData\", (int)sub_466410);"
+ },
+ {
+  "line": 51207,
+  "helper": "sub_43DBE0",
+  "arg": "\"AddAniDataByFrame\"",
+  "rest": "(int)sub_4665F0",
+  "text": "sub_43DBE0(v3, \"AddAniDataByFrame\", (int)sub_4665F0);"
+ },
+ {
+  "line": 51208,
+  "helper": "sub_43DC50",
+  "arg": "\"CreateCollisionData\"",
+  "rest": "(int)sub_464C10",
+  "text": "sub_43DC50(v3, \"CreateCollisionData\", (int)sub_464C10);"
+ },
+ {
+  "line": 51209,
+  "helper": "sub_42FCE0",
+  "arg": "\"AniData\"",
+  "rest": null,
+  "text": "sub_42FCE0(v3, \"AniData\");"
+ },
+ {
+  "line": 51210,
+  "helper": "sub_4390C0",
+  "arg": "\"SetTexChangeEvent\"",
+  "rest": "(int)sub_465EE0",
+  "text": "sub_4390C0(v3, \"SetTexChangeEvent\", (int)sub_465EE0);"
+ },
+ {
+  "line": 51211,
+  "helper": "sub_42FDB0",
+  "arg": "\"CKTDGObject\"",
+  "rest": null,
+  "text": "sub_42FDB0(v3, \"CKTDGObject\");"
+ },
+ {
+  "line": 51212,
+  "helper": "sub_439130",
+  "arg": "\"SetLayer\"",
+  "rest": "(int)CX2Game::unknown_libname_43, 0",
+  "text": "sub_439130(v3, \"SetLayer\", (int)CX2Game::unknown_libname_43, 0);"
+ },
+ {
+  "line": 51213,
+  "helper": "sub_4391A0",
+  "arg": "\"SetForceLayer\"",
+  "rest": "(int)sub_42EE20, 0",
+  "text": "sub_4391A0(v3, \"SetForceLayer\", (int)sub_42EE20, 0);"
+ },
+ {
+  "line": 51214,
+  "helper": "sub_4391A0",
+  "arg": "\"SetAlphaObject\"",
+  "rest": "(int)sub_4044F0, 0",
+  "text": "sub_4391A0(v3, \"SetAlphaObject\", (int)sub_4044F0, 0);"
+ },
+ {
+  "line": 51215,
+  "helper": "sub_439210",
+  "arg": "\"SetScale\"",
+  "rest": "(int)sub_42D210, 0",
+  "text": "sub_439210(v3, \"SetScale\", (int)sub_42D210, 0);"
+ },
+ {
+  "line": 51216,
+  "helper": "sub_4391A0",
+  "arg": "\"SetOverUI\"",
+  "rest": "(int)sub_42D200, 0",
+  "text": "sub_4391A0(v3, \"SetOverUI\", (int)sub_42D200, 0);"
+ },
+ {
+  "line": 51217,
+  "helper": "sub_42FE80",
+  "arg": "\"CKTDGSkyDome\"",
+  "rest": null,
+  "text": "sub_42FE80(v3, \"CKTDGSkyDome\");"
+ },
+ {
+  "line": 51219,
+  "helper": "sub_43DCC0",
+  "arg": "\"GetRenderParam\"",
+  "rest": "(int)sub_63BE50, 0",
+  "text": "sub_43DCC0(v3, \"GetRenderParam\", (int)sub_63BE50, 0);"
+ },
+ {
+  "line": 51220,
+  "helper": "sub_439280",
+  "arg": "\"SetTex0UVSpeed\"",
+  "rest": "(int)sub_42D3D0, 0",
+  "text": "sub_439280(v3, \"SetTex0UVSpeed\", (int)sub_42D3D0, 0);"
+ },
+ {
+  "line": 51221,
+  "helper": "sub_439280",
+  "arg": "\"SetTex1UVSpeed\"",
+  "rest": "(int)sub_42D3F0, 0",
+  "text": "sub_439280(v3, \"SetTex1UVSpeed\", (int)sub_42D3F0, 0);"
+ },
+ {
+  "line": 51222,
+  "helper": "sub_439280",
+  "arg": "\"SetTex2UVSpeed\"",
+  "rest": "(int)sub_42D410, 0",
+  "text": "sub_439280(v3, \"SetTex2UVSpeed\", (int)sub_42D410, 0);"
+ },
+ {
+  "line": 51223,
+  "helper": "sub_4392F0",
+  "arg": "\"SetRotationSpeed\"",
+  "rest": "(int)sub_42D430, 0",
+  "text": "sub_4392F0(v3, \"SetRotationSpeed\", (int)sub_42D430, 0);"
+ },
+ {
+  "line": 51224,
+  "helper": "sub_439360",
+  "arg": "\"SetDomeMesh\"",
+  "rest": "(int)sub_4CDDA0, 0",
+  "text": "sub_439360(v3, \"SetDomeMesh\", (int)sub_4CDDA0, 0);"
+ },
+ {
+  "line": 51225,
+  "helper": "sub_439360",
+  "arg": "\"SetMultiTexXET\"",
+  "rest": "(int)sub_4CDF20, 0",
+  "text": "sub_439360(v3, \"SetMultiTexXET\", (int)sub_4CDF20, 0);"
+ },
+ {
+  "line": 51226,
+  "helper": "sub_439360",
+  "arg": "\"SetChangeTexXET\"",
+  "rest": "(int)sub_4CE030, 0",
+  "text": "sub_439360(v3, \"SetChangeTexXET\", (int)sub_4CE030, 0);"
+ },
+ {
+  "line": 51227,
+  "helper": "sub_4393D0",
+  "arg": "\"SetViewTrace\"",
+  "rest": "(int)sub_42D440, 0",
+  "text": "sub_4393D0(v3, \"SetViewTrace\", (int)sub_42D440, 0);"
+ },
+ {
+  "line": 51228,
+  "helper": "sub_4393D0",
+  "arg": "\"SetViewTraceXZ\"",
+  "rest": "(int)sub_42D450, 0",
+  "text": "sub_4393D0(v3, \"SetViewTraceXZ\", (int)sub_42D450, 0);"
+ },
+ {
+  "line": 51229,
+  "helper": "sub_4393D0",
+  "arg": "\"SetViewRotation\"",
+  "rest": "(int)sub_42D460, 0",
+  "text": "sub_4393D0(v3, \"SetViewRotation\", (int)sub_42D460, 0);"
+ },
+ {
+  "line": 51230,
+  "helper": "sub_439440",
+  "arg": "\"SetPos\"",
+  "rest": "(int)sub_969520, 0",
+  "text": "sub_439440(v3, \"SetPos\", (int)sub_969520, 0);"
+ },
+ {
+  "line": 51231,
+  "helper": "sub_4394B0",
+  "arg": "\"SetFog\"",
+  "rest": "(int)sub_4CD860, 0",
+  "text": "sub_4394B0(v3, \"SetFog\", (int)sub_4CD860, 0);"
+ },
+ {
+  "line": 51232,
+  "helper": "sub_42FFB0",
+  "arg": "\"CKTDGLensFlare\"",
+  "rest": null,
+  "text": "sub_42FFB0(v3, \"CKTDGLensFlare\");"
+ },
+ {
+  "line": 51234,
+  "helper": "sub_439520",
+  "arg": "\"SetLightPosition\"",
+  "rest": "(int)sub_42D470, 0",
+  "text": "sub_439520(v3, \"SetLightPosition\", (int)sub_42D470, 0);"
+ },
+ {
+  "line": 51235,
+  "helper": "sub_4300E0",
+  "arg": "\"CKTDGLineMap\"",
+  "rest": null,
+  "text": "sub_4300E0(v3, \"CKTDGLineMap\");"
+ },
+ {
+  "line": 51236,
+  "helper": "sub_439590",
+  "arg": "\"SetLandHeight\"",
+  "rest": "(int)sub_42D390, 0",
+  "text": "sub_439590(v3, \"SetLandHeight\", (int)sub_42D390, 0);"
+ },
+ {
+  "line": 51237,
+  "helper": "sub_439600",
+  "arg": "\"SetTeamStartPos\"",
+  "rest": "(int)sub_43F7C0, 0",
+  "text": "sub_439600(v3, \"SetTeamStartPos\", (int)sub_43F7C0, 0);"
+ },
+ {
+  "line": 51238,
+  "helper": "sub_439670",
+  "arg": "\"AddStartPos\"",
+  "rest": "(int)sub_43EAC0, 0",
+  "text": "sub_439670(v3, \"AddStartPos\", (int)sub_43EAC0, 0);"
+ },
+ {
+  "line": 51239,
+  "helper": "sub_4396E0",
+  "arg": "\"AddCameraData_LUA\"",
+  "rest": "(int)sub_48CEA0, 0",
+  "text": "sub_4396E0(v3, \"AddCameraData_LUA\", (int)sub_48CEA0, 0);"
+ },
+ {
+  "line": 51240,
+  "helper": "sub_4396E0",
+  "arg": "\"AddLine_LUA\"",
+  "rest": "(int)sub_48B4D0, 0",
+  "text": "sub_4396E0(v3, \"AddLine_LUA\", (int)sub_48B4D0, 0);"
+ },
+ {
+  "line": 51241,
+  "helper": "sub_4396E0",
+  "arg": "\"AddLineAnim_LUA\"",
+  "rest": "(int)CDXUTControl::sub_AD4380, 0",
+  "text": "sub_4396E0(v3, \"AddLineAnim_LUA\", (int)CDXUTControl::sub_AD4380, 0);"
+ },
+ {
+  "line": 51242,
+  "helper": "sub_439750",
+  "arg": "\"GetRandomPosition_LUA\"",
+  "rest": "(int)sub_42D370, 0",
+  "text": "sub_439750(v3, \"GetRandomPosition_LUA\", (int)sub_42D370, 0);"
+ },
+ {
+  "line": 51243,
+  "helper": "sub_4397C0",
+  "arg": "\"GetRandomPosition\"",
+  "rest": "(int)sub_4847C0, 0",
+  "text": "sub_4397C0(v3, \"GetRandomPosition\", (int)sub_4847C0, 0);"
+ },
+ {
+  "line": 51244,
+  "helper": "sub_439830",
+  "arg": "\"GetRandomPositionDir\"",
+  "rest": "(int)sub_4872F0, 0",
+  "text": "sub_439830(v3, \"GetRandomPositionDir\", (int)sub_4872F0, 0);"
+ },
+ {
+  "line": 51245,
+  "helper": "sub_4398A0",
+  "arg": "\"GetNearest_LUA\"",
+  "rest": "(int)sub_482130, 0",
+  "text": "sub_4398A0(v3, \"GetNearest_LUA\", (int)sub_482130, 0);"
+ },
+ {
+  "line": 51246,
+  "helper": "sub_439910",
+  "arg": "\"GetStartPosition\"",
+  "rest": "(int)sub_435830, 0",
+  "text": "sub_439910(v3, \"GetStartPosition\", (int)sub_435830, 0);"
+ },
+ {
+  "line": 51247,
+  "helper": "sub_4398A0",
+  "arg": "\"GetLandPosition_LUA\"",
+  "rest": "(int)sub_42D330, 0",
+  "text": "sub_4398A0(v3, \"GetLandPosition_LUA\", (int)sub_42D330, 0);"
+ },
+ {
+  "line": 51248,
+  "helper": "sub_439980",
+  "arg": "\"EnableLineData_LUA\"",
+  "rest": "(int)sub_42D3A0, 0",
+  "text": "sub_439980(v3, \"EnableLineData_LUA\", (int)sub_42D3A0, 0);"
+ },
+ {
+  "line": 51249,
+  "helper": "sub_4399F0",
+  "arg": "\"SetStartEndPosAtThisLineMap_LUA\"",
+  "rest": "(int)sub_47C390, 0",
+  "text": "sub_4399F0(v3, \"SetStartEndPosAtThisLineMap_LUA\", (int)sub_47C390, 0);"
+ },
+ {
+  "line": 51250,
+  "helper": "sub_439A60",
+  "arg": "\"GetNumLineData_LUA\"",
+  "rest": "(int)sub_431FA0, 0",
+  "text": "sub_439A60(v3, \"GetNumLineData_LUA\", (int)sub_431FA0, 0);"
+ },
+ {
+  "line": 51251,
+  "helper": "sub_4396E0",
+  "arg": "\"AddTrigger_LUA\"",
+  "rest": "(int)sub_490780, 0",
+  "text": "sub_4396E0(v3, \"AddTrigger_LUA\", (int)sub_490780, 0);"
+ },
+ {
+  "line": 51252,
+  "helper": "sub_4301B0",
+  "arg": "\"CKTDGFontManager\"",
+  "rest": null,
+  "text": "sub_4301B0(v3, \"CKTDGFontManager\");"
+ },
+ {
+  "line": 51253,
+  "helper": "sub_439AD0",
+  "arg": "\"CreateNewUIFont\"",
+  "rest": "(int)sub_450C40",
+  "text": "sub_439AD0(v3, \"CreateNewUIFont\", (int)sub_450C40);"
+ },
+ {
+  "line": 51254,
+  "helper": "sub_439B40",
+  "arg": "\"CreateNewUIUKFont\"",
+  "rest": "(int)sub_450DB0",
+  "text": "sub_439B40(v3, \"CreateNewUIUKFont\", (int)sub_450DB0);"
+ },
+ {
+  "line": 51256,
+  "helper": "sub_A9B780",
+  "arg": "\"g_pFontManager\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"g_pFontManager\");"
+ },
+ {
+  "line": 51273,
+  "helper": "sub_A9B780",
+  "arg": "\"IncludeLua\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"IncludeLua\");"
+ },
+ {
+  "line": 51277,
+  "helper": "sub_A9B780",
+  "arg": "\"GetDistance_LUA\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetDistance_LUA\");"
+ },
+ {
+  "line": 51281,
+  "helper": "sub_A9B780",
+  "arg": "\"RandomFloat_LUA\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"RandomFloat_LUA\");"
+ },
+ {
+  "line": 51285,
+  "helper": "sub_A9B780",
+  "arg": "\"RandomInt_LUA\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"RandomInt_LUA\");"
+ },
+ {
+  "line": 51289,
+  "helper": "sub_A9B780",
+  "arg": "\"GetDirVecToDegree\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetDirVecToDegree\");"
+ },
+ {
+  "line": 51293,
+  "helper": "sub_430280",
+  "arg": "\"CKTDGUIDialog\"",
+  "rest": null,
+  "text": "sub_430280(v3, \"CKTDGUIDialog\");"
+ },
+ {
+  "line": 51294,
+  "helper": "sub_439BB0",
+  "arg": "\"SetName\"",
+  "rest": "(int)sub_454500, 0",
+  "text": "sub_439BB0(v3, \"SetName\", (int)sub_454500, 0);"
+ },
+ {
+  "line": 51295,
+  "helper": "sub_439C20",
+  "arg": "\"SetPos\"",
+  "rest": "(int)sub_42ECB0, 0",
+  "text": "sub_439C20(v3, \"SetPos\", (int)sub_42ECB0, 0);"
+ },
+ {
+  "line": 51296,
+  "helper": "sub_439C90",
+  "arg": "\"SetModal\"",
+  "rest": "(int)CX2WorldObject::sub_42ED00, 0",
+  "text": "sub_439C90(v3, \"SetModal\", (int)CX2WorldObject::sub_42ED00, 0);"
+ },
+ {
+  "line": 51297,
+  "helper": "sub_43DD30",
+  "arg": "\"CreatePicture\"",
+  "rest": "(int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0",
+  "text": "sub_43DD30(v3, \"CreatePicture\", (int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0);"
+ },
+ {
+  "line": 51298,
+  "helper": "sub_43DDA0",
+  "arg": "\"CreateButton\"",
+  "rest": "(int)sub_42E700, 0",
+  "text": "sub_43DDA0(v3, \"CreateButton\", (int)sub_42E700, 0);"
+ },
+ {
+  "line": 51299,
+  "helper": "sub_43DE10",
+  "arg": "\"CreateCheckBox\"",
+  "rest": "(int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0",
+  "text": "sub_43DE10(v3, \"CreateCheckBox\", (int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0);"
+ },
+ {
+  "line": 51300,
+  "helper": "sub_43DE80",
+  "arg": "\"CreateEditBox\"",
+  "rest": "(int)sub_42E7E0, 0",
+  "text": "sub_43DE80(v3, \"CreateEditBox\", (int)sub_42E7E0, 0);"
+ },
+ {
+  "line": 51301,
+  "helper": "sub_43DEF0",
+  "arg": "\"CreateIMEEditBox\"",
+  "rest": "(int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0",
+  "text": "sub_43DEF0(v3, \"CreateIMEEditBox\", (int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0);"
+ },
+ {
+  "line": 51302,
+  "helper": "sub_43DF60",
+  "arg": "\"CreateStatic\"",
+  "rest": "(int)sub_42E8C0, 0",
+  "text": "sub_43DF60(v3, \"CreateStatic\", (int)sub_42E8C0, 0);"
+ },
+ {
+  "line": 51303,
+  "helper": "sub_43DFD0",
+  "arg": "\"CreateRadioButton\"",
+  "rest": "(int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0",
+  "text": "sub_43DFD0(v3, \"CreateRadioButton\", (int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0);"
+ },
+ {
+  "line": 51304,
+  "helper": "sub_43E040",
+  "arg": "\"CreateComboBox\"",
+  "rest": "(int)sub_42E9A0, 0",
+  "text": "sub_43E040(v3, \"CreateComboBox\", (int)sub_42E9A0, 0);"
+ },
+ {
+  "line": 51305,
+  "helper": "sub_43E0B0",
+  "arg": "\"CreateListBox\"",
+  "rest": "(int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0",
+  "text": "sub_43E0B0(v3, \"CreateListBox\", (int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0);"
+ },
+ {
+  "line": 51306,
+  "helper": "sub_43E120",
+  "arg": "\"CreateSlider\"",
+  "rest": "(int)sub_42EA80, 0",
+  "text": "sub_43E120(v3, \"CreateSlider\", (int)sub_42EA80, 0);"
+ },
+ {
+  "line": 51307,
+  "helper": "sub_43E190",
+  "arg": "\"CreateNavigation\"",
+  "rest": "(int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0",
+  "text": "sub_43E190(v3, \"CreateNavigation\", (int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0);"
+ },
+ {
+  "line": 51308,
+  "helper": "sub_43E200",
+  "arg": "\"CreateControlList\"",
+  "rest": "(int)sub_42EB60, 0",
+  "text": "sub_43E200(v3, \"CreateControlList\", (int)sub_42EB60, 0);"
+ },
+ {
+  "line": 51309,
+  "helper": "sub_43E270",
+  "arg": "\"CreateSlot\"",
+  "rest": "(int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0",
+  "text": "sub_43E270(v3, \"CreateSlot\", (int)Concurrency::details::SchedulerBase::CheckStaticConstruction, 0);"
+ },
+ {
+  "line": 51310,
+  "helper": "sub_43E2E0",
+  "arg": "\"CreateItem\"",
+  "rest": "(int)sub_42EC40, 0",
+  "text": "sub_43E2E0(v3, \"CreateItem\", (int)sub_42EC40, 0);"
+ },
+ {
+  "line": 51311,
+  "helper": "sub_439D00",
+  "arg": "\"AddControl\"",
+  "rest": "(int)sub_455940, 0",
+  "text": "sub_439D00(v3, \"AddControl\", (int)sub_455940, 0);"
+ },
+ {
+  "line": 51312,
+  "helper": "sub_439C90",
+  "arg": "\"SetFront\"",
+  "rest": "(int)sub_451730, 0",
+  "text": "sub_439C90(v3, \"SetFront\", (int)sub_451730, 0);"
+ },
+ {
+  "line": 51313,
+  "helper": "sub_439D70",
+  "arg": "\"Move\"",
+  "rest": "(int)sub_454C10, 0",
+  "text": "sub_439D70(v3, \"Move\", (int)sub_454C10, 0);"
+ },
+ {
+  "line": 51314,
+  "helper": "sub_439C90",
+  "arg": "\"SetEnableMoveByDrag\"",
+  "rest": "(int)sub_42ED10, 0",
+  "text": "sub_439C90(v3, \"SetEnableMoveByDrag\", (int)sub_42ED10, 0);"
+ },
+ {
+  "line": 51315,
+  "helper": "sub_439DE0",
+  "arg": "\"AddDummyPos\"",
+  "rest": "(int)sub_43EF10, 0",
+  "text": "sub_439DE0(v3, \"AddDummyPos\", (int)sub_43EF10, 0);"
+ },
+ {
+  "line": 51316,
+  "helper": "sub_439E50",
+  "arg": "\"GetDummyPos\"",
+  "rest": "(int)sub_431FB0, 0",
+  "text": "sub_439E50(v3, \"GetDummyPos\", (int)sub_431FB0, 0);"
+ },
+ {
+  "line": 51317,
+  "helper": "sub_439EC0",
+  "arg": "\"AddDummyString\"",
+  "rest": "(int)sub_456B10, 0",
+  "text": "sub_439EC0(v3, \"AddDummyString\", (int)sub_456B10, 0);"
+ },
+ {
+  "line": 51318,
+  "helper": "sub_43F990",
+  "arg": "\"GetDummyString\"",
+  "rest": "(int)sub_435880, 0",
+  "text": "sub_43F990(v3, \"GetDummyString\", (int)sub_435880, 0);"
+ },
+ {
+  "line": 51319,
+  "helper": "sub_439EC0",
+  "arg": "\"AddDummyInt\"",
+  "rest": "(int)sub_4384D0, 0",
+  "text": "sub_439EC0(v3, \"AddDummyInt\", (int)sub_4384D0, 0);"
+ },
+ {
+  "line": 51320,
+  "helper": "sub_439F30",
+  "arg": "\"GetDummyInt\"",
+  "rest": "(int)sub_432020, 0",
+  "text": "sub_439F30(v3, \"GetDummyInt\", (int)sub_432020, 0);"
+ },
+ {
+  "line": 51321,
+  "helper": "sub_43E350",
+  "arg": "\"GetButton\"",
+  "rest": "(int)sub_453B80, 0",
+  "text": "sub_43E350(v3, \"GetButton\", (int)sub_453B80, 0);"
+ },
+ {
+  "line": 51322,
+  "helper": "sub_43E3C0",
+  "arg": "\"GetCheckBox\"",
+  "rest": "(int)sub_453CB0, 0",
+  "text": "sub_43E3C0(v3, \"GetCheckBox\", (int)sub_453CB0, 0);"
+ },
+ {
+  "line": 51323,
+  "helper": "sub_43E430",
+  "arg": "\"GetComboBox\"",
+  "rest": "(int)sub_453DE0, 0",
+  "text": "sub_43E430(v3, \"GetComboBox\", (int)sub_453DE0, 0);"
+ },
+ {
+  "line": 51324,
+  "helper": "sub_43E4A0",
+  "arg": "\"GetEditBox\"",
+  "rest": "(int)sub_453F10, 0",
+  "text": "sub_43E4A0(v3, \"GetEditBox\", (int)sub_453F10, 0);"
+ },
+ {
+  "line": 51325,
+  "helper": "sub_43E510",
+  "arg": "\"GetIMEEdieBox\"",
+  "rest": "(int)sub_454040, 0",
+  "text": "sub_43E510(v3, \"GetIMEEdieBox\", (int)sub_454040, 0);"
+ },
+ {
+  "line": 51326,
+  "helper": "sub_43E580",
+  "arg": "\"GetListBox\"",
+  "rest": "(int)sub_454170, 0",
+  "text": "sub_43E580(v3, \"GetListBox\", (int)sub_454170, 0);"
+ },
+ {
+  "line": 51327,
+  "helper": "sub_43E5F0",
+  "arg": "\"GetRadioButton\"",
+  "rest": "(int)sub_4542A0, 0",
+  "text": "sub_43E5F0(v3, \"GetRadioButton\", (int)sub_4542A0, 0);"
+ },
+ {
+  "line": 51328,
+  "helper": "sub_43E660",
+  "arg": "\"GetStatic\"",
+  "rest": "(int)sub_4543D0, 0",
+  "text": "sub_43E660(v3, \"GetStatic\", (int)sub_4543D0, 0);"
+ },
+ {
+  "line": 51329,
+  "helper": "sub_439EC0",
+  "arg": "\"SetLayer\"",
+  "rest": "(int)sub_4516E0, 0",
+  "text": "sub_439EC0(v3, \"SetLayer\", (int)sub_4516E0, 0);"
+ },
+ {
+  "line": 51330,
+  "helper": "sub_439FA0",
+  "arg": "\"SetColor\"",
+  "rest": "(int)sub_42ECE0, 0",
+  "text": "sub_439FA0(v3, \"SetColor\", (int)sub_42ECE0, 0);"
+ },
+ {
+  "line": 51331,
+  "helper": "sub_439C90",
+  "arg": "\"SetCloseOnFocusOut\"",
+  "rest": "(int)CX2TalkBoxManagerImp::sub_42ED20, 0",
+  "text": "sub_439C90(v3, \"SetCloseOnFocusOut\", (int)CX2TalkBoxManagerImp::sub_42ED20, 0);"
+ },
+ {
+  "line": 51332,
+  "helper": "sub_439EC0",
+  "arg": "\"SetCloseOnFocusOutEvent\"",
+  "rest": "(int)CMFCOutlookBarTabCtrl::EnableInPlaceEdit, 0",
+  "text": "sub_439EC0(v3, \"SetCloseOnFocusOutEvent\", (int)CMFCOutlookBarTabCtrl::EnableInPlaceEdit, 0);"
+ },
+ {
+  "line": 51333,
+  "helper": "sub_43A010",
+  "arg": "\"ChangeSequenceByName\"",
+  "rest": "(int)sub_4547E0, 0",
+  "text": "sub_43A010(v3, \"ChangeSequenceByName\", (int)sub_4547E0, 0);"
+ },
+ {
+  "line": 51334,
+  "helper": "sub_43A080",
+  "arg": "\"ChangeSequenceByNameAndPivot\"",
+  "rest": "(int)sub_454A30, 0",
+  "text": "sub_43A080(v3, \"ChangeSequenceByNameAndPivot\", (int)sub_454A30, 0);"
+ },
+ {
+  "line": 51335,
+  "helper": "sub_439C20",
+  "arg": "\"SetSize\"",
+  "rest": "(int)sub_42ED50, 0",
+  "text": "sub_439C20(v3, \"SetSize\", (int)sub_42ED50, 0);"
+ },
+ {
+  "line": 51336,
+  "helper": "sub_439C90",
+  "arg": "\"SetEnableDraggingRange\"",
+  "rest": "(int)sub_42ED80, 0",
+  "text": "sub_439C90(v3, \"SetEnableDraggingRange\", (int)sub_42ED80, 0);"
+ },
+ {
+  "line": 51337,
+  "helper": "sub_439C20",
+  "arg": "\"SetDraggingRangeCenter\"",
+  "rest": "(int)sub_42ED90, 0",
+  "text": "sub_439C20(v3, \"SetDraggingRangeCenter\", (int)sub_42ED90, 0);"
+ },
+ {
+  "line": 51338,
+  "helper": "sub_439C20",
+  "arg": "\"SetDraggingRange\"",
+  "rest": "(int)sub_42EDC0, 0",
+  "text": "sub_439C20(v3, \"SetDraggingRange\", (int)sub_42EDC0, 0);"
+ },
+ {
+  "line": 51339,
+  "helper": "sub_439EC0",
+  "arg": "\"SetCloseCustomUIEventID\"",
+  "rest": "(int)CMFCRibbonPanel::SetCenterColumnVert, 0",
+  "text": "sub_439EC0(v3, \"SetCloseCustomUIEventID\", (int)CMFCRibbonPanel::SetCenterColumnVert, 0);"
+ },
+ {
+  "line": 51340,
+  "helper": "sub_439EC0",
+  "arg": "\"SetCustomMsgStopDragging\"",
+  "rest": "(int)unknown_libname_47, 0",
+  "text": "sub_439EC0(v3, \"SetCustomMsgStopDragging\", (int)unknown_libname_47, 0);"
+ },
+ {
+  "line": 51341,
+  "helper": "sub_439EC0",
+  "arg": "\"SetCustomMsgStartDragging\"",
+  "rest": "(int)sub_42EE00, 0",
+  "text": "sub_439EC0(v3, \"SetCustomMsgStartDragging\", (int)sub_42EE00, 0);"
+ },
+ {
+  "line": 51342,
+  "helper": "sub_43A0F0",
+  "arg": "\"SetTimeForSelfDelete\"",
+  "rest": "(int)sub_42EE10, 0",
+  "text": "sub_43A0F0(v3, \"SetTimeForSelfDelete\", (int)sub_42EE10, 0);"
+ },
+ {
+  "line": 51343,
+  "helper": "sub_430350",
+  "arg": "\"CKTDGUIDialogManager\"",
+  "rest": null,
+  "text": "sub_430350(v3, \"CKTDGUIDialogManager\");"
+ },
+ {
+  "line": 51344,
+  "helper": "sub_43E6D0",
+  "arg": "\"GetDialog\"",
+  "rest": "(int)sub_4CCD00",
+  "text": "sub_43E6D0(v3, \"GetDialog\", (int)sub_4CCD00);"
+ },
+ {
+  "line": 51345,
+  "helper": "sub_43A160",
+  "arg": "\"SetShow\"",
+  "rest": "(int)sub_42EE20",
+  "text": "sub_43A160(v3, \"SetShow\", (int)sub_42EE20);"
+ },
+ {
+  "line": 51346,
+  "helper": "sub_430420",
+  "arg": "\"CKTDGUIControl\"",
+  "rest": null,
+  "text": "sub_430420(v3, \"CKTDGUIControl\");"
+ },
+ {
+  "line": 51347,
+  "helper": "sub_43A1D0",
+  "arg": "\"SetName\"",
+  "rest": "(int)sub_4A0E90, 0",
+  "text": "sub_43A1D0(v3, \"SetName\", (int)sub_4A0E90, 0);"
+ },
+ {
+  "line": 51348,
+  "helper": "sub_43A1D0",
+  "arg": "\"SetTabControlName\"",
+  "rest": "(int)sub_4A1220, 0",
+  "text": "sub_43A1D0(v3, \"SetTabControlName\", (int)sub_4A1220, 0);"
+ },
+ {
+  "line": 51349,
+  "helper": "sub_43A1D0",
+  "arg": "\"SetPrevTabControlName\"",
+  "rest": "(int)sub_4A1330, 0",
+  "text": "sub_43A1D0(v3, \"SetPrevTabControlName\", (int)sub_4A1330, 0);"
+ },
+ {
+  "line": 51350,
+  "helper": "sub_43A240",
+  "arg": "\"SetOffsetPos\"",
+  "rest": "(int)sub_42D6C0, 0",
+  "text": "sub_43A240(v3, \"SetOffsetPos\", (int)sub_42D6C0, 0);"
+ },
+ {
+  "line": 51351,
+  "helper": "sub_43A2B0",
+  "arg": "\"GetOffsetPos\"",
+  "rest": "(int)sub_42D6F0, 0",
+  "text": "sub_43A2B0(v3, \"GetOffsetPos\", (int)sub_42D6F0, 0);"
+ },
+ {
+  "line": 51352,
+  "helper": "sub_43A320",
+  "arg": "\"SetColor\"",
+  "rest": "(int)sub_42D710, 0",
+  "text": "sub_43A320(v3, \"SetColor\", (int)sub_42D710, 0);"
+ },
+ {
+  "line": 51353,
+  "helper": "sub_43A390",
+  "arg": "\"Move\"",
+  "rest": "(int)sub_4A15F0, 0",
+  "text": "sub_43A390(v3, \"Move\", (int)sub_4A15F0, 0);"
+ },
+ {
+  "line": 51354,
+  "helper": "sub_43A400",
+  "arg": "\"SetEnable\"",
+  "rest": "(int)sub_42CE90, 0",
+  "text": "sub_43A400(v3, \"SetEnable\", (int)sub_42CE90, 0);"
+ },
+ {
+  "line": 51355,
+  "helper": "sub_43A400",
+  "arg": "\"SetShow\"",
+  "rest": "(int)CDockablePane::OnClose, 0",
+  "text": "sub_43A400(v3, \"SetShow\", (int)CDockablePane::OnClose, 0);"
+ },
+ {
+  "line": 51356,
+  "helper": "sub_43A470",
+  "arg": "\"SetShowEnable\"",
+  "rest": "(int)CDocument::OnFileSave, 0",
+  "text": "sub_43A470(v3, \"SetShowEnable\", (int)CDocument::OnFileSave, 0);"
+ },
+ {
+  "line": 51357,
+  "helper": "sub_43A400",
+  "arg": "\"SetSound\"",
+  "rest": "(int)sub_42CE60, 0",
+  "text": "sub_43A400(v3, \"SetSound\", (int)sub_42CE60, 0);"
+ },
+ {
+  "line": 51358,
+  "helper": "sub_43A390",
+  "arg": "\"RequestFocus\"",
+  "rest": "(int)sub_42CEC0, 0",
+  "text": "sub_43A390(v3, \"RequestFocus\", (int)sub_42CEC0, 0);"
+ },
+ {
+  "line": 51359,
+  "helper": "sub_43A4E0",
+  "arg": "\"GetMouseOver\"",
+  "rest": "(int)sub_42D740, 0",
+  "text": "sub_43A4E0(v3, \"GetMouseOver\", (int)sub_42D740, 0);"
+ },
+ {
+  "line": 51360,
+  "helper": "sub_43A390",
+  "arg": "\"MoveStop\"",
+  "rest": "(int)sub_4A0A80, 0",
+  "text": "sub_43A390(v3, \"MoveStop\", (int)sub_4A0A80, 0);"
+ },
+ {
+  "line": 51361,
+  "helper": "sub_43A4E0",
+  "arg": "\"GetIsMoving\"",
+  "rest": "(int)&off_4A0950, 0",
+  "text": "sub_43A4E0(v3, \"GetIsMoving\", (int)&off_4A0950, 0);"
+ },
+ {
+  "line": 51362,
+  "helper": "sub_43A550",
+  "arg": "\"AddDummyPos\"",
+  "rest": "(int)sub_43EEF0, 0",
+  "text": "sub_43A550(v3, \"AddDummyPos\", (int)sub_43EEF0, 0);"
+ },
+ {
+  "line": 51363,
+  "helper": "sub_43A5C0",
+  "arg": "\"GetDummyPos\"",
+  "rest": "(int)sub_4A0000, 0",
+  "text": "sub_43A5C0(v3, \"GetDummyPos\", (int)sub_4A0000, 0);"
+ },
+ {
+  "line": 51364,
+  "helper": "sub_43A1D0",
+  "arg": "\"AddDummyString\"",
+  "rest": "(int)sub_4A2F60, 0",
+  "text": "sub_43A1D0(v3, \"AddDummyString\", (int)sub_4A2F60, 0);"
+ },
+ {
+  "line": 51365,
+  "helper": "sub_43FA00",
+  "arg": "\"GetDummyString\"",
+  "rest": "(int)sub_4A0D80, 0",
+  "text": "sub_43FA00(v3, \"GetDummyString\", (int)sub_4A0D80, 0);"
+ },
+ {
+  "line": 51366,
+  "helper": "sub_43A630",
+  "arg": "\"AddDummyInt\"",
+  "rest": "(int)sub_438250, 0",
+  "text": "sub_43A630(v3, \"AddDummyInt\", (int)sub_438250, 0);"
+ },
+ {
+  "line": 51367,
+  "helper": "sub_43A6A0",
+  "arg": "\"GetDummyInt\"",
+  "rest": "(int)sub_4A0070, 0",
+  "text": "sub_43A6A0(v3, \"GetDummyInt\", (int)sub_4A0070, 0);"
+ },
+ {
+  "line": 51368,
+  "helper": "sub_43A710",
+  "arg": "\"SetOffsetMaximize\"",
+  "rest": "(int)sub_42D750, 0",
+  "text": "sub_43A710(v3, \"SetOffsetMaximize\", (int)sub_42D750, 0);"
+ },
+ {
+  "line": 51369,
+  "helper": "sub_43A780",
+  "arg": "\"SetEnableLeftTop\"",
+  "rest": "(int)sub_42D770, 0",
+  "text": "sub_43A780(v3, \"SetEnableLeftTop\", (int)sub_42D770, 0);"
+ },
+ {
+  "line": 51370,
+  "helper": "sub_43A780",
+  "arg": "\"SetEnableRightBottom\"",
+  "rest": "(int)sub_42D790, 0",
+  "text": "sub_43A780(v3, \"SetEnableRightBottom\", (int)sub_42D790, 0);"
+ },
+ {
+  "line": 51371,
+  "helper": "sub_43A630",
+  "arg": "\"SetGuideDesc\"",
+  "rest": "(int)sub_4A0E30, 0",
+  "text": "sub_43A630(v3, \"SetGuideDesc\", (int)sub_4A0E30, 0);"
+ },
+ {
+  "line": 51372,
+  "helper": "sub_43A1D0",
+  "arg": "\"SetGuideDescByString\"",
+  "rest": "(int)sub_4A1510, 0",
+  "text": "sub_43A1D0(v3, \"SetGuideDescByString\", (int)sub_4A1510, 0);"
+ },
+ {
+  "line": 51373,
+  "helper": "sub_43A780",
+  "arg": "\"SetGuideDescAbsolutePos\"",
+  "rest": "(int)sub_42CEB0, 0",
+  "text": "sub_43A780(v3, \"SetGuideDescAbsolutePos\", (int)sub_42CEB0, 0);"
+ },
+ {
+  "line": 51374,
+  "helper": "sub_43A780",
+  "arg": "\"SetGuideDescOffsetPos\"",
+  "rest": "(int)sub_42CE80, 0",
+  "text": "sub_43A780(v3, \"SetGuideDescOffsetPos\", (int)sub_42CE80, 0);"
+ },
+ {
+  "line": 51375,
+  "helper": "sub_4304F0",
+  "arg": "\"CPictureData\"",
+  "rest": null,
+  "text": "sub_4304F0(v3, \"CPictureData\");"
+ },
+ {
+  "line": 51376,
+  "helper": "sub_43A7F0",
+  "arg": "\"SetTex2\"",
+  "rest": "(int)sub_4A2650",
+  "text": "sub_43A7F0(v3, \"SetTex2\", (int)sub_4A2650);"
+ },
+ {
+  "line": 51377,
+  "helper": "sub_43A860",
+  "arg": "\"SetTex\"",
+  "rest": "(int)sub_4A2750",
+  "text": "sub_43A860(v3, \"SetTex\", (int)sub_4A2750);"
+ },
+ {
+  "line": 51378,
+  "helper": "sub_43A8D0",
+  "arg": "\"SetPoint\"",
+  "rest": "(int)sub_4A25B0",
+  "text": "sub_43A8D0(v3, \"SetPoint\", (int)sub_4A25B0);"
+ },
+ {
+  "line": 51379,
+  "helper": "sub_43A940",
+  "arg": "\"SetShow\"",
+  "rest": "(int)sub_42D660",
+  "text": "sub_43A940(v3, \"SetShow\", (int)sub_42D660);"
+ },
+ {
+  "line": 51380,
+  "helper": "sub_43A9B0",
+  "arg": "\"SetPos\"",
+  "rest": "(int)sub_49ED50",
+  "text": "sub_43A9B0(v3, \"SetPos\", (int)sub_49ED50);"
+ },
+ {
+  "line": 51381,
+  "helper": "sub_43AA20",
+  "arg": "\"SetMaximizeType\"",
+  "rest": "(int)sub_49EDF0",
+  "text": "sub_43AA20(v3, \"SetMaximizeType\", (int)sub_49EDF0);"
+ },
+ {
+  "line": 51382,
+  "helper": "sub_43AA90",
+  "arg": "\"SetEdge\"",
+  "rest": "(int)sub_42D670",
+  "text": "sub_43AA90(v3, \"SetEdge\", (int)sub_42D670);"
+ },
+ {
+  "line": 51383,
+  "helper": "sub_43AB00",
+  "arg": "\"SetIndex\"",
+  "rest": "(int)unknown_libname_44",
+  "text": "sub_43AB00(v3, \"SetIndex\", (int)unknown_libname_44);"
+ },
+ {
+  "line": 51387,
+  "helper": "sub_A9B780",
+  "arg": "\"GetIndex\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetIndex\");"
+ },
+ {
+  "line": 51395,
+  "helper": "sub_4305C0",
+  "arg": "\"CKTDGUIButton\"",
+  "rest": null,
+  "text": "sub_4305C0(v3, \"CKTDGUIButton\");"
+ },
+ {
+  "line": 51397,
+  "helper": "sub_43AB70",
+  "arg": "\"SetNormalTex\"",
+  "rest": "(int)sub_4AFBE0, 0",
+  "text": "sub_43AB70(v3, \"SetNormalTex\", (int)sub_4AFBE0, 0);"
+ },
+ {
+  "line": 51398,
+  "helper": "sub_43AB70",
+  "arg": "\"SetOverTex\"",
+  "rest": "(int)sub_4AFE10, 0",
+  "text": "sub_43AB70(v3, \"SetOverTex\", (int)sub_4AFE10, 0);"
+ },
+ {
+  "line": 51399,
+  "helper": "sub_43AB70",
+  "arg": "\"SetDownTex\"",
+  "rest": "(int)sub_4B0000, 0",
+  "text": "sub_43AB70(v3, \"SetDownTex\", (int)sub_4B0000, 0);"
+ },
+ {
+  "line": 51400,
+  "helper": "sub_43AB70",
+  "arg": "\"SetDisableTex\"",
+  "rest": "(int)sub_4B0230, 0",
+  "text": "sub_43AB70(v3, \"SetDisableTex\", (int)sub_4B0230, 0);"
+ },
+ {
+  "line": 51401,
+  "helper": "sub_43ABE0",
+  "arg": "\"SetNormalAnimTex\"",
+  "rest": "(int)sub_4ACF00, 0",
+  "text": "sub_43ABE0(v3, \"SetNormalAnimTex\", (int)sub_4ACF00, 0);"
+ },
+ {
+  "line": 51402,
+  "helper": "sub_43ABE0",
+  "arg": "\"SetOverAnimTex\"",
+  "rest": "(int)sub_4ACF20, 0",
+  "text": "sub_43ABE0(v3, \"SetOverAnimTex\", (int)sub_4ACF20, 0);"
+ },
+ {
+  "line": 51403,
+  "helper": "sub_43ABE0",
+  "arg": "\"SetDownAnimTex\"",
+  "rest": "(int)sub_4ACF40, 0",
+  "text": "sub_43ABE0(v3, \"SetDownAnimTex\", (int)sub_4ACF40, 0);"
+ },
+ {
+  "line": 51404,
+  "helper": "sub_43AC50",
+  "arg": "\"SetNormalStatic\"",
+  "rest": "(int)sub_4AED00, 0",
+  "text": "sub_43AC50(v3, \"SetNormalStatic\", (int)sub_4AED00, 0);"
+ },
+ {
+  "line": 51405,
+  "helper": "sub_43AC50",
+  "arg": "\"SetOverStatic\"",
+  "rest": "(int)sub_4AED50, 0",
+  "text": "sub_43AC50(v3, \"SetOverStatic\", (int)sub_4AED50, 0);"
+ },
+ {
+  "line": 51406,
+  "helper": "sub_43AC50",
+  "arg": "\"SetDownStatic\"",
+  "rest": "(int)sub_4AEDA0, 0",
+  "text": "sub_43AC50(v3, \"SetDownStatic\", (int)sub_4AEDA0, 0);"
+ },
+ {
+  "line": 51407,
+  "helper": "sub_43AC50",
+  "arg": "\"SetDisableStatic\"",
+  "rest": "(int)sub_4AEDF0, 0",
+  "text": "sub_43AC50(v3, \"SetDisableStatic\", (int)sub_4AEDF0, 0);"
+ },
+ {
+  "line": 51408,
+  "helper": "sub_43ABE0",
+  "arg": "\"SetNormalPoint\"",
+  "rest": "(int)sub_4AD1F0, 0",
+  "text": "sub_43ABE0(v3, \"SetNormalPoint\", (int)sub_4AD1F0, 0);"
+ },
+ {
+  "line": 51409,
+  "helper": "sub_43ABE0",
+  "arg": "\"SetOverPoint\"",
+  "rest": "(int)sub_4AF140, 0",
+  "text": "sub_43ABE0(v3, \"SetOverPoint\", (int)sub_4AF140, 0);"
+ },
+ {
+  "line": 51410,
+  "helper": "sub_43ABE0",
+  "arg": "\"SetDownPoint\"",
+  "rest": "(int)sub_4AD250, 0",
+  "text": "sub_43ABE0(v3, \"SetDownPoint\", (int)sub_4AD250, 0);"
+ },
+ {
+  "line": 51411,
+  "helper": "sub_43ABE0",
+  "arg": "\"SetDisablePoint\"",
+  "rest": "(int)sub_4AD2B0, 0",
+  "text": "sub_43ABE0(v3, \"SetDisablePoint\", (int)sub_4AD2B0, 0);"
+ },
+ {
+  "line": 51412,
+  "helper": "sub_43ABE0",
+  "arg": "\"SetString\"",
+  "rest": "(int)sub_4AF0D0, 0",
+  "text": "sub_43ABE0(v3, \"SetString\", (int)sub_4AF0D0, 0);"
+ },
+ {
+  "line": 51413,
+  "helper": "sub_43ACC0",
+  "arg": "\"SetCustomMsgMouseOut\"",
+  "rest": "(int)CMFCOutlookBarTabCtrl::SetVisiblePageButtons, 0",
+  "text": "sub_43ACC0(v3, \"SetCustomMsgMouseOut\", (int)CMFCOutlookBarTabCtrl::SetVisiblePageButtons, 0);"
+ },
+ {
+  "line": 51414,
+  "helper": "sub_43ACC0",
+  "arg": "\"SetCustomMsgMouseOver\"",
+  "rest": "(int)sub_42D7D0, 0",
+  "text": "sub_43ACC0(v3, \"SetCustomMsgMouseOver\", (int)sub_42D7D0, 0);"
+ },
+ {
+  "line": 51415,
+  "helper": "sub_43ACC0",
+  "arg": "\"SetCustomMsgMouseDown\"",
+  "rest": "(int)sub_42D7E0, 0",
+  "text": "sub_43ACC0(v3, \"SetCustomMsgMouseDown\", (int)sub_42D7E0, 0);"
+ },
+ {
+  "line": 51416,
+  "helper": "sub_43ACC0",
+  "arg": "\"SetCustomMsgMouseUp\"",
+  "rest": "(int)sub_42D7F0, 0",
+  "text": "sub_43ACC0(v3, \"SetCustomMsgMouseUp\", (int)sub_42D7F0, 0);"
+ },
+ {
+  "line": 51417,
+  "helper": "sub_43ACC0",
+  "arg": "\"SetCustomMsgMouseRightUp\"",
+  "rest": "(int)sub_42D800, 0",
+  "text": "sub_43ACC0(v3, \"SetCustomMsgMouseRightUp\", (int)sub_42D800, 0);"
+ },
+ {
+  "line": 51418,
+  "helper": "sub_43AD30",
+  "arg": "\"SetCustomFuncMouseOver\"",
+  "rest": "(int)sub_438290, 0",
+  "text": "sub_43AD30(v3, \"SetCustomFuncMouseOver\", (int)sub_438290, 0);"
+ },
+ {
+  "line": 51419,
+  "helper": "sub_43AD30",
+  "arg": "\"SetCustomFuncMouseDown\"",
+  "rest": "(int)sub_438350, 0",
+  "text": "sub_43AD30(v3, \"SetCustomFuncMouseDown\", (int)sub_438350, 0);"
+ },
+ {
+  "line": 51420,
+  "helper": "sub_43AD30",
+  "arg": "\"SetCustomFuncMouseUp\"",
+  "rest": "(int)sub_438410, 0",
+  "text": "sub_43AD30(v3, \"SetCustomFuncMouseUp\", (int)sub_438410, 0);"
+ },
+ {
+  "line": 51421,
+  "helper": "sub_43ACC0",
+  "arg": "\"SetCustomMsgMouseDblClk\"",
+  "rest": "(int)sub_42D810, 0",
+  "text": "sub_43ACC0(v3, \"SetCustomMsgMouseDblClk\", (int)sub_42D810, 0);"
+ },
+ {
+  "line": 51422,
+  "helper": "sub_43ADA0",
+  "arg": "\"SetEnableClick\"",
+  "rest": "(int)sub_42D820, 0",
+  "text": "sub_43ADA0(v3, \"SetEnableClick\", (int)sub_42D820, 0);"
+ },
+ {
+  "line": 51423,
+  "helper": "sub_43AE10",
+  "arg": "\"SetEdge\"",
+  "rest": "(int)sub_4ACFA0, 0",
+  "text": "sub_43AE10(v3, \"SetEdge\", (int)sub_4ACFA0, 0);"
+ },
+ {
+  "line": 51424,
+  "helper": "sub_43AE80",
+  "arg": "\"SetEdge2\"",
+  "rest": "(int)sub_4ACFE0, 0",
+  "text": "sub_43AE80(v3, \"SetEdge2\", (int)sub_4ACFE0, 0);"
+ },
+ {
+  "line": 51425,
+  "helper": "sub_43AD30",
+  "arg": "\"ChangeMouseUpSound_LUA\"",
+  "rest": "(int)sub_4B0540, 0",
+  "text": "sub_43AD30(v3, \"ChangeMouseUpSound_LUA\", (int)sub_4B0540, 0);"
+ },
+ {
+  "line": 51426,
+  "helper": "sub_43AD30",
+  "arg": "\"ChangeMouseDownSound_LUA\"",
+  "rest": "(int)sub_4B0700, 0",
+  "text": "sub_43AD30(v3, \"ChangeMouseDownSound_LUA\", (int)sub_4B0700, 0);"
+ },
+ {
+  "line": 51427,
+  "helper": "sub_43AD30",
+  "arg": "\"ChangeMouseOverSound_LUA\"",
+  "rest": "(int)sub_4B08C0, 0",
+  "text": "sub_43AD30(v3, \"ChangeMouseOverSound_LUA\", (int)sub_4B08C0, 0);"
+ },
+ {
+  "line": 51428,
+  "helper": "sub_4306F0",
+  "arg": "\"CKTDGUIStatic\"",
+  "rest": null,
+  "text": "sub_4306F0(v3, \"CKTDGUIStatic\");"
+ },
+ {
+  "line": 51430,
+  "helper": "sub_43AEF0",
+  "arg": "\"AddPicture\"",
+  "rest": "(int)sub_438270, 0",
+  "text": "sub_43AEF0(v3, \"AddPicture\", (int)sub_438270, 0);"
+ },
+ {
+  "line": 51431,
+  "helper": "sub_43AF60",
+  "arg": "\"AddString\"",
+  "rest": "(int)sub_4BAC00, 0",
+  "text": "sub_43AF60(v3, \"AddString\", (int)sub_4BAC00, 0);"
+ },
+ {
+  "line": 51432,
+  "helper": "sub_43E740",
+  "arg": "\"GetPicture\"",
+  "rest": "(int)sub_4B9460, 0",
+  "text": "sub_43E740(v3, \"GetPicture\", (int)sub_4B9460, 0);"
+ },
+ {
+  "line": 51433,
+  "helper": "sub_43E7B0",
+  "arg": "\"GetString\"",
+  "rest": "(int)sub_4B93E0, 0",
+  "text": "sub_43E7B0(v3, \"GetString\", (int)sub_4B93E0, 0);"
+ },
+ {
+  "line": 51434,
+  "helper": "sub_43AFD0",
+  "arg": "\"SetCustomMsgMouseDblClk\"",
+  "rest": "(int)sub_42D7B0, 0",
+  "text": "sub_43AFD0(v3, \"SetCustomMsgMouseDblClk\", (int)sub_42D7B0, 0);"
+ },
+ {
+  "line": 51435,
+  "helper": "sub_43AFD0",
+  "arg": "\"SetCustomMsgMouseUp\"",
+  "rest": "(int)sub_42D830, 0",
+  "text": "sub_43AFD0(v3, \"SetCustomMsgMouseUp\", (int)sub_42D830, 0);"
+ },
+ {
+  "line": 51436,
+  "helper": "sub_430820",
+  "arg": "\"CKTDGUICheckBox\"",
+  "rest": null,
+  "text": "sub_430820(v3, \"CKTDGUICheckBox\");"
+ },
+ {
+  "line": 51438,
+  "helper": "sub_43B040",
+  "arg": "\"SetNormalTex\"",
+  "rest": "(int)sub_49E3E0, 0",
+  "text": "sub_43B040(v3, \"SetNormalTex\", (int)sub_49E3E0, 0);"
+ },
+ {
+  "line": 51439,
+  "helper": "sub_43B040",
+  "arg": "\"SetOverTex\"",
+  "rest": "(int)sub_49E600, 0",
+  "text": "sub_43B040(v3, \"SetOverTex\", (int)sub_49E600, 0);"
+ },
+ {
+  "line": 51440,
+  "helper": "sub_43B040",
+  "arg": "\"SetDisableTex\"",
+  "rest": "(int)sub_49E800, 0",
+  "text": "sub_43B040(v3, \"SetDisableTex\", (int)sub_49E800, 0);"
+ },
+ {
+  "line": 51441,
+  "helper": "sub_43B040",
+  "arg": "\"SetCheckedTex\"",
+  "rest": "(int)sub_49EA00, 0",
+  "text": "sub_43B040(v3, \"SetCheckedTex\", (int)sub_49EA00, 0);"
+ },
+ {
+  "line": 51442,
+  "helper": "sub_43B0B0",
+  "arg": "\"SetBGPoint\"",
+  "rest": "(int)sub_49D8F0, 0",
+  "text": "sub_43B0B0(v3, \"SetBGPoint\", (int)sub_49D8F0, 0);"
+ },
+ {
+  "line": 51443,
+  "helper": "sub_43B0B0",
+  "arg": "\"SetCheckPoint\"",
+  "rest": "(int)sub_49D950, 0",
+  "text": "sub_43B0B0(v3, \"SetCheckPoint\", (int)sub_49D950, 0);"
+ },
+ {
+  "line": 51444,
+  "helper": "sub_43B120",
+  "arg": "\"SetCustomMsgChecked\"",
+  "rest": "(int)sub_42D7B0, 0",
+  "text": "sub_43B120(v3, \"SetCustomMsgChecked\", (int)sub_42D7B0, 0);"
+ },
+ {
+  "line": 51445,
+  "helper": "sub_43B120",
+  "arg": "\"SetCustomMsgUnChecked\"",
+  "rest": "(int)sub_42D830, 0",
+  "text": "sub_43B120(v3, \"SetCustomMsgUnChecked\", (int)sub_42D830, 0);"
+ },
+ {
+  "line": 51446,
+  "helper": "sub_43B190",
+  "arg": "\"SetChecked\"",
+  "rest": "(int)sub_42D840, 0",
+  "text": "sub_43B190(v3, \"SetChecked\", (int)sub_42D840, 0);"
+ },
+ {
+  "line": 51447,
+  "helper": "sub_43B200",
+  "arg": "\"SetEmptyBGWhenChecked\"",
+  "rest": "(int)sub_42D850, 0",
+  "text": "sub_43B200(v3, \"SetEmptyBGWhenChecked\", (int)sub_42D850, 0);"
+ },
+ {
+  "line": 51448,
+  "helper": "sub_430950",
+  "arg": "\"CKTDGUIEditBox\"",
+  "rest": null,
+  "text": "sub_430950(v3, \"CKTDGUIEditBox\");"
+ },
+ {
+  "line": 51450,
+  "helper": "sub_43B270",
+  "arg": "\"SetNormalTex\"",
+  "rest": "(int)sub_4B8E20, 0",
+  "text": "sub_43B270(v3, \"SetNormalTex\", (int)sub_4B8E20, 0);"
+ },
+ {
+  "line": 51451,
+  "helper": "sub_43B270",
+  "arg": "\"SetDisableTex\"",
+  "rest": "(int)sub_4B30C0, 0",
+  "text": "sub_43B270(v3, \"SetDisableTex\", (int)sub_4B30C0, 0);"
+ },
+ {
+  "line": 51452,
+  "helper": "sub_43B2E0",
+  "arg": "\"SetNormalPoint\"",
+  "rest": "(int)sub_4B4550, 0",
+  "text": "sub_43B2E0(v3, \"SetNormalPoint\", (int)sub_4B4550, 0);"
+ },
+ {
+  "line": 51453,
+  "helper": "sub_43B2E0",
+  "arg": "\"SetDisablePoint\"",
+  "rest": "(int)sub_4B45A0, 0",
+  "text": "sub_43B2E0(v3, \"SetDisablePoint\", (int)sub_4B45A0, 0);"
+ },
+ {
+  "line": 51454,
+  "helper": "sub_43B2E0",
+  "arg": "\"SetTextPoint\"",
+  "rest": "(int)sub_4B3590, 0",
+  "text": "sub_43B2E0(v3, \"SetTextPoint\", (int)sub_4B3590, 0);"
+ },
+ {
+  "line": 51455,
+  "helper": "sub_43B350",
+  "arg": "\"SetFont\"",
+  "rest": "(int)sub_4B9070, 0",
+  "text": "sub_43B350(v3, \"SetFont\", (int)sub_4B9070, 0);"
+ },
+ {
+  "line": 51456,
+  "helper": "sub_43B350",
+  "arg": "\"SetCustomMsgChange\"",
+  "rest": "(int)sub_42D810, 0",
+  "text": "sub_43B350(v3, \"SetCustomMsgChange\", (int)sub_42D810, 0);"
+ },
+ {
+  "line": 51457,
+  "helper": "sub_43B350",
+  "arg": "\"SetCustomMsgEnter\"",
+  "rest": "(int)sub_42D860, 0",
+  "text": "sub_43B350(v3, \"SetCustomMsgEnter\", (int)sub_42D860, 0);"
+ },
+ {
+  "line": 51458,
+  "helper": "sub_43B3C0",
+  "arg": "\"SetTextColor\"",
+  "rest": "(int)sub_42D870, 0",
+  "text": "sub_43B3C0(v3, \"SetTextColor\", (int)sub_42D870, 0);"
+ },
+ {
+  "line": 51459,
+  "helper": "sub_43B3C0",
+  "arg": "\"SetSelectedTextColor\"",
+  "rest": "(int)sub_42D930, 0",
+  "text": "sub_43B3C0(v3, \"SetSelectedTextColor\", (int)sub_42D930, 0);"
+ },
+ {
+  "line": 51460,
+  "helper": "sub_43B3C0",
+  "arg": "\"SetSelectedBackColor\"",
+  "rest": "(int)sub_42D9F0, 0",
+  "text": "sub_43B3C0(v3, \"SetSelectedBackColor\", (int)sub_42D9F0, 0);"
+ },
+ {
+  "line": 51461,
+  "helper": "sub_43B3C0",
+  "arg": "\"SetCaretColor\"",
+  "rest": "(int)sub_42DAB0, 0",
+  "text": "sub_43B3C0(v3, \"SetCaretColor\", (int)sub_42DAB0, 0);"
+ },
+ {
+  "line": 51462,
+  "helper": "sub_43B3C0",
+  "arg": "\"SetOutlineColor\"",
+  "rest": "(int)sub_42DE90, 0",
+  "text": "sub_43B3C0(v3, \"SetOutlineColor\", (int)sub_42DE90, 0);"
+ },
+ {
+  "line": 51463,
+  "helper": "sub_43B430",
+  "arg": "\"SetHideChar\"",
+  "rest": "(int)sub_4B32E0, 0",
+  "text": "sub_43B430(v3, \"SetHideChar\", (int)sub_4B32E0, 0);"
+ },
+ {
+  "line": 51464,
+  "helper": "sub_430A80",
+  "arg": "\"CKTDGUIIMEEditBox\"",
+  "rest": null,
+  "text": "sub_430A80(v3, \"CKTDGUIIMEEditBox\");"
+ },
+ {
+  "line": 51466,
+  "helper": "sub_43B4A0",
+  "arg": "\"SetNormalTex\"",
+  "rest": "(int)sub_4B8E20, 0",
+  "text": "sub_43B4A0(v3, \"SetNormalTex\", (int)sub_4B8E20, 0);"
+ },
+ {
+  "line": 51467,
+  "helper": "sub_43B4A0",
+  "arg": "\"SetDisableTex\"",
+  "rest": "(int)sub_4B30C0, 0",
+  "text": "sub_43B4A0(v3, \"SetDisableTex\", (int)sub_4B30C0, 0);"
+ },
+ {
+  "line": 51468,
+  "helper": "sub_43B510",
+  "arg": "\"SetNormalPoint\"",
+  "rest": "(int)sub_4B4550, 0",
+  "text": "sub_43B510(v3, \"SetNormalPoint\", (int)sub_4B4550, 0);"
+ },
+ {
+  "line": 51469,
+  "helper": "sub_43B510",
+  "arg": "\"SetDisablePoint\"",
+  "rest": "(int)sub_4B45A0, 0",
+  "text": "sub_43B510(v3, \"SetDisablePoint\", (int)sub_4B45A0, 0);"
+ },
+ {
+  "line": 51470,
+  "helper": "sub_43B510",
+  "arg": "\"SetTextPoint\"",
+  "rest": "(int)sub_4B3590, 0",
+  "text": "sub_43B510(v3, \"SetTextPoint\", (int)sub_4B3590, 0);"
+ },
+ {
+  "line": 51471,
+  "helper": "sub_43B580",
+  "arg": "\"SetFont\"",
+  "rest": "(int)sub_4B9070, 0",
+  "text": "sub_43B580(v3, \"SetFont\", (int)sub_4B9070, 0);"
+ },
+ {
+  "line": 51472,
+  "helper": "sub_43B5F0",
+  "arg": "\"SetText\"",
+  "rest": "(int)sub_4B8CD0, 0",
+  "text": "sub_43B5F0(v3, \"SetText\", (int)sub_4B8CD0, 0);"
+ },
+ {
+  "line": 51473,
+  "helper": "sub_43B580",
+  "arg": "\"SetCustomMsgChange\"",
+  "rest": "(int)sub_42D810, 0",
+  "text": "sub_43B580(v3, \"SetCustomMsgChange\", (int)sub_42D810, 0);"
+ },
+ {
+  "line": 51474,
+  "helper": "sub_43B580",
+  "arg": "\"SetCustomMsgEnter\"",
+  "rest": "(int)sub_42D860, 0",
+  "text": "sub_43B580(v3, \"SetCustomMsgEnter\", (int)sub_42D860, 0);"
+ },
+ {
+  "line": 51475,
+  "helper": "sub_43B580",
+  "arg": "\"SetCustomMsgFocusOut\"",
+  "rest": "(int)sub_42DB70, 0",
+  "text": "sub_43B580(v3, \"SetCustomMsgFocusOut\", (int)sub_42DB70, 0);"
+ },
+ {
+  "line": 51476,
+  "helper": "sub_43B580",
+  "arg": "\"SetCustomMsgFocusIn\"",
+  "rest": "(int)CMFCTabCtrl::AutoSizeWindow, 0",
+  "text": "sub_43B580(v3, \"SetCustomMsgFocusIn\", (int)CMFCTabCtrl::AutoSizeWindow, 0);"
+ },
+ {
+  "line": 51477,
+  "helper": "sub_43B660",
+  "arg": "\"SetTextColor\"",
+  "rest": "(int)sub_42DB90, 0",
+  "text": "sub_43B660(v3, \"SetTextColor\", (int)sub_42DB90, 0);"
+ },
+ {
+  "line": 51478,
+  "helper": "sub_43B660",
+  "arg": "\"SetSelectedTextColor\"",
+  "rest": "(int)sub_42DC50, 0",
+  "text": "sub_43B660(v3, \"SetSelectedTextColor\", (int)sub_42DC50, 0);"
+ },
+ {
+  "line": 51479,
+  "helper": "sub_43B660",
+  "arg": "\"SetSelectedBackColor\"",
+  "rest": "(int)sub_42DD10, 0",
+  "text": "sub_43B660(v3, \"SetSelectedBackColor\", (int)sub_42DD10, 0);"
+ },
+ {
+  "line": 51480,
+  "helper": "sub_43B660",
+  "arg": "\"SetCaretColor\"",
+  "rest": "(int)sub_42DDD0, 0",
+  "text": "sub_43B660(v3, \"SetCaretColor\", (int)sub_42DDD0, 0);"
+ },
+ {
+  "line": 51481,
+  "helper": "sub_43B660",
+  "arg": "\"SetOutlineColor\"",
+  "rest": "(int)sub_42DE90, 0",
+  "text": "sub_43B660(v3, \"SetOutlineColor\", (int)sub_42DE90, 0);"
+ },
+ {
+  "line": 51482,
+  "helper": "sub_43B580",
+  "arg": "\"SetLengthLimit\"",
+  "rest": "(int)sub_42E300, 0",
+  "text": "sub_43B580(v3, \"SetLengthLimit\", (int)sub_42E300, 0);"
+ },
+ {
+  "line": 51483,
+  "helper": "sub_43B6D0",
+  "arg": "\"SetOneCharMode\"",
+  "rest": "(int)sub_42DFC0, 0",
+  "text": "sub_43B6D0(v3, \"SetOneCharMode\", (int)sub_42DFC0, 0);"
+ },
+ {
+  "line": 51484,
+  "helper": "sub_43B6D0",
+  "arg": "\"SetOnlyNumMode\"",
+  "rest": "(int)sub_42DFD0, 0",
+  "text": "sub_43B6D0(v3, \"SetOnlyNumMode\", (int)sub_42DFD0, 0);"
+ },
+ {
+  "line": 51485,
+  "helper": "sub_43B740",
+  "arg": "\"SetDefTextAlign\"",
+  "rest": "(int)sub_42E020, 0",
+  "text": "sub_43B740(v3, \"SetDefTextAlign\", (int)sub_42E020, 0);"
+ },
+ {
+  "line": 51486,
+  "helper": "sub_43B7B0",
+  "arg": "\"SetMultiLineOption\"",
+  "rest": "(int)sub_4B34A0, 0",
+  "text": "sub_43B7B0(v3, \"SetMultiLineOption\", (int)sub_4B34A0, 0);"
+ },
+ {
+  "line": 51487,
+  "helper": "sub_43B580",
+  "arg": "\"SetWidthLimit\"",
+  "rest": "(int)unknown_libname_46, 0",
+  "text": "sub_43B580(v3, \"SetWidthLimit\", (int)unknown_libname_46, 0);"
+ },
+ {
+  "line": 51488,
+  "helper": "sub_43B580",
+  "arg": "\"SetLineLimit\"",
+  "rest": "(int)sub_42E030, 0",
+  "text": "sub_43B580(v3, \"SetLineLimit\", (int)sub_42E030, 0);"
+ },
+ {
+  "line": 51489,
+  "helper": "sub_43B820",
+  "arg": "\"SetOnlyNumAndEnglishMode\"",
+  "rest": "(int)sub_42DFE0, 0",
+  "text": "sub_43B820(v3, \"SetOnlyNumAndEnglishMode\", (int)sub_42DFE0, 0);"
+ },
+ {
+  "line": 51490,
+  "helper": "sub_43B580",
+  "arg": "\"SetByteLimit\"",
+  "rest": "(int)sub_42E040, 0",
+  "text": "sub_43B580(v3, \"SetByteLimit\", (int)sub_42E040, 0);"
+ },
+ {
+  "line": 51491,
+  "helper": "sub_43B6D0",
+  "arg": "\"SetAutoChangeBigEnglish\"",
+  "rest": "(int)sub_42E010, 0",
+  "text": "sub_43B6D0(v3, \"SetAutoChangeBigEnglish\", (int)sub_42E010, 0);"
+ },
+ {
+  "line": 51492,
+  "helper": "sub_430BB0",
+  "arg": "\"CKTDGUIRadioButton\"",
+  "rest": null,
+  "text": "sub_430BB0(v3, \"CKTDGUIRadioButton\");"
+ },
+ {
+  "line": 51494,
+  "helper": "sub_43B890",
+  "arg": "\"SetNormalTex\"",
+  "rest": "(int)sub_4AAFC0, 0",
+  "text": "sub_43B890(v3, \"SetNormalTex\", (int)sub_4AAFC0, 0);"
+ },
+ {
+  "line": 51495,
+  "helper": "sub_43B890",
+  "arg": "\"SetOverTex\"",
+  "rest": "(int)sub_4AB1E0, 0",
+  "text": "sub_43B890(v3, \"SetOverTex\", (int)sub_4AB1E0, 0);"
+ },
+ {
+  "line": 51496,
+  "helper": "sub_43B890",
+  "arg": "\"SetDisableTex\"",
+  "rest": "(int)sub_4AB400, 0",
+  "text": "sub_43B890(v3, \"SetDisableTex\", (int)sub_4AB400, 0);"
+ },
+ {
+  "line": 51497,
+  "helper": "sub_43B890",
+  "arg": "\"SetCheckedTex\"",
+  "rest": "(int)sub_4AB620, 0",
+  "text": "sub_43B890(v3, \"SetCheckedTex\", (int)sub_4AB620, 0);"
+ },
+ {
+  "line": 51498,
+  "helper": "sub_43B900",
+  "arg": "\"SetDisabledPoint\"",
+  "rest": "(int)sub_4A8F80, 0",
+  "text": "sub_43B900(v3, \"SetDisabledPoint\", (int)sub_4A8F80, 0);"
+ },
+ {
+  "line": 51499,
+  "helper": "sub_43B900",
+  "arg": "\"SetBGPoint\"",
+  "rest": "(int)sub_4A8FC0, 0",
+  "text": "sub_43B900(v3, \"SetBGPoint\", (int)sub_4A8FC0, 0);"
+ },
+ {
+  "line": 51500,
+  "helper": "sub_43B900",
+  "arg": "\"SetBGMouseOverPoint\"",
+  "rest": "(int)sub_4A9000, 0",
+  "text": "sub_43B900(v3, \"SetBGMouseOverPoint\", (int)sub_4A9000, 0);"
+ },
+ {
+  "line": 51501,
+  "helper": "sub_43B900",
+  "arg": "\"SetRBPoint\"",
+  "rest": "(int)sub_4A9040, 0",
+  "text": "sub_43B900(v3, \"SetRBPoint\", (int)sub_4A9040, 0);"
+ },
+ {
+  "line": 51502,
+  "helper": "sub_43B900",
+  "arg": "\"SetCheckPoint\"",
+  "rest": "(int)sub_4A9080, 0",
+  "text": "sub_43B900(v3, \"SetCheckPoint\", (int)sub_4A9080, 0);"
+ },
+ {
+  "line": 51503,
+  "helper": "sub_43B970",
+  "arg": "\"SetCustomMsgChecked\"",
+  "rest": "(int)sub_42E320, 0",
+  "text": "sub_43B970(v3, \"SetCustomMsgChecked\", (int)sub_42E320, 0);"
+ },
+ {
+  "line": 51504,
+  "helper": "sub_43B970",
+  "arg": "\"SetCustomMsgUnChecked\"",
+  "rest": "(int)sub_42E330, 0",
+  "text": "sub_43B970(v3, \"SetCustomMsgUnChecked\", (int)sub_42E330, 0);"
+ },
+ {
+  "line": 51505,
+  "helper": "sub_43B970",
+  "arg": "\"SetCustomMsgDoubleClicked\"",
+  "rest": "(int)sub_42E480, 0",
+  "text": "sub_43B970(v3, \"SetCustomMsgDoubleClicked\", (int)sub_42E480, 0);"
+ },
+ {
+  "line": 51506,
+  "helper": "sub_43B970",
+  "arg": "\"SetCustomMsgRButtonUp\"",
+  "rest": "(int)unknown_libname_46, 0",
+  "text": "sub_43B970(v3, \"SetCustomMsgRButtonUp\", (int)unknown_libname_46, 0);"
+ },
+ {
+  "line": 51507,
+  "helper": "sub_43B970",
+  "arg": "\"SetGroupID\"",
+  "rest": "(int)sub_4AC2D0, 0",
+  "text": "sub_43B970(v3, \"SetGroupID\", (int)sub_4AC2D0, 0);"
+ },
+ {
+  "line": 51508,
+  "helper": "sub_43B900",
+  "arg": "\"SetString\"",
+  "rest": "(int)sub_42E370, 0",
+  "text": "sub_43B900(v3, \"SetString\", (int)sub_42E370, 0);"
+ },
+ {
+  "line": 51509,
+  "helper": "sub_43B9E0",
+  "arg": "\"SetChecked\"",
+  "rest": "(int)sub_42E350, 0",
+  "text": "sub_43B9E0(v3, \"SetChecked\", (int)sub_42E350, 0);"
+ },
+ {
+  "line": 51510,
+  "helper": "sub_43B9E0",
+  "arg": "\"SetShowOffBGByCheck\"",
+  "rest": "(int)sub_42E380, 0",
+  "text": "sub_43B9E0(v3, \"SetShowOffBGByCheck\", (int)sub_42E380, 0);"
+ },
+ {
+  "line": 51511,
+  "helper": "sub_43B9E0",
+  "arg": "\"SetFixOverByCheck\"",
+  "rest": "(int)sub_42E390, 0",
+  "text": "sub_43B9E0(v3, \"SetFixOverByCheck\", (int)sub_42E390, 0);"
+ },
+ {
+  "line": 51512,
+  "helper": "sub_43E820",
+  "arg": "\"GetCheckedControl\"",
+  "rest": "(int)sub_4A90C0, 0",
+  "text": "sub_43E820(v3, \"GetCheckedControl\", (int)sub_4A90C0, 0);"
+ },
+ {
+  "line": 51513,
+  "helper": "sub_43B9E0",
+  "arg": "\"SetEnableDoubleClick\"",
+  "rest": "(int)sub_42E3A0, 0",
+  "text": "sub_43B9E0(v3, \"SetEnableDoubleClick\", (int)sub_42E3A0, 0);"
+ },
+ {
+  "line": 51514,
+  "helper": "sub_43B9E0",
+  "arg": "\"SetEnableCheckToggle\"",
+  "rest": "(int)sub_42E3B0, 0",
+  "text": "sub_43B9E0(v3, \"SetEnableCheckToggle\", (int)sub_42E3B0, 0);"
+ },
+ {
+  "line": 51515,
+  "helper": "sub_43B970",
+  "arg": "\"SetGroupMaxCheckCount\"",
+  "rest": "(int)sub_4AA7A0, 0",
+  "text": "sub_43B970(v3, \"SetGroupMaxCheckCount\", (int)sub_4AA7A0, 0);"
+ },
+ {
+  "line": 51516,
+  "helper": "sub_43B970",
+  "arg": "\"SetCustomMsgMouseOut\"",
+  "rest": "(int)sub_42E300, 0",
+  "text": "sub_43B970(v3, \"SetCustomMsgMouseOut\", (int)sub_42E300, 0);"
+ },
+ {
+  "line": 51517,
+  "helper": "sub_43B970",
+  "arg": "\"SetCustomMsgMouseOver\"",
+  "rest": "(int)unknown_libname_45, 0",
+  "text": "sub_43B970(v3, \"SetCustomMsgMouseOver\", (int)unknown_libname_45, 0);"
+ },
+ {
+  "line": 51518,
+  "helper": "sub_43BA50",
+  "arg": "\"SetCheckedEdge\"",
+  "rest": "(int)sub_4A8DB0, 0",
+  "text": "sub_43BA50(v3, \"SetCheckedEdge\", (int)sub_4A8DB0, 0);"
+ },
+ {
+  "line": 51519,
+  "helper": "sub_430CE0",
+  "arg": "\"CKTDGUIComboBox\"",
+  "rest": null,
+  "text": "sub_430CE0(v3, \"CKTDGUIComboBox\");"
+ },
+ {
+  "line": 51521,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetTextTex\"",
+  "rest": "(int)sub_4BDA60, 0",
+  "text": "sub_43BAC0(v3, \"SetTextTex\", (int)sub_4BDA60, 0);"
+ },
+ {
+  "line": 51522,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetDropdownTex\"",
+  "rest": "(int)sub_4BD860, 0",
+  "text": "sub_43BAC0(v3, \"SetDropdownTex\", (int)sub_4BD860, 0);"
+ },
+ {
+  "line": 51523,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetDropdownTextTex\"",
+  "rest": "(int)sub_4BD060, 0",
+  "text": "sub_43BAC0(v3, \"SetDropdownTextTex\", (int)sub_4BD060, 0);"
+ },
+ {
+  "line": 51524,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetButtonTex\"",
+  "rest": "(int)sub_4BD260, 0",
+  "text": "sub_43BAC0(v3, \"SetButtonTex\", (int)sub_4BD260, 0);"
+ },
+ {
+  "line": 51525,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetButtonMouseOverTex\"",
+  "rest": "(int)sub_4BD460, 0",
+  "text": "sub_43BAC0(v3, \"SetButtonMouseOverTex\", (int)sub_4BD460, 0);"
+ },
+ {
+  "line": 51526,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetButtonMouseDownTex\"",
+  "rest": "(int)sub_4BD660, 0",
+  "text": "sub_43BAC0(v3, \"SetButtonMouseDownTex\", (int)sub_4BD660, 0);"
+ },
+ {
+  "line": 51527,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetScollBarDownButtonTex\"",
+  "rest": "(int)sub_4BE060, 0",
+  "text": "sub_43BAC0(v3, \"SetScollBarDownButtonTex\", (int)sub_4BE060, 0);"
+ },
+ {
+  "line": 51528,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetScollBarDownButtonDownTex\"",
+  "rest": "(int)sub_4BE260, 0",
+  "text": "sub_43BAC0(v3, \"SetScollBarDownButtonDownTex\", (int)sub_4BE260, 0);"
+ },
+ {
+  "line": 51529,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetScollBarThumbTex\"",
+  "rest": "(int)sub_4BE660, 0",
+  "text": "sub_43BAC0(v3, \"SetScollBarThumbTex\", (int)sub_4BE660, 0);"
+ },
+ {
+  "line": 51530,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetScollBarTrackTex\"",
+  "rest": "(int)sub_4BE460, 0",
+  "text": "sub_43BAC0(v3, \"SetScollBarTrackTex\", (int)sub_4BE460, 0);"
+ },
+ {
+  "line": 51531,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetScollBarUpButtonTex\"",
+  "rest": "(int)sub_4BDC60, 0",
+  "text": "sub_43BAC0(v3, \"SetScollBarUpButtonTex\", (int)sub_4BDC60, 0);"
+ },
+ {
+  "line": 51532,
+  "helper": "sub_43BAC0",
+  "arg": "\"SetScollBarUpButtonDownTex\"",
+  "rest": "(int)sub_4BDE60, 0",
+  "text": "sub_43BAC0(v3, \"SetScollBarUpButtonDownTex\", (int)sub_4BDE60, 0);"
+ },
+ {
+  "line": 51533,
+  "helper": "sub_43BB30",
+  "arg": "\"SetPos\"",
+  "rest": "(int)sub_4BBBC0, 0",
+  "text": "sub_43BB30(v3, \"SetPos\", (int)sub_4BBBC0, 0);"
+ },
+ {
+  "line": 51534,
+  "helper": "sub_43BB30",
+  "arg": "\"SetSize\"",
+  "rest": "(int)sub_4BBBF0, 0",
+  "text": "sub_43BB30(v3, \"SetSize\", (int)sub_4BBBF0, 0);"
+ },
+ {
+  "line": 51535,
+  "helper": "sub_43BB30",
+  "arg": "\"SetTextStringOffsetPos\"",
+  "rest": "(int)sub_42E0B0, 0",
+  "text": "sub_43BB30(v3, \"SetTextStringOffsetPos\", (int)sub_42E0B0, 0);"
+ },
+ {
+  "line": 51536,
+  "helper": "sub_43BB30",
+  "arg": "\"SetTextPos\"",
+  "rest": "(int)sub_4BBC50, 0",
+  "text": "sub_43BB30(v3, \"SetTextPos\", (int)sub_4BBC50, 0);"
+ },
+ {
+  "line": 51537,
+  "helper": "sub_43BB30",
+  "arg": "\"SetTextSize\"",
+  "rest": "(int)sub_4BBC80, 0",
+  "text": "sub_43BB30(v3, \"SetTextSize\", (int)sub_4BBC80, 0);"
+ },
+ {
+  "line": 51538,
+  "helper": "sub_43BB30",
+  "arg": "\"SetButtonPos\"",
+  "rest": "(int)sub_4BBCB0, 0",
+  "text": "sub_43BB30(v3, \"SetButtonPos\", (int)sub_4BBCB0, 0);"
+ },
+ {
+  "line": 51539,
+  "helper": "sub_43BB30",
+  "arg": "\"SetButtonSize\"",
+  "rest": "(int)sub_4BBCE0, 0",
+  "text": "sub_43BB30(v3, \"SetButtonSize\", (int)sub_4BBCE0, 0);"
+ },
+ {
+  "line": 51540,
+  "helper": "sub_43BBA0",
+  "arg": "\"SetDropHeight\"",
+  "rest": "(int)sub_42E080, 0",
+  "text": "sub_43BBA0(v3, \"SetDropHeight\", (int)sub_42E080, 0);"
+ },
+ {
+  "line": 51541,
+  "helper": "sub_43BC10",
+  "arg": "\"SetStaticHeight\"",
+  "rest": "(int)sub_42E0F0, 0",
+  "text": "sub_43BC10(v3, \"SetStaticHeight\", (int)sub_42E0F0, 0);"
+ },
+ {
+  "line": 51542,
+  "helper": "sub_43BB30",
+  "arg": "\"SetButtonAddSize\"",
+  "rest": "(int)sub_4BBC20, 0",
+  "text": "sub_43BB30(v3, \"SetButtonAddSize\", (int)sub_4BBC20, 0);"
+ },
+ {
+  "line": 51543,
+  "helper": "sub_43BC80",
+  "arg": "\"SetString\"",
+  "rest": "(int)sub_42E0A0, 0",
+  "text": "sub_43BC80(v3, \"SetString\", (int)sub_42E0A0, 0);"
+ },
+ {
+  "line": 51544,
+  "helper": "sub_43BCF0",
+  "arg": "\"AddItem\"",
+  "rest": "(int)sub_4C1320, 0",
+  "text": "sub_43BCF0(v3, \"AddItem\", (int)sub_4C1320, 0);"
+ },
+ {
+  "line": 51545,
+  "helper": "sub_43BD60",
+  "arg": "\"AddControl\"",
+  "rest": "(int)sub_4BC780, 0",
+  "text": "sub_43BD60(v3, \"AddControl\", (int)sub_4BC780, 0);"
+ },
+ {
+  "line": 51546,
+  "helper": "sub_43BC80",
+  "arg": "\"InitScrollBar\"",
+  "rest": "(int)sub_4BBD10, 0",
+  "text": "sub_43BC80(v3, \"InitScrollBar\", (int)sub_4BBD10, 0);"
+ },
+ {
+  "line": 51547,
+  "helper": "sub_43BC10",
+  "arg": "\"SetCustomMsgSelectionChanged\"",
+  "rest": "(int)sub_42E110, 0",
+  "text": "sub_43BC10(v3, \"SetCustomMsgSelectionChanged\", (int)sub_42E110, 0);"
+ },
+ {
+  "line": 51548,
+  "helper": "sub_43BC10",
+  "arg": "\"SetCustomMsgOpenDropdown\"",
+  "rest": "(int)sub_42E120, 0",
+  "text": "sub_43BC10(v3, \"SetCustomMsgOpenDropdown\", (int)sub_42E120, 0);"
+ },
+ {
+  "line": 51549,
+  "helper": "sub_43BC10",
+  "arg": "\"SetCustomMsgCloseDropdown\"",
+  "rest": "(int)CFrameWndEx::SetPrintPreviewFrame, 0",
+  "text": "sub_43BC10(v3, \"SetCustomMsgCloseDropdown\", (int)CFrameWndEx::SetPrintPreviewFrame, 0);"
+ },
+ {
+  "line": 51550,
+  "helper": "sub_43BDD0",
+  "arg": "\"SetSelectedByIndex\"",
+  "rest": "(int)sub_4BC710, 0",
+  "text": "sub_43BDD0(v3, \"SetSelectedByIndex\", (int)sub_4BC710, 0);"
+ },
+ {
+  "line": 51551,
+  "helper": "sub_43BC80",
+  "arg": "\"SetUnSelected\"",
+  "rest": "(int)sub_4BBBB0, 0",
+  "text": "sub_43BC80(v3, \"SetUnSelected\", (int)sub_4BBBB0, 0);"
+ },
+ {
+  "line": 51552,
+  "helper": "sub_43BE40",
+  "arg": "\"SetReverseDropdown\"",
+  "rest": "(int)sub_42E0D0, 0",
+  "text": "sub_43BE40(v3, \"SetReverseDropdown\", (int)sub_42E0D0, 0);"
+ },
+ {
+  "line": 51553,
+  "helper": "sub_43BE40",
+  "arg": "\"SetSelectTextShow\"",
+  "rest": "(int)sub_42E0E0, 0",
+  "text": "sub_43BE40(v3, \"SetSelectTextShow\", (int)sub_42E0E0, 0);"
+ },
+ {
+  "line": 51554,
+  "helper": "sub_430E10",
+  "arg": "\"CKTDGUIListBox\"",
+  "rest": null,
+  "text": "sub_430E10(v3, \"CKTDGUIListBox\");"
+ },
+ {
+  "line": 51556,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetButtonMouseOverTex\"",
+  "rest": "(int)sub_4A58B0, 0",
+  "text": "sub_43BEB0(v3, \"SetButtonMouseOverTex\", (int)sub_4A58B0, 0);"
+ },
+ {
+  "line": 51557,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetTextTex\"",
+  "rest": "(int)sub_4A54B0, 0",
+  "text": "sub_43BEB0(v3, \"SetTextTex\", (int)sub_4A54B0, 0);"
+ },
+ {
+  "line": 51558,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetBoundingBoxTex\"",
+  "rest": "(int)sub_4A52B0, 0",
+  "text": "sub_43BEB0(v3, \"SetBoundingBoxTex\", (int)sub_4A52B0, 0);"
+ },
+ {
+  "line": 51559,
+  "helper": "sub_43BF20",
+  "arg": "\"SetScrollBarWidth\"",
+  "rest": "(int)sub_42E140, 0",
+  "text": "sub_43BF20(v3, \"SetScrollBarWidth\", (int)sub_42E140, 0);"
+ },
+ {
+  "line": 51560,
+  "helper": "sub_43BF90",
+  "arg": "\"SetScrollBarPos\"",
+  "rest": "(int)sub_42E160, 0",
+  "text": "sub_43BF90(v3, \"SetScrollBarPos\", (int)sub_42E160, 0);"
+ },
+ {
+  "line": 51561,
+  "helper": "sub_43BF90",
+  "arg": "\"SetScrollBarSize\"",
+  "rest": "(int)sub_42E190, 0",
+  "text": "sub_43BF90(v3, \"SetScrollBarSize\", (int)sub_42E190, 0);"
+ },
+ {
+  "line": 51562,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetScollBarDownButtonTex\"",
+  "rest": "(int)sub_4C34B0, 0",
+  "text": "sub_43BEB0(v3, \"SetScollBarDownButtonTex\", (int)sub_4C34B0, 0);"
+ },
+ {
+  "line": 51563,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetScollBarDownButtonDownTex\"",
+  "rest": "(int)sub_4C36B0, 0",
+  "text": "sub_43BEB0(v3, \"SetScollBarDownButtonDownTex\", (int)sub_4C36B0, 0);"
+ },
+ {
+  "line": 51564,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetScollBarThumbTex\"",
+  "rest": "(int)sub_4C3AB0, 0",
+  "text": "sub_43BEB0(v3, \"SetScollBarThumbTex\", (int)sub_4C3AB0, 0);"
+ },
+ {
+  "line": 51565,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetScollBarTrackTex\"",
+  "rest": "(int)sub_4C38B0, 0",
+  "text": "sub_43BEB0(v3, \"SetScollBarTrackTex\", (int)sub_4C38B0, 0);"
+ },
+ {
+  "line": 51566,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetScollBarUpButtonTex\"",
+  "rest": "(int)sub_4A56B0, 0",
+  "text": "sub_43BEB0(v3, \"SetScollBarUpButtonTex\", (int)sub_4A56B0, 0);"
+ },
+ {
+  "line": 51567,
+  "helper": "sub_43BEB0",
+  "arg": "\"SetScollBarUpButtonDownTex\"",
+  "rest": "(int)sub_4C32B0, 0",
+  "text": "sub_43BEB0(v3, \"SetScollBarUpButtonDownTex\", (int)sub_4C32B0, 0);"
+ },
+ {
+  "line": 51568,
+  "helper": "sub_43BF90",
+  "arg": "\"SetPos\"",
+  "rest": "(int)sub_42E210, 0",
+  "text": "sub_43BF90(v3, \"SetPos\", (int)sub_42E210, 0);"
+ },
+ {
+  "line": 51569,
+  "helper": "sub_43BF90",
+  "arg": "\"SetSize\"",
+  "rest": "(int)sub_42E240, 0",
+  "text": "sub_43BF90(v3, \"SetSize\", (int)sub_42E240, 0);"
+ },
+ {
+  "line": 51570,
+  "helper": "sub_43BF20",
+  "arg": "\"SetStaticHeight\"",
+  "rest": "(int)sub_42E270, 0",
+  "text": "sub_43BF20(v3, \"SetStaticHeight\", (int)sub_42E270, 0);"
+ },
+ {
+  "line": 51571,
+  "helper": "sub_43BF90",
+  "arg": "\"SetScrollBarTrackRange\"",
+  "rest": "(int)sub_4A3080, 0",
+  "text": "sub_43BF90(v3, \"SetScrollBarTrackRange\", (int)sub_4A3080, 0);"
+ },
+ {
+  "line": 51572,
+  "helper": "sub_43C000",
+  "arg": "\"SetString\"",
+  "rest": "(int)sub_42E1C0, 0",
+  "text": "sub_43C000(v3, \"SetString\", (int)sub_42E1C0, 0);"
+ },
+ {
+  "line": 51573,
+  "helper": "sub_43C000",
+  "arg": "\"SetGroupString\"",
+  "rest": "(int)sub_42E1E0, 0",
+  "text": "sub_43C000(v3, \"SetGroupString\", (int)sub_42E1E0, 0);"
+ },
+ {
+  "line": 51574,
+  "helper": "sub_43C070",
+  "arg": "\"AddItem\"",
+  "rest": "(int)sub_4A5AE0, 0",
+  "text": "sub_43C070(v3, \"AddItem\", (int)sub_4A5AE0, 0);"
+ },
+ {
+  "line": 51575,
+  "helper": "sub_43BF20",
+  "arg": "\"SetCustomMsgSelection\"",
+  "rest": "(int)sub_42E2A0, 0",
+  "text": "sub_43BF20(v3, \"SetCustomMsgSelection\", (int)sub_42E2A0, 0);"
+ },
+ {
+  "line": 51576,
+  "helper": "sub_43BF20",
+  "arg": "\"SetCustomMsgSelection_End\"",
+  "rest": "(int)sub_42E640, 0",
+  "text": "sub_43BF20(v3, \"SetCustomMsgSelection_End\", (int)sub_42E640, 0);"
+ },
+ {
+  "line": 51577,
+  "helper": "sub_43BF20",
+  "arg": "\"SetCustomMsgItemDoubleClick\"",
+  "rest": "(int)CMFCToolBarsListPropertyPage::EnableUserDefinedToolbars, 0",
+  "text": "sub_43BF20(v3, \"SetCustomMsgItemDoubleClick\", (int)CMFCToolBarsListPropertyPage::EnableUserDefinedToolbars, 0);"
+ },
+ {
+  "line": 51578,
+  "helper": "sub_43BF20",
+  "arg": "\"SetCustomMsgSelectionByRButton\"",
+  "rest": "(int)sub_42E2B0, 0",
+  "text": "sub_43BF20(v3, \"SetCustomMsgSelectionByRButton\", (int)sub_42E2B0, 0);"
+ },
+ {
+  "line": 51579,
+  "helper": "sub_43E890",
+  "arg": "\"InitScrollBar\"",
+  "rest": "(int)sub_4A31A0, 0",
+  "text": "sub_43E890(v3, \"InitScrollBar\", (int)sub_4A31A0, 0);"
+ },
+ {
+  "line": 51580,
+  "helper": "sub_43C000",
+  "arg": "\"SetMultiSelection\"",
+  "rest": "(int)sub_42E200, 0",
+  "text": "sub_43C000(v3, \"SetMultiSelection\", (int)sub_42E200, 0);"
+ },
+ {
+  "line": 51581,
+  "helper": "sub_43C0E0",
+  "arg": "\"AddControl\"",
+  "rest": "(int)sub_4A5140, 0",
+  "text": "sub_43C0E0(v3, \"AddControl\", (int)sub_4A5140, 0);"
+ },
+ {
+  "line": 51582,
+  "helper": "sub_43C150",
+  "arg": "\"SetIgnoreListClick\"",
+  "rest": "(int)sub_42E2C0, 0",
+  "text": "sub_43C150(v3, \"SetIgnoreListClick\", (int)sub_42E2C0, 0);"
+ },
+ {
+  "line": 51583,
+  "helper": "sub_43C150",
+  "arg": "\"SetUseItemDisappear\"",
+  "rest": "(int)sub_42E2D0, 0",
+  "text": "sub_43C150(v3, \"SetUseItemDisappear\", (int)sub_42E2D0, 0);"
+ },
+ {
+  "line": 51584,
+  "helper": "sub_43C150",
+  "arg": "\"SetUpdateScrollBarOnUpdate\"",
+  "rest": "(int)sub_42E2E0, 0",
+  "text": "sub_43C150(v3, \"SetUpdateScrollBarOnUpdate\", (int)sub_42E2E0, 0);"
+ },
+ {
+  "line": 51585,
+  "helper": "sub_43C150",
+  "arg": "\"SetScrollToEndOnUpdateRects\"",
+  "rest": "(int)sub_42E2F0, 0",
+  "text": "sub_43C150(v3, \"SetScrollToEndOnUpdateRects\", (int)sub_42E2F0, 0);"
+ },
+ {
+  "line": 51586,
+  "helper": "sub_430F40",
+  "arg": "\"CKTDGUIScrollBar\"",
+  "rest": null,
+  "text": "sub_430F40(v3, \"CKTDGUIScrollBar\");"
+ },
+ {
+  "line": 51588,
+  "helper": "sub_43C1C0",
+  "arg": "\"SetEnableTrack\"",
+  "rest": "(int)sub_42E070, 0",
+  "text": "sub_43C1C0(v3, \"SetEnableTrack\", (int)sub_42E070, 0);"
+ },
+ {
+  "line": 51589,
+  "helper": "sub_43C1C0",
+  "arg": "\"SetEnableThumb\"",
+  "rest": "(int)sub_42E060, 0",
+  "text": "sub_43C1C0(v3, \"SetEnableThumb\", (int)sub_42E060, 0);"
+ },
+ {
+  "line": 51590,
+  "helper": "sub_431070",
+  "arg": "\"CKTDGUISlider\"",
+  "rest": null,
+  "text": "sub_431070(v3, \"CKTDGUISlider\");"
+ },
+ {
+  "line": 51592,
+  "helper": "sub_43C230",
+  "arg": "\"SetButtonTex\"",
+  "rest": "(int)sub_4ACCF0, 0",
+  "text": "sub_43C230(v3, \"SetButtonTex\", (int)sub_4ACCF0, 0);"
+ },
+ {
+  "line": 51593,
+  "helper": "sub_43C230",
+  "arg": "\"SetBGTex\"",
+  "rest": "(int)sub_4ACAF0, 0",
+  "text": "sub_43C230(v3, \"SetBGTex\", (int)sub_4ACAF0, 0);"
+ },
+ {
+  "line": 51594,
+  "helper": "sub_43C2A0",
+  "arg": "\"SetPos\"",
+  "rest": "(int)sub_42E3E0, 0",
+  "text": "sub_43C2A0(v3, \"SetPos\", (int)sub_42E3E0, 0);"
+ },
+ {
+  "line": 51595,
+  "helper": "sub_43C2A0",
+  "arg": "\"SetSize\"",
+  "rest": "(int)sub_42E410, 0",
+  "text": "sub_43C2A0(v3, \"SetSize\", (int)sub_42E410, 0);"
+ },
+ {
+  "line": 51596,
+  "helper": "sub_43C2A0",
+  "arg": "\"SetButtonSize\"",
+  "rest": "(int)sub_42E440, 0",
+  "text": "sub_43C2A0(v3, \"SetButtonSize\", (int)sub_42E440, 0);"
+ },
+ {
+  "line": 51597,
+  "helper": "sub_43C2A0",
+  "arg": "\"SetRange\"",
+  "rest": "(int)sub_4ACAC0, 0",
+  "text": "sub_43C2A0(v3, \"SetRange\", (int)sub_4ACAC0, 0);"
+ },
+ {
+  "line": 51598,
+  "helper": "sub_43C310",
+  "arg": "\"SetValue\"",
+  "rest": "(int)sub_42E3C0, 0",
+  "text": "sub_43C310(v3, \"SetValue\", (int)sub_42E3C0, 0);"
+ },
+ {
+  "line": 51599,
+  "helper": "sub_43C310",
+  "arg": "\"SetCustomMsgValueChanged\"",
+  "rest": "(int)sub_42E470, 0",
+  "text": "sub_43C310(v3, \"SetCustomMsgValueChanged\", (int)sub_42E470, 0);"
+ },
+ {
+  "line": 51600,
+  "helper": "sub_4311A0",
+  "arg": "\"CKTDGUINavigation\"",
+  "rest": null,
+  "text": "sub_4311A0(v3, \"CKTDGUINavigation\");"
+ },
+ {
+  "line": 51602,
+  "helper": "sub_43C380",
+  "arg": "\"SetBGTex_LUA\"",
+  "rest": "(int)sub_4C2130, 0",
+  "text": "sub_43C380(v3, \"SetBGTex_LUA\", (int)sub_4C2130, 0);"
+ },
+ {
+  "line": 51603,
+  "helper": "sub_43C380",
+  "arg": "\"SetWindowTex_LUA\"",
+  "rest": "(int)sub_4C2390, 0",
+  "text": "sub_43C380(v3, \"SetWindowTex_LUA\", (int)sub_4C2390, 0);"
+ },
+ {
+  "line": 51604,
+  "helper": "sub_43C3F0",
+  "arg": "\"SetBGPoint_LUA\"",
+  "rest": "(int)sub_4C1C40, 0",
+  "text": "sub_43C3F0(v3, \"SetBGPoint_LUA\", (int)sub_4C1C40, 0);"
+ },
+ {
+  "line": 51605,
+  "helper": "sub_43C3F0",
+  "arg": "\"SetWindowPoint_LUA\"",
+  "rest": "(int)sub_4C1C90, 0",
+  "text": "sub_43C3F0(v3, \"SetWindowPoint_LUA\", (int)sub_4C1C90, 0);"
+ },
+ {
+  "line": 51606,
+  "helper": "sub_43C460",
+  "arg": "\"SetCustomMsgLButtonDown\"",
+  "rest": "(int)sub_42E480, 0",
+  "text": "sub_43C460(v3, \"SetCustomMsgLButtonDown\", (int)sub_42E480, 0);"
+ },
+ {
+  "line": 51607,
+  "helper": "sub_43C460",
+  "arg": "\"SetCustomMsgMouseDragging\"",
+  "rest": "(int)unknown_libname_46, 0",
+  "text": "sub_43C460(v3, \"SetCustomMsgMouseDragging\", (int)unknown_libname_46, 0);"
+ },
+ {
+  "line": 51608,
+  "helper": "sub_4312D0",
+  "arg": "\"CKTDGUIContolList\"",
+  "rest": null,
+  "text": "sub_4312D0(v3, \"CKTDGUIContolList\");"
+ },
+ {
+  "line": 51610,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetXScollBarDownButtonTex\"",
+  "rest": "(int)sub_4A58B0, 0",
+  "text": "sub_43C4D0(v3, \"SetXScollBarDownButtonTex\", (int)sub_4A58B0, 0);"
+ },
+ {
+  "line": 51611,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetXScollBarDownButtonDownTex\"",
+  "rest": "(int)sub_4A56B0, 0",
+  "text": "sub_43C4D0(v3, \"SetXScollBarDownButtonDownTex\", (int)sub_4A56B0, 0);"
+ },
+ {
+  "line": 51612,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetXScollBarThumbTex\"",
+  "rest": "(int)sub_4C34B0, 0",
+  "text": "sub_43C4D0(v3, \"SetXScollBarThumbTex\", (int)sub_4C34B0, 0);"
+ },
+ {
+  "line": 51613,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetXScollBarTrackTex\"",
+  "rest": "(int)sub_4C32B0, 0",
+  "text": "sub_43C4D0(v3, \"SetXScollBarTrackTex\", (int)sub_4C32B0, 0);"
+ },
+ {
+  "line": 51614,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetXScollBarUpButtonTex\"",
+  "rest": "(int)sub_4A52B0, 0",
+  "text": "sub_43C4D0(v3, \"SetXScollBarUpButtonTex\", (int)sub_4A52B0, 0);"
+ },
+ {
+  "line": 51615,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetXScollBarUpButtonDownTex\"",
+  "rest": "(int)sub_4A54B0, 0",
+  "text": "sub_43C4D0(v3, \"SetXScollBarUpButtonDownTex\", (int)sub_4A54B0, 0);"
+ },
+ {
+  "line": 51616,
+  "helper": "sub_43C540",
+  "arg": "\"SetXScrollBarPos\"",
+  "rest": "(int)sub_42E4B0, 0",
+  "text": "sub_43C540(v3, \"SetXScrollBarPos\", (int)sub_42E4B0, 0);"
+ },
+ {
+  "line": 51617,
+  "helper": "sub_43C540",
+  "arg": "\"SetXScrollBarSize\"",
+  "rest": "(int)sub_42E4E0, 0",
+  "text": "sub_43C540(v3, \"SetXScrollBarSize\", (int)sub_42E4E0, 0);"
+ },
+ {
+  "line": 51618,
+  "helper": "sub_43C5B0",
+  "arg": "\"SetShowEnableXScroolBar\"",
+  "rest": "(int)sub_42E570, 0",
+  "text": "sub_43C5B0(v3, \"SetShowEnableXScroolBar\", (int)sub_42E570, 0);"
+ },
+ {
+  "line": 51619,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetYScollBarDownButtonTex\"",
+  "rest": "(int)sub_4C3AB0, 0",
+  "text": "sub_43C4D0(v3, \"SetYScollBarDownButtonTex\", (int)sub_4C3AB0, 0);"
+ },
+ {
+  "line": 51620,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetYScollBarDownButtonDownTex\"",
+  "rest": "(int)sub_4C3CB0, 0",
+  "text": "sub_43C4D0(v3, \"SetYScollBarDownButtonDownTex\", (int)sub_4C3CB0, 0);"
+ },
+ {
+  "line": 51621,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetYScollBarThumbTex\"",
+  "rest": "(int)sub_4C40B0, 0",
+  "text": "sub_43C4D0(v3, \"SetYScollBarThumbTex\", (int)sub_4C40B0, 0);"
+ },
+ {
+  "line": 51622,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetYScollBarTrackTex\"",
+  "rest": "(int)sub_4C3EB0, 0",
+  "text": "sub_43C4D0(v3, \"SetYScollBarTrackTex\", (int)sub_4C3EB0, 0);"
+ },
+ {
+  "line": 51623,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetYScollBarUpButtonTex\"",
+  "rest": "(int)sub_4C36B0, 0",
+  "text": "sub_43C4D0(v3, \"SetYScollBarUpButtonTex\", (int)sub_4C36B0, 0);"
+ },
+ {
+  "line": 51624,
+  "helper": "sub_43C4D0",
+  "arg": "\"SetYScollBarUpButtonDownTex\"",
+  "rest": "(int)sub_4C38B0, 0",
+  "text": "sub_43C4D0(v3, \"SetYScollBarUpButtonDownTex\", (int)sub_4C38B0, 0);"
+ },
+ {
+  "line": 51625,
+  "helper": "sub_43C540",
+  "arg": "\"SetYScrollBarPos\"",
+  "rest": "(int)sub_42E510, 0",
+  "text": "sub_43C540(v3, \"SetYScrollBarPos\", (int)sub_42E510, 0);"
+ },
+ {
+  "line": 51626,
+  "helper": "sub_43C540",
+  "arg": "\"SetYScrollBarSize\"",
+  "rest": "(int)sub_42E540, 0",
+  "text": "sub_43C540(v3, \"SetYScrollBarSize\", (int)sub_42E540, 0);"
+ },
+ {
+  "line": 51627,
+  "helper": "sub_43C5B0",
+  "arg": "\"SetShowEnableYScroolBar\"",
+  "rest": "(int)sub_42E590, 0",
+  "text": "sub_43C5B0(v3, \"SetShowEnableYScroolBar\", (int)sub_42E590, 0);"
+ },
+ {
+  "line": 51628,
+  "helper": "sub_43E900",
+  "arg": "\"InitXScrollBar\"",
+  "rest": "(int)sub_4C2A70, 0",
+  "text": "sub_43E900(v3, \"InitXScrollBar\", (int)sub_4C2A70, 0);"
+ },
+ {
+  "line": 51629,
+  "helper": "sub_43E900",
+  "arg": "\"InitYScrollBar\"",
+  "rest": "(int)sub_4C2B90, 0",
+  "text": "sub_43E900(v3, \"InitYScrollBar\", (int)sub_4C2B90, 0);"
+ },
+ {
+  "line": 51630,
+  "helper": "sub_43C620",
+  "arg": "\"SetPos\"",
+  "rest": "(int)sub_42E490, 0",
+  "text": "sub_43C620(v3, \"SetPos\", (int)sub_42E490, 0);"
+ },
+ {
+  "line": 51631,
+  "helper": "sub_43C690",
+  "arg": "\"InsertItem\"",
+  "rest": "(int)sub_4C4550, 0",
+  "text": "sub_43C690(v3, \"InsertItem\", (int)sub_4C4550, 0);"
+ },
+ {
+  "line": 51632,
+  "helper": "sub_43C540",
+  "arg": "\"SetScrollOffset\"",
+  "rest": "(int)sub_4C2620, 0",
+  "text": "sub_43C540(v3, \"SetScrollOffset\", (int)sub_4C2620, 0);"
+ },
+ {
+  "line": 51633,
+  "helper": "sub_43C700",
+  "arg": "\"SetViewSize\"",
+  "rest": "(int)sub_4C3010, 0",
+  "text": "sub_43C700(v3, \"SetViewSize\", (int)sub_4C3010, 0);"
+ },
+ {
+  "line": 51634,
+  "helper": "sub_43C770",
+  "arg": "\"SetCustomMsgScroll\"",
+  "rest": "(int)sub_42E470, 0",
+  "text": "sub_43C770(v3, \"SetCustomMsgScroll\", (int)sub_42E470, 0);"
+ },
+ {
+  "line": 51635,
+  "helper": "sub_431400",
+  "arg": "\"CKTDGUISlot\"",
+  "rest": null,
+  "text": "sub_431400(v3, \"CKTDGUISlot\");"
+ },
+ {
+  "line": 51637,
+  "helper": "sub_43C7E0",
+  "arg": "\"SetDraggingSlotColor\"",
+  "rest": "(int)sub_42E5D0, 0",
+  "text": "sub_43C7E0(v3, \"SetDraggingSlotColor\", (int)sub_42E5D0, 0);"
+ },
+ {
+  "line": 51638,
+  "helper": "sub_43C7E0",
+  "arg": "\"SetDraggedSlotColor\"",
+  "rest": "(int)sub_42E600, 0",
+  "text": "sub_43C7E0(v3, \"SetDraggedSlotColor\", (int)sub_42E600, 0);"
+ },
+ {
+  "line": 51639,
+  "helper": "sub_43C7E0",
+  "arg": "\"SetDraggingSlotColor\"",
+  "rest": "(int)sub_42E5D0, 0",
+  "text": "sub_43C7E0(v3, \"SetDraggingSlotColor\", (int)sub_42E5D0, 0);"
+ },
+ {
+  "line": 51640,
+  "helper": "sub_43E970",
+  "arg": "\"GetDroppedSlot\"",
+  "rest": "(int)CMFCRibbonColorButton::GetColor, 0",
+  "text": "sub_43E970(v3, \"GetDroppedSlot\", (int)CMFCRibbonColorButton::GetColor, 0);"
+ },
+ {
+  "line": 51641,
+  "helper": "sub_43C850",
+  "arg": "\"SetCustomMsgMouseOut\"",
+  "rest": "(int)sub_42E2A0, 0",
+  "text": "sub_43C850(v3, \"SetCustomMsgMouseOut\", (int)sub_42E2A0, 0);"
+ },
+ {
+  "line": 51642,
+  "helper": "sub_43C850",
+  "arg": "\"SetCustomMsgMouseOver\"",
+  "rest": "(int)sub_42E640, 0",
+  "text": "sub_43C850(v3, \"SetCustomMsgMouseOver\", (int)sub_42E640, 0);"
+ },
+ {
+  "line": 51643,
+  "helper": "sub_43C850",
+  "arg": "\"SetCustomMsgMouseDown\"",
+  "rest": "(int)sub_42E2B0, 0",
+  "text": "sub_43C850(v3, \"SetCustomMsgMouseDown\", (int)sub_42E2B0, 0);"
+ },
+ {
+  "line": 51644,
+  "helper": "sub_43C850",
+  "arg": "\"SetCustomMsgMouseUp\"",
+  "rest": "(int)sub_42E650, 0",
+  "text": "sub_43C850(v3, \"SetCustomMsgMouseUp\", (int)sub_42E650, 0);"
+ },
+ {
+  "line": 51645,
+  "helper": "sub_43C850",
+  "arg": "\"SetCustomMsgMouseRightUp\"",
+  "rest": "(int)sub_42E660, 0",
+  "text": "sub_43C850(v3, \"SetCustomMsgMouseRightUp\", (int)sub_42E660, 0);"
+ },
+ {
+  "line": 51646,
+  "helper": "sub_43C850",
+  "arg": "\"SetCustomMsgDropped\"",
+  "rest": "(int)sub_42E670, 0",
+  "text": "sub_43C850(v3, \"SetCustomMsgDropped\", (int)sub_42E670, 0);"
+ },
+ {
+  "line": 51647,
+  "helper": "sub_43C8C0",
+  "arg": "\"SetItemTex\"",
+  "rest": "(int)sub_4C7CC0, 0",
+  "text": "sub_43C8C0(v3, \"SetItemTex\", (int)sub_4C7CC0, 0);"
+ },
+ {
+  "line": 51648,
+  "helper": "sub_43C930",
+  "arg": "\"SetItemTex2\"",
+  "rest": "(int)sub_4C7E90, 0",
+  "text": "sub_43C930(v3, \"SetItemTex2\", (int)sub_4C7E90, 0);"
+ },
+ {
+  "line": 51649,
+  "helper": "sub_43C8C0",
+  "arg": "\"SetMouseOverTex\"",
+  "rest": "(int)sub_4C7F90, 0",
+  "text": "sub_43C8C0(v3, \"SetMouseOverTex\", (int)sub_4C7F90, 0);"
+ },
+ {
+  "line": 51650,
+  "helper": "sub_43C9A0",
+  "arg": "\"SetString\"",
+  "rest": "(int)sub_4C7A20, 0",
+  "text": "sub_43C9A0(v3, \"SetString\", (int)sub_4C7A20, 0);"
+ },
+ {
+  "line": 51651,
+  "helper": "sub_43C9A0",
+  "arg": "\"SetPoint\"",
+  "rest": "(int)sub_4C5340, 0",
+  "text": "sub_43C9A0(v3, \"SetPoint\", (int)sub_4C5340, 0);"
+ },
+ {
+  "line": 51652,
+  "helper": "sub_43C9A0",
+  "arg": "\"SetMouseOverPoint\"",
+  "rest": "(int)sub_4C53C0, 0",
+  "text": "sub_43C9A0(v3, \"SetMouseOverPoint\", (int)sub_4C53C0, 0);"
+ },
+ {
+  "line": 51653,
+  "helper": "sub_43CA10",
+  "arg": "\"SetDragable\"",
+  "rest": "(int)sub_42E5B0, 0",
+  "text": "sub_43CA10(v3, \"SetDragable\", (int)sub_42E5B0, 0);"
+ },
+ {
+  "line": 51654,
+  "helper": "sub_43CA80",
+  "arg": "\"GetDragable\"",
+  "rest": "(int)sub_42E5C0, 0",
+  "text": "sub_43CA80(v3, \"GetDragable\", (int)sub_42E5C0, 0);"
+ },
+ {
+  "line": 51655,
+  "helper": "sub_43C850",
+  "arg": "\"SetID\"",
+  "rest": "(int)sub_42E680, 0",
+  "text": "sub_43C850(v3, \"SetID\", (int)sub_42E680, 0);"
+ },
+ {
+  "line": 51656,
+  "helper": "sub_431530",
+  "arg": "\"CKTDGUIItem\"",
+  "rest": null,
+  "text": "sub_431530(v3, \"CKTDGUIItem\");"
+ },
+ {
+  "line": 51658,
+  "helper": "sub_431660",
+  "arg": "\"CKTDGParticleSystem\"",
+  "rest": null,
+  "text": "sub_431660(v3, \"CKTDGParticleSystem\");"
+ },
+ {
+  "line": 51659,
+  "helper": "sub_43E9E0",
+  "arg": "\"CreateSequence_LUA\"",
+  "rest": "(int)sub_437F00",
+  "text": "sub_43E9E0(v3, \"CreateSequence_LUA\", (int)sub_437F00);"
+ },
+ {
+  "line": 51660,
+  "helper": "sub_43CAF0",
+  "arg": "\"DestroyInstance\"",
+  "rest": "(int)sub_40F1E0",
+  "text": "sub_43CAF0(v3, \"DestroyInstance\", (int)sub_40F1E0);"
+ },
+ {
+  "line": 51661,
+  "helper": "sub_43CB60",
+  "arg": "\"IsLiveInstance\"",
+  "rest": "(int)sub_410770",
+  "text": "sub_43CB60(v3, \"IsLiveInstance\", (int)sub_410770);"
+ },
+ {
+  "line": 51662,
+  "helper": "sub_431730",
+  "arg": "\"CParticleEventSequence\"",
+  "rest": null,
+  "text": "sub_431730(v3, \"CParticleEventSequence\");"
+ },
+ {
+  "line": 51664,
+  "helper": "sub_43CBD0",
+  "arg": "\"SetLandPosition\"",
+  "rest": "(int)sub_404620, 0",
+  "text": "sub_43CBD0(v3, \"SetLandPosition\", (int)sub_404620, 0);"
+ },
+ {
+  "line": 51665,
+  "helper": "sub_43CC40",
+  "arg": "\"GetPosition\"",
+  "rest": "(int)sub_4045C0, 0",
+  "text": "sub_43CC40(v3, \"GetPosition\", (int)sub_4045C0, 0);"
+ },
+ {
+  "line": 51666,
+  "helper": "sub_43CCB0",
+  "arg": "\"SetBlackHolePosition\"",
+  "rest": "(int)sub_4045F0, 0",
+  "text": "sub_43CCB0(v3, \"SetBlackHolePosition\", (int)sub_4045F0, 0);"
+ },
+ {
+  "line": 51667,
+  "helper": "sub_43CD20",
+  "arg": "\"UseLookPoint\"",
+  "rest": "(int)sub_42D290, 0",
+  "text": "sub_43CD20(v3, \"UseLookPoint\", (int)sub_42D290, 0);"
+ },
+ {
+  "line": 51668,
+  "helper": "sub_43CD90",
+  "arg": "\"SetLookPoint\"",
+  "rest": "(int)sub_42D2A0, 0",
+  "text": "sub_43CD90(v3, \"SetLookPoint\", (int)sub_42D2A0, 0);"
+ },
+ {
+  "line": 51669,
+  "helper": "sub_43CE00",
+  "arg": "\"SetPosition\"",
+  "rest": "(int)sub_404FF0, 0",
+  "text": "sub_43CE00(v3, \"SetPosition\", (int)sub_404FF0, 0);"
+ },
+ {
+  "line": 51670,
+  "helper": "sub_43CE70",
+  "arg": "\"SetAutoDie\"",
+  "rest": "(int)sub_4011B0, 0",
+  "text": "sub_43CE70(v3, \"SetAutoDie\", (int)sub_4011B0, 0);"
+ },
+ {
+  "line": 51671,
+  "helper": "sub_43CD90",
+  "arg": "\"SetAddRotate\"",
+  "rest": "(int)sub_42D300, 0",
+  "text": "sub_43CD90(v3, \"SetAddRotate\", (int)sub_42D300, 0);"
+ },
+ {
+  "line": 51672,
+  "helper": "sub_43CCB0",
+  "arg": "\"SetAxisAngle\"",
+  "rest": "(int)sub_42D260, 0",
+  "text": "sub_43CCB0(v3, \"SetAxisAngle\", (int)sub_42D260, 0);"
+ },
+ {
+  "line": 51673,
+  "helper": "sub_43CEE0",
+  "arg": "\"ChangeTexForce_LUA\"",
+  "rest": "(int)sub_437DE0, 0",
+  "text": "sub_43CEE0(v3, \"ChangeTexForce_LUA\", (int)sub_437DE0, 0);"
+ },
+ {
+  "line": 51674,
+  "helper": "sub_43CCB0",
+  "arg": "\"SetScaleFactor\"",
+  "rest": "(int)sub_42D2D0, 0",
+  "text": "sub_43CCB0(v3, \"SetScaleFactor\", (int)sub_42D2D0, 0);"
+ },
+ {
+  "line": 51675,
+  "helper": "sub_43CF50",
+  "arg": "\"GetHandle\"",
+  "rest": "(int)sub_404640, 0",
+  "text": "sub_43CF50(v3, \"GetHandle\", (int)sub_404640, 0);"
+ },
+ {
+  "line": 51676,
+  "helper": "sub_43CFC0",
+  "arg": "\"SetDrawCount\"",
+  "rest": "(int)sub_404630, 0",
+  "text": "sub_43CFC0(v3, \"SetDrawCount\", (int)sub_404630, 0);"
+ },
+ {
+  "line": 51677,
+  "helper": "sub_431860",
+  "arg": "\"CParticleEventSequenceHandle\"",
+  "rest": null,
+  "text": "sub_431860(v3, \"CParticleEventSequenceHandle\");"
+ },
+ {
+  "line": 51678,
+  "helper": "sub_431930",
+  "arg": "\"CKTDGXMeshPlayer\"",
+  "rest": null,
+  "text": "sub_431930(v3, \"CKTDGXMeshPlayer\");"
+ },
+ {
+  "line": 51679,
+  "helper": "sub_43EA50",
+  "arg": "\"CreateInstance_LUA\"",
+  "rest": "(int)sub_438040",
+  "text": "sub_43EA50(v3, \"CreateInstance_LUA\", (int)sub_438040);"
+ },
+ {
+  "line": 51680,
+  "helper": "sub_43D030",
+  "arg": "\"DestroyInstance\"",
+  "rest": "(int)sub_42D630",
+  "text": "sub_43D030(v3, \"DestroyInstance\", (int)sub_42D630);"
+ },
+ {
+  "line": 51681,
+  "helper": "sub_43D0A0",
+  "arg": "\"IsLiveInstanceHandle\"",
+  "rest": "(int)sub_4974D0",
+  "text": "sub_43D0A0(v3, \"IsLiveInstanceHandle\", (int)sub_4974D0);"
+ },
+ {
+  "line": 51682,
+  "helper": "sub_43D110",
+  "arg": "\"IsLiveInstance\"",
+  "rest": "(int)sub_42D640",
+  "text": "sub_43D110(v3, \"IsLiveInstance\", (int)sub_42D640);"
+ },
+ {
+  "line": 51683,
+  "helper": "sub_431A00",
+  "arg": "\"CKTDGXMeshPlayer::CXMeshInstance\"",
+  "rest": null,
+  "text": "sub_431A00(v3, \"CKTDGXMeshPlayer::CXMeshInstance\");"
+ },
+ {
+  "line": 51684,
+  "helper": "sub_43D180",
+  "arg": "\"SetPos\"",
+  "rest": "(int)sub_42D490, 0",
+  "text": "sub_43D180(v3, \"SetPos\", (int)sub_42D490, 0);"
+ },
+ {
+  "line": 51685,
+  "helper": "sub_43D180",
+  "arg": "\"SetRotateDegree\"",
+  "rest": "(int)sub_42D4C0, 0",
+  "text": "sub_43D180(v3, \"SetRotateDegree\", (int)sub_42D4C0, 0);"
+ },
+ {
+  "line": 51686,
+  "helper": "sub_43D180",
+  "arg": "\"SetMoveAxisAngleDegree\"",
+  "rest": "(int)sub_42D4F0, 0",
+  "text": "sub_43D180(v3, \"SetMoveAxisAngleDegree\", (int)sub_42D4F0, 0);"
+ },
+ {
+  "line": 51687,
+  "helper": "sub_43D1F0",
+  "arg": "\"SetManualSize\"",
+  "rest": "(int)sub_42D520, 0",
+  "text": "sub_43D1F0(v3, \"SetManualSize\", (int)sub_42D520, 0);"
+ },
+ {
+  "line": 51688,
+  "helper": "sub_43D260",
+  "arg": "\"SetVelocity\"",
+  "rest": "(int)sub_42D5A0, 0",
+  "text": "sub_43D260(v3, \"SetVelocity\", (int)sub_42D5A0, 0);"
+ },
+ {
+  "line": 51689,
+  "helper": "sub_43D1F0",
+  "arg": "\"SetScale_LUA\"",
+  "rest": "(int)sub_42D560, 0",
+  "text": "sub_43D1F0(v3, \"SetScale_LUA\", (int)sub_42D560, 0);"
+ },
+ {
+  "line": 51690,
+  "helper": "sub_431860",
+  "arg": "\"CXMeshInstanceHandle\"",
+  "rest": null,
+  "text": "sub_431860(v3, \"CXMeshInstanceHandle\");"
+ },
+ {
+  "line": 51691,
+  "helper": "sub_431AD0",
+  "arg": "\"CKTDGCamera\"",
+  "rest": null,
+  "text": "sub_431AD0(v3, \"CKTDGCamera\");"
+ },
+ {
+  "line": 51692,
+  "helper": "sub_43D2D0",
+  "arg": "\"DownCrashCamera\"",
+  "rest": "(int)sub_4C8CB0",
+  "text": "sub_43D2D0(v3, \"DownCrashCamera\", (int)sub_4C8CB0);"
+ },
+ {
+  "line": 51693,
+  "helper": "sub_43D2D0",
+  "arg": "\"UpCrashCamera\"",
+  "rest": "(int)sub_4C8CE0",
+  "text": "sub_43D2D0(v3, \"UpCrashCamera\", (int)sub_4C8CE0);"
+ },
+ {
+  "line": 51694,
+  "helper": "sub_43D2D0",
+  "arg": "\"UpDownCrashCamera\"",
+  "rest": "(int)sub_4C8FD0",
+  "text": "sub_43D2D0(v3, \"UpDownCrashCamera\", (int)sub_4C8FD0);"
+ },
+ {
+  "line": 51695,
+  "helper": "sub_43D2D0",
+  "arg": "\"UpDownCrashCameraNoReset\"",
+  "rest": "(int)sub_4C8D40",
+  "text": "sub_43D2D0(v3, \"UpDownCrashCameraNoReset\", (int)sub_4C8D40);"
+ },
+ {
+  "line": 51696,
+  "helper": "sub_43D2D0",
+  "arg": "\"RightCrashCamera\"",
+  "rest": "(int)sub_4C8D90",
+  "text": "sub_43D2D0(v3, \"RightCrashCamera\", (int)sub_4C8D90);"
+ },
+ {
+  "line": 51697,
+  "helper": "sub_43D2D0",
+  "arg": "\"LeftCrashCamera\"",
+  "rest": "(int)sub_4C8D60",
+  "text": "sub_43D2D0(v3, \"LeftCrashCamera\", (int)sub_4C8D60);"
+ },
+ {
+  "line": 51698,
+  "helper": "sub_43D2D0",
+  "arg": "\"LeftRightCrashCamera\"",
+  "rest": "(int)sub_4C9000",
+  "text": "sub_43D2D0(v3, \"LeftRightCrashCamera\", (int)sub_4C9000);"
+ },
+ {
+  "line": 51699,
+  "helper": "sub_43D2D0",
+  "arg": "\"LeftRightCrashCameraNoReset\"",
+  "rest": "(int)sub_4C8DF0",
+  "text": "sub_43D2D0(v3, \"LeftRightCrashCameraNoReset\", (int)sub_4C8DF0);"
+ },
+ {
+  "line": 51700,
+  "helper": "sub_431BA0",
+  "arg": "\"CKTDGXSkinAnim\"",
+  "rest": null,
+  "text": "sub_431BA0(v3, \"CKTDGXSkinAnim\");"
+ },
+ {
+  "line": 51701,
+  "helper": "sub_43D340",
+  "arg": "\"SetUseTex\"",
+  "rest": "(int)sub_42D240, 0",
+  "text": "sub_43D340(v3, \"SetUseTex\", (int)sub_42D240, 0);"
+ },
+ {
+  "line": 51702,
+  "helper": "sub_431C70",
+  "arg": "\"CKTDXApp\"",
+  "rest": null,
+  "text": "sub_431C70(v3, \"CKTDXApp\");"
+ },
+ {
+  "line": 51706,
+  "helper": "sub_A9B780",
+  "arg": "\"GetElapsedTime\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetElapsedTime\");"
+ },
+ {
+  "line": 51714,
+  "helper": "sub_43D3B0",
+  "arg": "\"Random_LUA\"",
+  "rest": "(int)sub_42EE80",
+  "text": "sub_43D3B0(v3, \"Random_LUA\", (int)sub_42EE80);"
+ },
+ {
+  "line": 51718,
+  "helper": "sub_A9B780",
+  "arg": "\"GetDialogManager\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetDialogManager\");"
+ },
+ {
+  "line": 51726,
+  "helper": "sub_43D420",
+  "arg": "\"SendGameMessage\"",
+  "rest": "(int)sub_435C30",
+  "text": "sub_43D420(v3, \"SendGameMessage\", (int)sub_435C30);"
+ },
+ {
+  "line": 51727,
+  "helper": "sub_43D490",
+  "arg": "\"GetProj3DPos\"",
+  "rest": "(int)sub_42F260",
+  "text": "sub_43D490(v3, \"GetProj3DPos\", (int)sub_42F260);"
+ },
+ {
+  "line": 51728,
+  "helper": "sub_43D500",
+  "arg": "\"SlowFrame_LUA\"",
+  "rest": "(int)sub_42EE40",
+  "text": "sub_43D500(v3, \"SlowFrame_LUA\", (int)sub_42EE40);"
+ },
+ {
+  "line": 51729,
+  "helper": "sub_43D570",
+  "arg": "\"PlaySound2D_LUA\"",
+  "rest": "(int)sub_438A40",
+  "text": "sub_43D570(v3, \"PlaySound2D_LUA\", (int)sub_438A40);"
+ },
+ {
+  "line": 51730,
+  "helper": "sub_43D570",
+  "arg": "\"PlaySound_LUA\"",
+  "rest": "(int)sub_438B40",
+  "text": "sub_43D570(v3, \"PlaySound_LUA\", (int)sub_438B40);"
+ },
+ {
+  "line": 51731,
+  "helper": "sub_43D570",
+  "arg": "\"StopSound_LUA\"",
+  "rest": "(int)sub_438C40",
+  "text": "sub_43D570(v3, \"StopSound_LUA\", (int)sub_438C40);"
+ },
+ {
+  "line": 51732,
+  "helper": "sub_43D5E0",
+  "arg": "\"GetVectorByRotate\"",
+  "rest": "(int)sub_42EEA0",
+  "text": "sub_43D5E0(v3, \"GetVectorByRotate\", (int)sub_42EEA0);"
+ },
+ {
+  "line": 51733,
+  "helper": "sub_43D650",
+  "arg": "\"GetVec3\"",
+  "rest": "(int)sub_42EF60",
+  "text": "sub_43D650(v3, \"GetVec3\", (int)sub_42EF60);"
+ },
+ {
+  "line": 51734,
+  "helper": "sub_431D40",
+  "arg": "\"CKTDXStage\"",
+  "rest": null,
+  "text": "sub_431D40(v3, \"CKTDXStage\");"
+ },
+ {
+  "line": 51735,
+  "helper": "sub_431E10",
+  "arg": "\"CKTDGManager\"",
+  "rest": null,
+  "text": "sub_431E10(v3, \"CKTDGManager\");"
+ },
+ {
+  "line": 51736,
+  "helper": "sub_43D6C0",
+  "arg": "\"StartFadeIn\"",
+  "rest": "(int)sub_45C4D0",
+  "text": "sub_43D6C0(v3, \"StartFadeIn\", (int)sub_45C4D0);"
+ },
+ {
+  "line": 51737,
+  "helper": "sub_43D6C0",
+  "arg": "\"StartFadeOut\"",
+  "rest": "(int)sub_45C500",
+  "text": "sub_43D6C0(v3, \"StartFadeOut\", (int)sub_45C500);"
+ },
+ {
+  "line": 51741,
+  "helper": "sub_A9B780",
+  "arg": "\"GetIsFading\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"GetIsFading\");"
+ },
+ {
+  "line": 51750,
+  "helper": "sub_A9B780",
+  "arg": "\"g_pDGManager\"",
+  "rest": null,
+  "text": "sub_A9B780(v3, \"g_pDGManager\");"
+ }
+]
