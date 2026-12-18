@@ -158,6 +158,7 @@ let cam = { x: 0, y: 0, scale: 0.5, follow: true };
 let drag: { x: number; y: number; camX: number; camY: number } | null = null;
 let skillBar: SkillInfo[] = [];
 let cooldowns = new Map<number, number>();
+let lastLog: ServerMessage | null = null;
 let castFlash = 0;
 let chatBox: HTMLInputElement | null = null;
 
@@ -212,6 +213,7 @@ function connect(): void {
     } else if (msg.t === "dialog") {
       renderDialog(msg);
     } else if (msg.t === "questlog") {
+      lastLog = msg;
       renderQuestLog(msg);
     } else if (msg.t === "snapshot") {
       snap = msg as WorldSnapshot;
@@ -427,6 +429,21 @@ function renderDialog(msg: ServerMessage): void {
     box.appendChild(d);
   }
   box.classList.add("open");
+}
+
+/** Compact active-quest list pinned to the top-right of the canvas. */
+function renderTracker(): void {
+  const box = el("tracker");
+  const qs = lastLog?.quests ?? [];
+  box.innerHTML = qs
+    .map((q) => {
+      const turn = q.state === "completable";
+      const subs = q.subs
+        .map((s) => `<span class="${s.done ? "ok" : ""}">${s.done ? "✓" : "·"} ${s.desc} ${s.progress}/${s.need}</span>`)
+        .join("<br/>");
+      return `<div class="tkq${turn ? " turnin" : ""}"><b>${q.title}</b><br/><span class="tks">${subs}</span></div>`;
+    })
+    .join("");
 }
 
 function renderQuestLog(msg: ServerMessage): void {
@@ -760,6 +777,7 @@ function updateHud(): void {
     el("hudPos").textContent = `${me.pos.x.toFixed(0)}, ${me.pos.y.toFixed(0)}, ${me.pos.z.toFixed(0)}`;
   }
   el("stat").textContent = `${snap.worldName} · ${snap.units.length} units · ${snap.lineMap?.segments.length ?? 0} lines · ${snap.time.toFixed(1)}s`;
+  renderTracker();
   // skill cooldown sweep
   const now = Date.now();
   skillBar.forEach((s, i) => {

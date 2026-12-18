@@ -159,3 +159,10 @@ quests), `questlog`, `shop` (stock of the talked-to NPC), `snapshot` (60 Hz),
    scripts share a `WORLD_ID`, and the room takes the first script's sub-stages.
 7. **`NPC.ai.target` acquisition uses `TARGET_RANGE`** (the outer radius), while
    `TARGET_NEAR_RANGE` is the radius inside which a target is never dropped.
+8. **Stage progression is schematic.** The room walks the dungeon's sub-stage chain
+   (spawning only the entry stage's first sub-stage) and advances on `CLEAR_COND`
+   kinds 0/3/1/4; `PORTAL` (5), `CLEAR_TIME` (6) and the `NEXT_STAGE` vote are not
+   modelled. NPCs defeated in other rooms/difficulties are not credited.
+9. **Village hubs are absent.** The 2012-01-10 world list contains only dungeon
+   stages, so quest-giver NPCs are spawned near the stage start and shop stock comes
+   from `AddShopItemList_LUA` only.
