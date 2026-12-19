@@ -21,8 +21,9 @@ import { lineMaps, describe } from "./engine/linemap";
 import { family } from "./engine/data";
 import { TICK_RATE, type ClientMessage, type ServerMessage } from "../../shared/protocol";
 import { activeSkills, skill, skillCount } from "./engine/skills";
-import { item, itemCount, shopForNpc, shopVillages } from "./engine/items";
+import { item, items, itemCount, shopForNpc, shopVillages } from "./engine/items";
 import { skillTreeClasses, skillTreeFor } from "./engine/skilltree";
+import { craftCount, craftRecipes, craftVillageLinks, recipesForVillage } from "./engine/craft";
 import { quests, questsForNpc, questCount, subQuestCount, subQuest } from "./engine/quests";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -61,7 +62,7 @@ function broadcast(room: Room, msg: ServerMessage): void {
 
 const sockets = new Map<any, { player: Player; room: Room }>();
 
-function joinRoom(ws: any, worldId: number, name: string): void {
+function joinRoom(ws: any, worldId: number, name: string, rich = false): void {
   const room = game.roomFor(worldId);
   if (!room) {
     ws.send(JSON.stringify({ t: "event", kind: "error", text: `unknown world ${worldId}` }));
@@ -84,6 +85,14 @@ function joinRoom(ws: any, worldId: number, name: string): void {
   );
   ws.send(JSON.stringify(game.skillTreeMessage(player) satisfies ServerMessage));
   ws.send(JSON.stringify(game.questLogMessage(player) satisfies ServerMessage));
+  if (rich) {
+    // test/GM hook: enough materials and ED to exercise crafting
+    for (const it of items()) {
+      if (it.itemType === 6 || it.itemGrade > 0) game.grantItem(player, it.id, 99, false, false);
+    }
+    player.ed += 10_000_000;
+    game.grantItem(player, 1, 1, false);
+  }
   // inventory + equipment (the game sends this on every change too)
   ws.send(JSON.stringify(game.inventoryMessage(player) satisfies ServerMessage));
   ws.send(JSON.stringify(game.snapshot(room, player.id, true)));
@@ -207,6 +216,21 @@ server = Bun.serve({
       const d = item(Number(itemMatch[1]));
       return d ? json(d) : notFound();
     }
+    if (path === "/api/craft") {
+      const village = Number(url.searchParams.get("village") ?? 0);
+      const all = village ? recipesForVillage(village) : craftRecipes(400);
+      return json({
+        total: craftCount(),
+        villages: craftVillageLinks().length,
+        items: all.map((r) => ({
+          id: r.id,
+          cost: r.cost,
+          type: r.type,
+          resultItemId: r.resultItemId,
+          materials: r.materials,
+        })),
+      });
+    }
     if (path === "/api/skilltree") {
       const cls = Number(url.searchParams.get("class") ?? 1);
       return json({ classes: skillTreeClasses(), nodes: skillTreeFor(cls) });
@@ -302,7 +326,12 @@ server = Bun.serve({
       const ctx = sockets.get(ws);
       if (!ctx) {
         if (msg.t === "hello" || msg.t === "join") {
-          joinRoom(ws, (msg as { worldId?: number }).worldId ?? 0, (msg as { name?: string }).name ?? "User");
+          joinRoom(
+            ws,
+            (msg as { worldId?: number }).worldId ?? 0,
+            (msg as { name?: string }).name ?? "User",
+            (msg as { rich?: boolean }).rich === true,
+          );
         }
         return;
       }

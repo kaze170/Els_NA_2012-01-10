@@ -247,6 +247,24 @@ export function shopForVillage(villageId: number): ShopVillage | undefined {
   return ensureShops().find((v) => v.villageId === villageId);
 }
 
+/** NPCs that staff an authored shop (used to populate rooms with a vendor). */
+export function shopNpcs(limit = 4): { npcId: number; villageId: number }[] {
+  const out: { npcId: number; villageId: number }[] = [];
+  for (const v of ensureShops()) {
+    for (const n of v.npcs) {
+      out.push({ npcId: n.npcId, villageId: v.villageId });
+      if (out.length >= limit) return out;
+    }
+  }
+  return out;
+}
+
+/** `VILLIAGE_ID` of the shop this NPC staffs (0 when the NPC has no shop). */
+export function shopVillageForNpc(npcId: number): number {
+  for (const v of ensureShops()) if (v.npcs.some((n) => n.npcId === npcId)) return v.villageId;
+  return 0;
+}
+
 /** Every authored shop, flattened for the HTTP API. */
 export function shopVillages(): unknown[] {
   return ensureShops().map((v) => ({

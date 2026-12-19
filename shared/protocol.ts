@@ -21,6 +21,8 @@ export type ClientMessage =
   | { t: "use"; itemId: number }
   | { t: "buy"; npcId: number; itemId: number }
   | { t: "sell"; itemId: number }
+  | { t: "craft"; recipeId: number }
+  | { t: "craftlist"; villageId: number }
   | { t: "learn"; skillId: number }
   | { t: "setclass"; unitClass: number }
   | { t: "quest"; action: "accept" | "complete" | "abandon"; questId: number; npcId?: number }
@@ -34,6 +36,8 @@ export type UnitSnapshot = {
   id: number;
   kind: "user" | "npc";
   name: string;
+  /** `NPC_ID` of the spawn, present on NPCs (matches `npc_templet`) */
+  npcId?: number;
   /** object offset +12200/+12204/+12208 — line-map position */
   pos: Vec3;
   /** object offset +12252/+12256/+12260 — target position */
@@ -119,7 +123,7 @@ export type DialogQuest = {
 export type ServerMessage =
   | WorldSnapshot
   | InventoryState
-  | { t: "shop"; npcId: number; npcName: string; items: InventoryItem[] }
+  | { t: "shop"; npcId: number; npcName: string; villageId: number; items: InventoryItem[] }
   | { t: "dialog"; npcId: number; npcName: string; quests: DialogQuest[] }
   | {
       t: "questlog";
@@ -148,6 +152,17 @@ export type ServerMessage =
         preceding: number[];
         learned: number;
         available: boolean;
+      }[];
+    }
+  | {
+      t: "craftlist";
+      villageId: number;
+      recipes: {
+        id: number;
+        cost: number;
+        type: number;
+        resultItemId: number;
+        materials: { itemId: number; count: number }[];
       }[];
     }
   | { t: "welcome"; playerId: number; worlds: { id: number; name: string }[] }

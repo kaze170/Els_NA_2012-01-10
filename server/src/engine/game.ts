@@ -48,7 +48,18 @@ import {
   type QuestDef,
   type SubQuestDef,
 } from "./quests";
-import { item, items, slotName, shopForNpc, defaultShop, rollDrop, randomItemGroups } from "./items";
+import {
+  item,
+  items,
+  slotName,
+  shopForNpc,
+  shopNpcs,
+  shopVillageForNpc,
+  defaultShop,
+  rollDrop,
+  randomItemGroups,
+} from "./items";
+import { craftRecipe, craftVillageForShop, recipesForVillage, craftCount } from "./craft";
 import { groundHeight, type LineMap } from "./linemap";
 import { num } from "./data";
 
@@ -207,13 +218,24 @@ export class Game {
    * handful of NPCs (Anne, Hagers, Lowe, Ariel, …) stand near the stage start.
    */
   private spawnQuestGivers(room: Room, startPositions: Vec3[]): void {
-    const givers = questGivers(8);
-    givers.forEach((g, i) => {
+    const ids = new Set<number>();
+    questGivers(8).forEach((g, i) => {
+      ids.add(g.npcId);
       this.spawnNpc(
         room,
         { npcId: g.npcId, startPos: [], active: true, gageBar: false, keyCode: 0, isRight: true, siegeMode: false, noDrop: true },
         startPositions,
         1000 + i,
+      );
+    });
+    // plus a couple of shop NPCs so the village shops are reachable
+    shopNpcs(4).forEach((s, i) => {
+      if (ids.has(s.npcId)) return;
+      this.spawnNpc(
+        room,
+        { npcId: s.npcId, startPos: [], active: true, gageBar: false, keyCode: 0, isRight: true, siegeMode: false, noDrop: true },
+        startPositions,
+        1050 + i,
       );
     });
   }
@@ -610,6 +632,34 @@ export class Game {
     }
   }
 
+  /**
+   * Craft one `AddManufactureTemplet` recipe: checks materials + ED, consumes
+   * them, and grants the `AddManufactureResultGroup` item.
+   */
+  craftItem(player: Player, recipeId: number): string {
+    const r = craftRecipe(recipeId);
+    if (!r) return `no recipe ${recipeId}`;
+    if (!r.resultItemId) return `recipe ${recipeId} has no result item`;
+    for (const m of r.materials) {
+      const held = player.inventory.find((s) => s.itemId === m.itemId)?.count ?? 0;
+      if (held < m.count) {
+        const d = item(m.itemId);
+        return `need ${m.count}× ${d?.name ?? m.itemId} (have ${held})`;
+      }
+    }
+    if (player.ed < r.cost) return `need ${r.cost} ED`;
+    for (const m of r.materials) {
+      const slot = player.inventory.find((s) => s.itemId === m.itemId);
+      if (slot) slot.count -= m.count;
+    }
+    player.inventory = player.inventory.filter((s) => s.count > 0);
+    player.ed -= r.cost;
+    const def = item(r.resultItemId);
+    this.grantItem(player, r.resultItemId, 1, false);
+    this.sendInventory(player);
+    return `crafted ${def?.name ?? r.resultItemId}`;
+  }
+
   /** Skill-tree learning. Returns a short human-readable result. */
   learnSkill(player: Player, skillId: number): string {
     const node = skillTreeNode(skillId, player.unit.unitClass);
@@ -756,6 +806,7 @@ export class Game {
       t: "shop",
       npcId: npc.npcId,
       npcName: npc.name || npc.script.unitName,
+      villageId: shopVillageForNpc(npc.npcId),
       items: stock.map((id) => {
         const d = item(id);
         return {
@@ -1204,6 +1255,22 @@ export class Game {
         if (npc) this.sendShop(player, npc);
         break;
       }
+      case "craftlist": {
+        const village = msg.villageId >= 10000 ? craftVillageForShop(msg.villageId) : msg.villageId;
+        const recipes = recipesForVillage(village);
+        player.send({
+          t: "craftlist",
+          villageId: village,
+          recipes: recipes.map((r) => ({
+            id: r.id,
+            cost: r.cost,
+            type: r.type,
+            resultItemId: r.resultItemId,
+            materials: r.materials,
+          })),
+        });
+        break;
+      }
       case "equip": {
         const held = player.inventory.find((s) => s.itemId === msg.itemId);
         const def = held ? item(msg.itemId) : undefined;
@@ -1251,6 +1318,11 @@ export class Game {
         player.ed -= def.price;
         this.grantItem(player, msg.itemId, 1, true);
         player.send({ t: "event", kind: "info", text: `bought ${def.name}` });
+        break;
+      }
+      case "craft": {
+        const text = this.craftItem(player, msg.recipeId);
+        player.send({ t: "event", kind: "info", text });
         break;
       }
       case "learn": {

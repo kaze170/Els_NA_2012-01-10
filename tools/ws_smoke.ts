@@ -14,7 +14,7 @@ let timer: any = null;
 
 ws.onopen = () => {
   console.log("open");
-  ws.send(JSON.stringify({ t: "join", worldId, name }));
+  ws.send(JSON.stringify({ t: "join", worldId, name, rich: true }));
 };
 
 let mySkills: { id: number; name: string; mpCost: number }[] = [];
@@ -23,6 +23,7 @@ let lastShop: any = null;
 let lastTree: any = null;
 let lastDialog: any = null;
 let lastLog: any = null;
+let lastCraft: any = null;
 
 ws.onmessage = (e: any) => {
   const m = JSON.parse(e.data);
@@ -63,6 +64,11 @@ ws.onmessage = (e: any) => {
     lastShop = m;
     const first = (m.items ?? [])[0];
     console.log(`shop from ${m.npcName} (#${m.npcId}): ${(m.items ?? []).length} items, first ${first?.name} (${first?.price} ED)`);
+    return;
+  }
+  if (m.t === "craftlist") {
+    lastCraft = m;
+    console.log(`craftlist village ${m.villageId}: ${m.recipes?.length} recipes`);
     return;
   }
   if (m.t === "snapshot") {
@@ -173,6 +179,24 @@ ws.onmessage = (e: any) => {
           ws.send(JSON.stringify({ t: "buy", npcId: lastShop.npcId, itemId: want.itemId }));
         }
       }, 4400);
+      // crafting: Lenpad (#10007) runs the village 20001 shop
+      setTimeout(() => {
+        const npc = (last?.units ?? []).find((u: any) => u.kind === "npc" && u.npcId === 10007);
+        if (npc) ws.send(JSON.stringify({ t: "shop", npcId: 10007 }));
+      }, 4500);
+      setTimeout(() => {
+        const vid = lastShop?.villageId ?? (lastCraft?.villageId || 20001);
+        ws.send(JSON.stringify({ t: "craftlist", villageId: vid }));
+      }, 4700);
+      setTimeout(() => {
+        const r = (lastCraft?.recipes ?? [])[0];
+        if (r) {
+          console.log("crafting recipe", r.id, "→", r.resultItemId);
+          ws.send(JSON.stringify({ t: "craft", recipeId: r.id }));
+        } else {
+          console.log("no craft recipes received");
+        }
+      }, 5000);
       timer = setTimeout(finish, 9000);
     }
     return;

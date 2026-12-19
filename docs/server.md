@@ -26,6 +26,7 @@ bun run tools/ws_smoke.ts 149     # headless protocol smoke test
 | `server/src/engine/items.ts` | 29,424 item templates, loot groups, NPC shops |
 | `server/src/engine/skilltree.ts` | 686 skill-tree nodes (class/tier/prerequisites) |
 | `server/src/engine/quests.ts` | 591 quests / 2,872 sub-quests, clear conditions |
+| `server/src/engine/craft.ts` | 3,136 recipes, 15 crafting villages |
 | `server/src/engine/combat.ts` | damage model, NPC attack boxes, skill casting |
 | `server/src/engine/game.ts` | rooms, target selection, AI, inventory, tick loop, snapshots |
 | `client/index.html` | UI shell |
@@ -59,6 +60,7 @@ KOM (data/dataNNN.kom)
 | `GET /api/random-items` | loot-group entries |
 | `GET /api/skilltree?class=N` | skill-tree nodes for a class |
 | `GET /api/quests?npc=N` | quest count, or the quests an NPC gives |
+| `GET /api/craft?village=N` | recipe count, or a village's recipes |
 | `GET /api/dungeons` | 220 dungeon scripts, stages, sub-stages, spawn groups |
 | `GET /api/vtables` | vtable slot tables |
 | `GET /api/family/:name` | call census of any `docs/<name>.json` |
@@ -80,6 +82,8 @@ Client → server:
 {"t":"buy","npcId":10000,"itemId":72000}
 {"t":"sell","itemId":72000}
 {"t":"learn","skillId":3}
+{"t":"craftlist","villageId":20001}
+{"t":"craft","recipeId":99840}
 {"t":"setclass","unitClass":1}
 {"t":"quest","action":"accept","questId":12000,"npcId":10001}
 {"t":"quest","action":"complete","questId":12000}
@@ -125,6 +129,10 @@ quests), `questlog`, `shop` (stock of the talked-to NPC), `snapshot` (60 Hz),
   `120·level^1.6` curve because the real curve lives in the online DB, not the client.
   Defeated NPCs respawn at their start position after `RESPAWN_SECONDS` (3 s), as do
   dead players.
+* Crafting: `AddManufactureTemplet` recipes check `m_MaterialTable` + `m_Cost` ED and
+  grant the `AddManufactureResultGroup` item. Shop villages (`AddShopItemList_LUA`,
+  ids 20000+) and crafting villages (`AddManufactureVillageData`, ids 400xx) are
+  mapped by index (`craftVillageForShop`).
 * Skill tree: `AddSkillTreeTemplet_LUA` nodes are keyed by `(UNIT_CLASS, SKILL_ID)`;
   a node unlocks when its `m_vecPrecedingSkill` ids are learned and costs 1 SP.
   Learned skills add their `m_Stat` to the unit. Players get 5 SP + 2 per level.

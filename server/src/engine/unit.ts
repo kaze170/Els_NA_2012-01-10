@@ -259,6 +259,7 @@ export class Unit {
       id: this.id,
       kind: this.kind,
       name: this.name,
+      ...(this.kind === "npc" && this.npcId ? { npcId: this.npcId } : {}),
       pos: { ...this.pos },
       target: { ...this.target },
       rot: { ...this.rotation },

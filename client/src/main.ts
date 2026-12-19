@@ -21,6 +21,7 @@ interface UnitSnapshot {
   id: number;
   kind: "user" | "npc";
   name: string;
+  npcId?: number;
   pos: Vec3;
   target: Vec3;
   rot: Vec3;
@@ -122,6 +123,8 @@ interface ServerMessage {
   }[];
   quests?: DialogQuest[];
   completed?: number[];
+  villageId?: number;
+  recipes?: { id: number; cost: number; type: number; resultItemId: number; materials: { itemId: number; count: number }[] }[];
 }
 
 interface DialogSub {
@@ -208,6 +211,8 @@ function connect(): void {
       renderInventory(msg);
     } else if (msg.t === "shop") {
       renderShop(msg);
+    } else if (msg.t === "craftlist") {
+      renderCraftList(msg);
     } else if (msg.t === "skilltree") {
       renderTree(msg);
     } else if (msg.t === "dialog") {
@@ -267,6 +272,7 @@ let bag: InventoryItem[] = [];
 let gear: EquippedItem[] = [];
 let ed = 0;
 let shopNpc = 0;
+let shopVillage = 0;
 
 function statLine(s: InventoryItem["stat"]): string {
   const parts: string[] = [];
@@ -320,8 +326,16 @@ function renderShop(msg: ServerMessage): void {
     const npc = (snap?.units ?? []).find((u) => u.kind === "npc" && u.name === msg.npcName);
     if (npc) send({ t: "dialog", targetId: npc.id });
   };
+  shopVillage = msg.villageId ?? 0;
   box.innerHTML = `<h2>Shop · ${msg.npcName ?? ""}</h2>`;
   box.appendChild(talk);
+  if (shopVillage) {
+    const craft = document.createElement("button");
+    craft.className = "qbtn";
+    craft.textContent = "Craft";
+    craft.onclick = () => send({ t: "craftlist", villageId: shopVillage });
+    box.appendChild(craft);
+  }
   const grid = document.createElement("div");
   grid.className = "shopgrid";
   for (const it of msg.items ?? []) {
@@ -332,6 +346,34 @@ function renderShop(msg: ServerMessage): void {
       `<span class="dim">${it.price} ED</span>` +
       (statLine(it.stat) ? `<span class="dim">${statLine(it.stat)}</span>` : "");
     d.onclick = () => send({ t: "buy", npcId: shopNpc, itemId: it.itemId });
+    grid.appendChild(d);
+  }
+  box.appendChild(grid);
+  box.classList.add("open");
+}
+
+/** Crafting panel: the village's `AddManufactureTemplet` recipes. */
+function renderCraftList(msg: ServerMessage): void {
+  const box = el("craft");
+  const inv = new Map<number, number>();
+  for (const s of bag ?? []) inv.set(s.itemId, s.count);
+  box.innerHTML = `<h2>Craft · village ${msg.villageId}</h2>`;
+  const grid = document.createElement("div");
+  grid.className = "shopgrid";
+  for (const r of msg.recipes ?? []) {
+    const d = document.createElement("div");
+    d.className = "it";
+    const mats = (r.materials ?? [])
+      .map((m) => {
+        const have = inv.get(m.itemId) ?? 0;
+        return `<span class="${have >= m.count ? "ok" : "dim"}">${m.itemId} ${have}/${m.count}</span>`;
+      })
+      .join(" ");
+    d.innerHTML =
+      `<span class="nm">#${r.resultItemId}</span>` +
+      `<span class="dim">${r.cost} ED</span>` +
+      `<span class="dim">${mats}</span>`;
+    d.onclick = () => send({ t: "craft", recipeId: r.id });
     grid.appendChild(d);
   }
   box.appendChild(grid);

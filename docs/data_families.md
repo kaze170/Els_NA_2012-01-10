@@ -108,6 +108,16 @@ learned). `UNIT_CLASS` covers the base characters (1 Elsword, 2 Aisha, 3 Rena,
 4 Raven, 5 Eve) and every job advancement (10–19, 100–109). The same `SKILL_ID`
 can appear under several classes, so the tree must be keyed by `(class, skill)`.
 
+### `AddManufactureTemplet` (3,742) / `AddManufactureVillageData` (2,144) / `AddManufactureResultGroup` (14,606)
+
+`AddManufactureTemplet` = `{m_ManufactureID, m_iServerGroupID, m_Cost, m_ResultGroupID,
+m_ManufactureType, m_MaterialTable{n} = {m_MaterialID, m_MaterialCount}}`.
+`AddManufactureVillageData` is positional: `(recipeId, villageId, {m_iServerGroupID})`, so
+the 15 crafting villages (ids 400xx) are only recoverable by pairing the two call lists in
+file order. `AddManufactureResultGroup` maps a result group to the item it produces.
+The shop data uses a different village id range (20000+/10000+), so the server maps the two
+by index.
+
 ### `AddQuestTemplet_LUA` (591) / `AddSubQuestTemplet_LUA` (2,872)
 
 Quest: `m_iID`, `m_eQuestType`, `m_eStartNPCID`, `m_eEndNPCID`, `m_iFairLevel`,
