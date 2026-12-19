@@ -60,6 +60,7 @@ import {
   randomItemGroups,
 } from "./items";
 import { craftRecipe, craftVillageForShop, recipesForVillage, craftCount } from "./craft";
+import { activeSets, setBonuses, setOfItem } from "./setitem";
 import { groundHeight, type LineMap } from "./linemap";
 import { num } from "./data";
 
@@ -84,6 +85,8 @@ export interface Player {
   inventory: InventorySlot[];
   /** equip slot index -> item id */
   equipped: Map<number, number>;
+  /** item id -> enchant level (the original keeps this in the online DB) */
+  enchant: Map<number, number>;
   /** currency (ED) */
   ed: number;
   level: number;
@@ -369,6 +372,7 @@ export class Game {
       deadAt: 0,
       inventory: [],
       equipped: new Map(),
+      enchant: new Map(),
       ed: 10000,
       level: 1,
       exp: 0,
@@ -434,6 +438,27 @@ export class Game {
       defP += d.stat.defPhysic;
       defM += d.stat.defMagic;
     }
+    // enchant levels: weapons add attack, armour adds defence
+    for (const [slot, id] of player.equipped) {
+      const lvl = player.enchant.get(id) ?? 0;
+      if (!lvl) continue;
+      if (slot === 2) {
+        atkP += lvl * 40;
+        atkM += lvl * 40;
+      } else if (slot === 6 || slot === 7) {
+        hp += lvl * 40;
+      } else {
+        defP += lvl * 25;
+        defM += lvl * 25;
+      }
+    }
+    // set-item bonuses (`m_SetID` / `m_NeedPartsNum`)
+    const sets = setBonuses(player.equipped.values());
+    hp += sets.bonus.hp;
+    atkP += sets.bonus.atkPhysic;
+    atkM += sets.bonus.atkMagic;
+    defP += sets.bonus.defPhysic;
+    defM += sets.bonus.defMagic;
     u.maxHp = Math.max(1, Math.round(hp));
     u.hp = Math.max(1, Math.round(u.maxHp * hpRatio));
     const mpRatio = u.mp / Math.max(1, u.maxMp);
@@ -484,6 +509,7 @@ export class Game {
           itemId: s.itemId,
           count: s.count,
           name: d?.name ?? `#${s.itemId}`,
+          enchant: player.enchant.get(s.itemId) ?? 0,
           itemType: d?.itemType ?? 0,
           equipPosition: d?.equipPosition ?? 0,
           price: d?.price ?? 0,
@@ -493,8 +519,25 @@ export class Game {
       }),
       equipped: [...player.equipped].map(([slot, id]) => {
         const d = item(id);
-        return { slot, slotName: slotName(slot), itemId: id, name: d?.name ?? `#${id}` };
+        const set = setOfItem(id);
+        return {
+          slot,
+          slotName: slotName(slot),
+          itemId: id,
+          name: d?.name ?? `#${id}`,
+          setId: set?.id ?? 0,
+          setName: set?.name ?? "",
+          enchant: player.enchant.get(id) ?? 0,
+        };
       }),
+      sets: activeSets(player.equipped.values()).map((s) => ({
+        id: s.id,
+        name: s.name,
+        pieces: s.pieces,
+        thresholds: s.thresholds,
+        tier: s.tier,
+      })),
+      setBonus: setBonuses(player.equipped.values()).bonus,
     };
   }
 
@@ -630,6 +673,34 @@ export class Game {
       player.unit.hp = player.unit.maxHp;
       player.send({ t: "event", kind: "level", text: `level up! Lv${player.level} (+2 SP)` });
     }
+  }
+
+  /**
+   * Enchant an equippable item.  The client has no enchant table (it lives in the
+   * online DB), so the curve is an approximation: cost grows quadratically and the
+   * success chance falls from 100 % at +0 to ~35 % at +9; failure keeps the level.
+   */
+  enchantItem(player: Player, itemId: number): string {
+    const def = item(itemId);
+    if (!def) return `no item ${itemId}`;
+    if (def.equipPosition === 0) return `${def.name} cannot be enchanted`;
+    const held = player.inventory.find((s) => s.itemId === itemId);
+    const equipped = player.equipped.get(def.equipPosition) === itemId;
+    if (!held && !equipped) return `${def.name} is not in your inventory`;
+    const lvl = player.enchant.get(itemId) ?? 0;
+    if (lvl >= 10) return `${def.name} is already +10`;
+    const cost = enchantCost(lvl);
+    if (player.ed < cost) return `need ${cost} ED`;
+    player.ed -= cost;
+    const chance = enchantChance(lvl);
+    if (Math.random() * 100 < chance) {
+      player.enchant.set(itemId, lvl + 1);
+      this.recalcStats(player);
+      this.sendInventory(player);
+      return `enchanted ${def.name} to +${lvl + 1}`;
+    }
+    this.sendInventory(player);
+    return `enchant failed (${def.name} stays +${lvl})`;
   }
 
   /**
@@ -813,6 +884,7 @@ export class Game {
           itemId: id,
           count: 0,
           name: d?.name ?? `#${id}`,
+          enchant: 0,
           itemType: d?.itemType ?? 0,
           equipPosition: d?.equipPosition ?? 0,
           price: d?.price ?? 0,
@@ -1320,6 +1392,11 @@ export class Game {
         player.send({ t: "event", kind: "info", text: `bought ${def.name}` });
         break;
       }
+      case "enchant": {
+        const text = this.enchantItem(player, msg.itemId);
+        player.send({ t: "event", kind: "info", text });
+        break;
+      }
       case "craft": {
         const text = this.craftItem(player, msg.recipeId);
         player.send({ t: "event", kind: "info", text });
@@ -1366,6 +1443,16 @@ export class Game {
 
 /** Experience needed to leave `level` (a simple curve; the original tables live in
  *  the DB, not the client). */
+/** ED cost of going from `lvl` to `lvl + 1`. */
+export function enchantCost(lvl: number): number {
+  return Math.round(150 * Math.pow(lvl + 1, 1.8));
+}
+
+/** Success chance (percent) of going from `lvl` to `lvl + 1`. */
+export function enchantChance(lvl: number): number {
+  return Math.max(25, Math.round(100 - lvl * 7));
+}
+
 export function expForLevel(level: number): number {
   return Math.round(120 * Math.pow(level, 1.6));
 }

@@ -24,6 +24,7 @@ import { activeSkills, skill, skillCount } from "./engine/skills";
 import { item, items, itemCount, shopForNpc, shopVillages } from "./engine/items";
 import { skillTreeClasses, skillTreeFor } from "./engine/skilltree";
 import { craftCount, craftRecipes, craftVillageLinks, recipesForVillage } from "./engine/craft";
+import { setCount, setList } from "./engine/setitem";
 import { quests, questsForNpc, questCount, subQuestCount, subQuest } from "./engine/quests";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -215,6 +216,9 @@ server = Bun.serve({
     if (itemMatch) {
       const d = item(Number(itemMatch[1]));
       return d ? json(d) : notFound();
+    }
+    if (path === "/api/sets") {
+      return json({ total: setCount(), items: setList(400) });
     }
     if (path === "/api/craft") {
       const village = Number(url.searchParams.get("village") ?? 0);

@@ -21,6 +21,7 @@ export type ClientMessage =
   | { t: "use"; itemId: number }
   | { t: "buy"; npcId: number; itemId: number }
   | { t: "sell"; itemId: number }
+  | { t: "enchant"; itemId: number }
   | { t: "craft"; recipeId: number }
   | { t: "craftlist"; villageId: number }
   | { t: "learn"; skillId: number }
@@ -90,6 +91,7 @@ export type InventoryItem = {
   itemId: number;
   count: number;
   name: string;
+  enchant: number;
   itemType: number;
   equipPosition: number;
   price: number;
@@ -97,7 +99,32 @@ export type InventoryItem = {
   stat: { hp: number; atkPhysic: number; atkMagic: number; defPhysic: number; defMagic: number };
 };
 
-export type EquippedItem = { slot: number; slotName: string; itemId: number; name: string };
+export type EquippedItem = {
+  slot: number;
+  slotName: string;
+  itemId: number;
+  name: string;
+  setId?: number;
+  setName?: string;
+  enchant?: number;
+};
+
+export type ActiveSet = {
+  id: number;
+  name: string;
+  pieces: number;
+  thresholds: number[];
+  /** highest reached option tier, 0-based, -1 = none */
+  tier: number;
+};
+
+export type SetBonus = {
+  atkPhysic: number;
+  atkMagic: number;
+  defPhysic: number;
+  defMagic: number;
+  hp: number;
+};
 
 export type InventoryState = {
   t: "inventory";
@@ -106,6 +133,8 @@ export type InventoryState = {
   exp: number;
   items: InventoryItem[];
   equipped: EquippedItem[];
+  sets: ActiveSet[];
+  setBonus: SetBonus;
 };
 
 export type QuestState = "available" | "active" | "completable" | "done" | "unsupported";

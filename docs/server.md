@@ -27,6 +27,7 @@ bun run tools/ws_smoke.ts 149     # headless protocol smoke test
 | `server/src/engine/skilltree.ts` | 686 skill-tree nodes (class/tier/prerequisites) |
 | `server/src/engine/quests.ts` | 591 quests / 2,872 sub-quests, clear conditions |
 | `server/src/engine/craft.ts` | 3,136 recipes, 15 crafting villages |
+| `server/src/engine/setitem.ts` | 373 set-item groups, set bonuses |
 | `server/src/engine/combat.ts` | damage model, NPC attack boxes, skill casting |
 | `server/src/engine/game.ts` | rooms, target selection, AI, inventory, tick loop, snapshots |
 | `client/index.html` | UI shell |
@@ -61,6 +62,7 @@ KOM (data/dataNNN.kom)
 | `GET /api/skilltree?class=N` | skill-tree nodes for a class |
 | `GET /api/quests?npc=N` | quest count, or the quests an NPC gives |
 | `GET /api/craft?village=N` | recipe count, or a village's recipes |
+| `GET /api/sets` | set-item groups and their thresholds |
 | `GET /api/dungeons` | 220 dungeon scripts, stages, sub-stages, spawn groups |
 | `GET /api/vtables` | vtable slot tables |
 | `GET /api/family/:name` | call census of any `docs/<name>.json` |
@@ -84,6 +86,7 @@ Client → server:
 {"t":"learn","skillId":3}
 {"t":"craftlist","villageId":20001}
 {"t":"craft","recipeId":99840}
+{"t":"enchant","itemId":7}
 {"t":"setclass","unitClass":1}
 {"t":"quest","action":"accept","questId":12000,"npcId":10001}
 {"t":"quest","action":"complete","questId":12000}
@@ -129,6 +132,14 @@ quests), `questlog`, `shop` (stock of the talked-to NPC), `snapshot` (60 Hz),
   `120·level^1.6` curve because the real curve lives in the online DB, not the client.
   Defeated NPCs respawn at their start position after `RESPAWN_SECONDS` (3 s), as do
   dead players.
+* Set items: `AddSetItemData_LUA` rows share a name across `m_SetID` tiers (10..14),
+  so sets are keyed by name. Items are matched to a set by name ("Red Giant Set" owns
+  "Red Giant's Sword"). The `m_Option1/2` ids resolve against the online DB and are
+  absent from the client, so `setBonuses` applies a deterministic per-piece bonus
+  instead of the real option table.
+* Enchant: the client has no enchant table (online DB only), so `enchantItem` uses an
+  approximation — `cost = 150·(lvl+1)^1.8` ED, success `max(25, 100 − 7·lvl)` %, failure
+  keeps the level, cap +10. Weapons give `+40 atk/level`, armour `+25 def/level`.
 * Crafting: `AddManufactureTemplet` recipes check `m_MaterialTable` + `m_Cost` ED and
   grant the `AddManufactureResultGroup` item. Shop villages (`AddShopItemList_LUA`,
   ids 20000+) and crafting villages (`AddManufactureVillageData`, ids 400xx) are
@@ -171,6 +182,9 @@ quests), `questlog`, `shop` (stock of the talked-to NPC), `snapshot` (60 Hz),
    (spawning only the entry stage's first sub-stage) and advances on `CLEAR_COND`
    kinds 0/3/1/4; `PORTAL` (5), `CLEAR_TIME` (6) and the `NEXT_STAGE` vote are not
    modelled. NPCs defeated in other rooms/difficulties are not credited.
-9. **Village hubs are absent.** The 2012-01-10 world list contains only dungeon
+9. **Set-option and enchant values are approximations.** Both tables
+   (`m_Option1/2`, enchant costs) are resolved server-side in the original and are not
+   in the client; the reimplementation derives deterministic values.
+10. **Village hubs are absent.** The 2012-01-10 world list contains only dungeon
    stages, so quest-giver NPCs are spawned near the stage start and shop stock comes
    from `AddShopItemList_LUA` only.

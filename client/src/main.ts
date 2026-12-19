@@ -73,6 +73,7 @@ interface InventoryItem {
   itemId: number;
   count: number;
   name: string;
+  enchant?: number;
   itemType: number;
   equipPosition: number;
   price: number;
@@ -84,6 +85,9 @@ interface EquippedItem {
   slotName: string;
   itemId: number;
   name: string;
+  setId?: number;
+  setName?: string;
+  enchant?: number;
 }
 interface ServerMessage {
   t: string;
@@ -123,6 +127,8 @@ interface ServerMessage {
   }[];
   quests?: DialogQuest[];
   completed?: number[];
+  sets?: { id: number; name: string; pieces: number; thresholds: number[]; tier: number }[];
+  setBonus?: { atkPhysic: number; atkMagic: number; defPhysic: number; defMagic: number; hp: number };
   villageId?: number;
   recipes?: { id: number; cost: number; type: number; resultItemId: number; materials: { itemId: number; count: number }[] }[];
 }
@@ -293,12 +299,34 @@ function renderInventory(msg: ServerMessage): void {
   for (const g of gear) {
     const d = document.createElement("div");
     d.className = "eq";
-    d.innerHTML = `<span class="dim">${g.slotName}</span> ${g.name}`;
+    d.innerHTML = `<span class="dim">${g.slotName}</span> ${g.name}${g.enchant ? ` <span class="ok">+${g.enchant}</span>` : ""}`;
     d.title = "click to unequip";
     d.onclick = () => send({ t: "unequip", slot: g.slot });
     eq.appendChild(d);
   }
   if (!gear.length) eq.innerHTML = '<div class="dim">nothing equipped</div>';
+  // set items: which `m_SetID` groups are partially/fully worn
+  const sets = msg.sets ?? [];
+  if (sets.length) {
+    const d = document.createElement("div");
+    d.className = "sets";
+    d.innerHTML =
+      `<div class="dim">sets</div>` +
+      sets
+        .map(
+          (s) =>
+            `<div class="setrow">${s.name} <span class="${s.tier >= 0 ? "ok" : "dim"}">${s.pieces}pc${s.tier >= 0 ? ` · +${s.tier + 1}` : ""}</span></div>`,
+        )
+        .join("");
+    eq.appendChild(d);
+  }
+  const bonus = msg.setBonus;
+  if (bonus && (bonus.atkPhysic || bonus.defPhysic || bonus.hp)) {
+    const d = document.createElement("div");
+    d.className = "dim";
+    d.textContent = `set bonus +${bonus.atkPhysic} atk · +${bonus.defPhysic} def · +${bonus.hp} HP`;
+    eq.appendChild(d);
+  }
   const inv = el("inv");
   inv.innerHTML = "";
   for (const it of bag) {
@@ -306,14 +334,32 @@ function renderInventory(msg: ServerMessage): void {
     d.className = "it";
     d.innerHTML =
       `<span class="nm">${it.name}</span>` +
+      (it.enchant ? `<span class="ok">+${it.enchant}</span>` : "") +
       (it.count > 1 ? `<span class="dim">×${it.count}</span>` : "") +
       `<span class="dim">${it.equipPosition ? "equip" : "use"} · ${it.price} ED</span>` +
       (statLine(it.stat) ? `<span class="dim">${statLine(it.stat)}</span>` : "");
     d.onclick = () => send({ t: it.equipPosition ? "equip" : "use", itemId: it.itemId });
+    if (it.equipPosition) {
+      const en = document.createElement("button");
+      en.className = "qbtn";
+      en.textContent = `Enchant (${enchantCostText(it.itemId)})`;
+      en.onclick = (ev) => {
+        ev.stopPropagation();
+        send({ t: "enchant", itemId: it.itemId });
+      };
+      d.appendChild(en);
+    }
     inv.appendChild(d);
   }
   if (!bag.length) inv.innerHTML = '<div class="dim">empty</div>';
   el("ed").textContent = `${ed} ED`;
+}
+
+/** ED cost of the next enchant level, mirroring `enchantCost`. */
+function enchantCostText(itemId: number): string {
+  const it = (bag ?? []).find((x) => x.itemId === itemId);
+  const lvl = it?.enchant ?? 0;
+  return `${Math.round(150 * Math.pow(lvl + 1, 1.8))} ED`;
 }
 
 function renderShop(msg: ServerMessage): void {

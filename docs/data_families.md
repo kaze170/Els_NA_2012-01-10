@@ -108,6 +108,15 @@ learned). `UNIT_CLASS` covers the base characters (1 Elsword, 2 Aisha, 3 Rena,
 4 Raven, 5 Eve) and every job advancement (10–19, 100–109). The same `SKILL_ID`
 can appear under several classes, so the tree must be keyed by `(class, skill)`.
 
+### `AddSetItemData_LUA` (5,841)
+
+`{m_SetID, m_SetName, m_NeedPartsNum, m_Option1, m_Option2, …}`. Set ids come in
+tiers of five that share one name (`10..14` = "Red Giant Set"), so the meaningful
+grouping is by `m_SetName`; `m_NeedPartsNum` (2/4/5) are the option thresholds. The
+`m_Option*` ids are **not** defined anywhere in the decrypted scripts — no option
+table exists in the client — so they are resolved by the online server DB. Items are
+linked to a set only by name (`Red Giant's Sword` → "Red Giant Set").
+
 ### `AddManufactureTemplet` (3,742) / `AddManufactureVillageData` (2,144) / `AddManufactureResultGroup` (14,606)
 
 `AddManufactureTemplet` = `{m_ManufactureID, m_iServerGroupID, m_Cost, m_ResultGroupID,
